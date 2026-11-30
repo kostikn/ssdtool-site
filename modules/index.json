@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 370,
+ "serial": 371,
  "modules": [
   {
    "family": "smi_nvme",
@@ -14994,6 +14994,54 @@
    "cases": [
     "I-2026-1130-11-0ED5"
    ]
+  },
+  {
+   "family": "maxio",
+   "version": 99,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/maxio-99.ssdmod",
+   "size": 5010373,
+   "sha256": "09dc94caf025cc3802e5b84eb24286b4bb3d60ca8a3a8dec40e61c2b5f657ff7",
+   "modules": [
+    "controllers.maxio._shared.start_stops",
+    "controllers.maxio.map1202.gui_actions",
+    "controllers.maxio.map1202.ram_patches",
+    "controllers.maxio.map1202.ram_start",
+    "controllers.maxio.map1202.start_heads",
+    "controllers.maxio.map1202.write_guard",
+    "controllers.maxio.mas1102.binding",
+    "controllers.maxio.mas1102.capture",
+    "controllers.maxio.mas1102.codeblock_keep",
+    "controllers.maxio.mas1102.gdp_build",
+    "controllers.maxio.mas1102.gui_actions",
+    "controllers.maxio.mas1102.l2p",
+    "controllers.maxio.mas1102.label_dialect",
+    "controllers.maxio.mas1102.mode_probe",
+    "controllers.maxio.mas1102.native_rr",
+    "controllers.maxio.mas1102.p2l",
+    "controllers.maxio.mas1102.pagekey",
+    "controllers.maxio.mas1102.pagekey_table",
+    "controllers.maxio.mas1102.patch",
+    "controllers.maxio.mas1102.power_state",
+    "controllers.maxio.mas1102.progress",
+    "controllers.maxio.mas1102.protocol",
+    "controllers.maxio.mas1102.ram_plan",
+    "controllers.maxio.mas1102.ram_start",
+    "controllers.maxio.mas1102.reflash",
+    "controllers.maxio.mas1102.save_fw",
+    "controllers.maxio.mas1102.seed_probe",
+    "controllers.maxio.mas1102.service",
+    "controllers.maxio.mas1102.start_check",
+    "controllers.maxio.mas1102.translator"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-11-30T21:32:52+05:00",
+   "min_build": 238,
+   "python_tag": "cp313-win_amd64",
+   "note": "MAP1202: заслон служебной записи строится по коду прошивки самого диска — запуск через ОЗУ для любой сборки"
   }
  ],
  "revoked": [
@@ -15074,6 +15122,6 @@
    "version": 24
   }
  ],
- "issued": "2026-11-30T21:28:32+05:00",
- "sig": "59e28855a8831763e893e8bb05eff8b194d66c87e3f8a02a9276e2187b831dfca54377f1d68e089f17d13f7e74e5a4f9a7ea0af96e669be56b75a4413b702339916e154672f3879b83c4f40cad2b9d8319278077509afc18ec850a3455b6336ec8bf3bdcec21dc16c90f125561fad3997e0f8049baec7a1fbdeb3809d899f67ffb9805c740f436c89dd60702d7ee14cb5078852dbb529d0d8ec846cd21bf300a66200e95b4ca2c30ef3f2ef0ffe3d94257bdd07f4a0cf5340479558d02e7fe3344f9f846525682676437507dc965c5d3f1b454289aa658a544f17f2c440a4873f93ecdd574465cfcb9c5100bd9dfc46bd94218f7e1b2c52218bd901247ba08828a4d05033581f7c42bc27fa3bbee42bd9fc0bb452c5198d70271091868a442c3d730b1fd12c76139ba655feea2bb6f68be082b794f751f6cd36c715ee3d54ce2545d2092825622e8751c3d3376c7e498b205b5295ad821ad58be2ffb00fde280c1e46e9e932db0c724a725146330e4113cb0e7a010b00892d6de754449016c2d"
+ "issued": "2026-11-30T21:33:35+05:00",
+ "sig": "90fa6cd5b519c717e9a839ca7d34c5af9258934255d752e84083573185a0278ece73882af2fda04df0044fb82dad78039d69481cdf8095c0a7d0d49893c11f13b13a0ee916342b18dd8a89c0cc7ade26004825fbb05133d6e3b47927c7181036db221ed8984d64ce459006f61b0bee9c3cb79bdd30990c9e17edcf058b15d1988aba99d5f94cc64e781eb3366bac38db92f7a3d67111c49d155d8b42116ffad2787118740f980f64a3bb8e0007a64bc34320a3a29936c0a2fcb94a730275afd3980ca16c24fd6d96fa1a32df5661b072646eea07945ee341af4ca2afd06df6b31def2d03b183491a3a3c1452fc071f09afd2598f13ce0d6d596fe0f849a64e9043896708c214edd36b3194bf49b8a2e8e354f92a5688ffa10fafc9ec71f0bfe5ea91a843d720733c6260e81b31b035c128c708d87fdeefb9f05c6cbea1371c632ed4287682bef26d21dbd09e113b2444c435f811c5901daf33bb86c0d2e4bb5ca3ed349f35877b591768612d32ca999d4cebc9f10c410d3e80e14fe8bad99a79"
 }
