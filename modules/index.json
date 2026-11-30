@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 371,
+ "serial": 372,
  "modules": [
   {
    "family": "smi_nvme",
@@ -15042,6 +15042,54 @@
    "min_build": 238,
    "python_tag": "cp313-win_amd64",
    "note": "MAP1202: заслон служебной записи строится по коду прошивки самого диска — запуск через ОЗУ для любой сборки"
+  },
+  {
+   "family": "maxio",
+   "version": 100,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/maxio-100.ssdmod",
+   "size": 5010725,
+   "sha256": "2b61369062bbf599551828e5a7b9583ffdde133fe891243e5b3d087c5c791edd",
+   "modules": [
+    "controllers.maxio._shared.start_stops",
+    "controllers.maxio.map1202.gui_actions",
+    "controllers.maxio.map1202.ram_patches",
+    "controllers.maxio.map1202.ram_start",
+    "controllers.maxio.map1202.start_heads",
+    "controllers.maxio.map1202.write_guard",
+    "controllers.maxio.mas1102.binding",
+    "controllers.maxio.mas1102.capture",
+    "controllers.maxio.mas1102.codeblock_keep",
+    "controllers.maxio.mas1102.gdp_build",
+    "controllers.maxio.mas1102.gui_actions",
+    "controllers.maxio.mas1102.l2p",
+    "controllers.maxio.mas1102.label_dialect",
+    "controllers.maxio.mas1102.mode_probe",
+    "controllers.maxio.mas1102.native_rr",
+    "controllers.maxio.mas1102.p2l",
+    "controllers.maxio.mas1102.pagekey",
+    "controllers.maxio.mas1102.pagekey_table",
+    "controllers.maxio.mas1102.patch",
+    "controllers.maxio.mas1102.power_state",
+    "controllers.maxio.mas1102.progress",
+    "controllers.maxio.mas1102.protocol",
+    "controllers.maxio.mas1102.ram_plan",
+    "controllers.maxio.mas1102.ram_start",
+    "controllers.maxio.mas1102.reflash",
+    "controllers.maxio.mas1102.save_fw",
+    "controllers.maxio.mas1102.seed_probe",
+    "controllers.maxio.mas1102.service",
+    "controllers.maxio.mas1102.start_check",
+    "controllers.maxio.mas1102.translator"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-11-30T22:58:05+05:00",
+   "min_build": 238,
+   "python_tag": "cp313-win_amd64",
+   "note": "MAS1102: опознание штатной прошивки по словам возможностей IDENTIFY (Apacer AS350 и другие)"
   }
  ],
  "revoked": [
@@ -15122,6 +15170,6 @@
    "version": 24
   }
  ],
- "issued": "2026-11-30T21:33:35+05:00",
- "sig": "90fa6cd5b519c717e9a839ca7d34c5af9258934255d752e84083573185a0278ece73882af2fda04df0044fb82dad78039d69481cdf8095c0a7d0d49893c11f13b13a0ee916342b18dd8a89c0cc7ade26004825fbb05133d6e3b47927c7181036db221ed8984d64ce459006f61b0bee9c3cb79bdd30990c9e17edcf058b15d1988aba99d5f94cc64e781eb3366bac38db92f7a3d67111c49d155d8b42116ffad2787118740f980f64a3bb8e0007a64bc34320a3a29936c0a2fcb94a730275afd3980ca16c24fd6d96fa1a32df5661b072646eea07945ee341af4ca2afd06df6b31def2d03b183491a3a3c1452fc071f09afd2598f13ce0d6d596fe0f849a64e9043896708c214edd36b3194bf49b8a2e8e354f92a5688ffa10fafc9ec71f0bfe5ea91a843d720733c6260e81b31b035c128c708d87fdeefb9f05c6cbea1371c632ed4287682bef26d21dbd09e113b2444c435f811c5901daf33bb86c0d2e4bb5ca3ed349f35877b591768612d32ca999d4cebc9f10c410d3e80e14fe8bad99a79"
+ "issued": "2026-11-30T22:58:23+05:00",
+ "sig": "50e899396a52a9ca18797a948e7c65b92a9484995a324cdd744b6a7646256c75228ae9c416fdca489070e338b8890ce0605f3b25e52eaec793becc3d676f6c4c104c17ad0a24cbca2efff013ec5534db440ab32dd1a8bc6fb78a2feaf5b762a2cfcfacabde7fcdc436f0b879c6e3a6133c44353b3324e22f60db4f6e39936cc4ee5ba06925b983a6f968d55a17c4b3544ff390889cf02f7eb1e35db6a050d36ae630e8ba560ebaee5ae030942808165fcd1057a0d8d4e76827df31ec9baefa731866301adc32d2056347e55c4112eb2c43400a8eb4cfaaf3df833cf86204dc74c872369826414b7445f54d18b68974c4b162ffff54b82c649e77a3476daed9f535c9e36a7a1ac9baf05c43c84dd060b79937b636c524bd6fd17659218c9cc69b2e4f1bb04eae73e7005f4cd79ae964d1611d28a045eda50e339e78208ebd33065a932e98f8642490b19113aabe6cb6ee6116b052e047c7125f1e11f2382d59978682c09a84f7aa9752eff2dfeabaee35b6e3f60dafc5d27b59efe166fc947f41"
 }
