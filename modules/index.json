@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 374,
+ "serial": 375,
  "modules": [
   {
    "family": "smi_nvme",
@@ -15241,6 +15241,57 @@
    "cases": [
     "I-2026-1130-09-0ED5"
    ]
+  },
+  {
+   "family": "maxio",
+   "version": 101,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/maxio-101.ssdmod",
+   "size": 5043500,
+   "sha256": "a71d26a3af2b204a24894262ff8c87ba2c13a616253da822fdaf5f45faf9ce15",
+   "modules": [
+    "controllers.maxio._shared.start_stops",
+    "controllers.maxio.map1202.gui_actions",
+    "controllers.maxio.map1202.ram_patches",
+    "controllers.maxio.map1202.ram_start",
+    "controllers.maxio.map1202.start_heads",
+    "controllers.maxio.map1202.write_guard",
+    "controllers.maxio.mas1102.binding",
+    "controllers.maxio.mas1102.capture",
+    "controllers.maxio.mas1102.codeblock_keep",
+    "controllers.maxio.mas1102.gdp_build",
+    "controllers.maxio.mas1102.gui_actions",
+    "controllers.maxio.mas1102.l2p",
+    "controllers.maxio.mas1102.label_dialect",
+    "controllers.maxio.mas1102.mode_probe",
+    "controllers.maxio.mas1102.native_rr",
+    "controllers.maxio.mas1102.p2l",
+    "controllers.maxio.mas1102.pagekey",
+    "controllers.maxio.mas1102.pagekey_table",
+    "controllers.maxio.mas1102.patch",
+    "controllers.maxio.mas1102.power_state",
+    "controllers.maxio.mas1102.progress",
+    "controllers.maxio.mas1102.protocol",
+    "controllers.maxio.mas1102.ram_plan",
+    "controllers.maxio.mas1102.ram_start",
+    "controllers.maxio.mas1102.reflash",
+    "controllers.maxio.mas1102.save_fw",
+    "controllers.maxio.mas1102.seed_probe",
+    "controllers.maxio.mas1102.service",
+    "controllers.maxio.mas1102.start_check",
+    "controllers.maxio.mas1102.translator"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-01T16:59:35+05:00",
+   "min_build": 239,
+   "python_tag": "cp313-win_amd64",
+   "note": "MAS1102: ключ как у прошивки снова включён по пробе; неудачный замер карты страниц не повторяется; итог дочитки",
+   "cases": [
+    "I-2026-1201-01-2843"
+   ]
   }
  ],
  "revoked": [
@@ -15321,6 +15372,6 @@
    "version": 24
   }
  ],
- "issued": "2026-12-01T16:54:19+05:00",
- "sig": "198da25647dc44234a9b8cd727705c152b3731343d70448b172f2bc3e0f17fc77f5bd547268fd1d75d867dd8096063b49f640040de129d8a4f1aecd06399a2ac6cc85e3e454c27e8297dbaa6778235f34f9dff178ffe4c0b540505749373d7860a66e2531279472827ada414d70129c2abcb0e326ee0314a4ca4d90ccd8bfee00103d1cf781fcaa6130a399b339d5e9d57ca5fac174fd82568ab5f2566ab38a816b3c52acdf169c40062e3d34c106079f43c9ed083a5500ff359109d1cffef5abcce49bdd5fc1f820bc4ce82ba74e8dcd103a9d9d4d3cecdbe9bc041faed01c507748c0ebc1c2506656062c678dfe49cd636c296d581ae2a80356a076e4f4c4db7508262c2987aad4d13b146fd049b3784655129747c233d49289a53cd1d944b9cbeb24e2a0f05ee36ef74beb021e04e1b9f9edb8addc5965c48751faeb2c8cd4d2a1b6422c6ba1ca11469f958bf6c55c92528c352cd4b162c566456e443ad39ee767b2ced010ed8ac351c3654fbde66a8c565edde3c36291ff8fa7d88875d3e"
+ "issued": "2026-12-01T17:01:17+05:00",
+ "sig": "25e00f70a2a9a7db8fb06bad9e7f8f593b86e24d1a1b1061d988ce77205649ff968e2799d42ebf263c59623ab33a5d51b0c2cd2d8587e3e8222b523ec2decd2070d2a917778b4d472266cf6ee79bf704cd91c86828a2fadac0737dc8cfd2e2aad1c2ead91570c80677917613dc52cf4e79ed81c43f56d35dac791f475c2dc5f55f21fa43de8c8865a5be39b7f75eb7985aaeaf492b5c06c44a05e91bcb103dab89a0f47dc915bda5593004cf0973dbab6b800b65e8a342c4bb134ad8a5efea581464c1e7aa087c56dd2ca530eb796543465ad2b71c6ed14e6c2de389bb0a686516388ef5ad724d0ff41ec5f47fdb40189b9120a2ea52ee5ac12d30a928aeb16dad69e3ddb8f72082c72b35f910ac665a43efbca7e1a66de836c6106ea05780f0612f206bf90d566fd8577550260cb152267deedbe7a0852f49f12c916626c3d30485df4d7f3643076b13a5108122de5fc856c7d0df35d346f076edca124ff95f1706767f0e307633de2ae4aa620f2137a26c62345c88aa858c678bb202bb9e88"
 }
