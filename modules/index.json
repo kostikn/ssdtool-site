@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 372,
+ "serial": 373,
  "modules": [
   {
    "family": "smi_nvme",
@@ -15090,6 +15090,55 @@
    "min_build": 238,
    "python_tag": "cp313-win_amd64",
    "note": "MAS1102: опознание штатной прошивки по словам возможностей IDENTIFY (Apacer AS350 и другие)"
+  },
+  {
+   "family": "phison",
+   "version": 34,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/phison-34.ssdmod",
+   "size": 2750879,
+   "sha256": "c2b5cae2c98888f8c500c3141c91011f0951c01ee456e10a49f4cc07e19b6e46",
+   "modules": [
+    "controllers.phison._shared.detect",
+    "controllers.phison._shared.loader",
+    "controllers.phison._shared.neighbours",
+    "controllers.phison._shared.passport_reader",
+    "controllers.phison._shared.sa",
+    "controllers.phison._shared.sa_firmware",
+    "controllers.phison._shared.sa_passport",
+    "controllers.phison._shared.session",
+    "controllers.phison.as2258.loader",
+    "controllers.phison.as2258.passport_reader",
+    "controllers.phison.ps3111.api",
+    "controllers.phison.ps3111.burner_reader",
+    "controllers.phison.ps3111.cluster_codec",
+    "controllers.phison.ps3111.crash_analysis",
+    "controllers.phison.ps3111.firmware_package",
+    "controllers.phison.ps3111.firmware_update",
+    "controllers.phison.ps3111.firmware_writer",
+    "controllers.phison.ps3111.gui_actions",
+    "controllers.phison.ps3111.live_memory",
+    "controllers.phison.ps3111.nand_build",
+    "controllers.phison.ps3111.nand_translator",
+    "controllers.phison.ps3111.native_sa_writer",
+    "controllers.phison.ps3111.plugin",
+    "controllers.phison.ps3111.ram_analysis",
+    "controllers.phison.ps3111.ram_boot",
+    "controllers.phison.ps3111.ram_snapshot",
+    "controllers.phison.ps3111.recovery",
+    "controllers.phison.ps3111.restart",
+    "controllers.phison.ps3111.revive",
+    "controllers.phison.ps3111.sa_diagnosis",
+    "controllers.phison.ps3111.start_fixes"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-01T13:48:46+05:00",
+   "min_build": 239,
+   "python_tag": "cp313-win_amd64",
+   "note": "PS3111: Образ через NAND у строки SATAFIRM, переход в ROM программой"
   }
  ],
  "revoked": [
@@ -15170,6 +15219,6 @@
    "version": 24
   }
  ],
- "issued": "2026-11-30T22:58:23+05:00",
- "sig": "50e899396a52a9ca18797a948e7c65b92a9484995a324cdd744b6a7646256c75228ae9c416fdca489070e338b8890ce0605f3b25e52eaec793becc3d676f6c4c104c17ad0a24cbca2efff013ec5534db440ab32dd1a8bc6fb78a2feaf5b762a2cfcfacabde7fcdc436f0b879c6e3a6133c44353b3324e22f60db4f6e39936cc4ee5ba06925b983a6f968d55a17c4b3544ff390889cf02f7eb1e35db6a050d36ae630e8ba560ebaee5ae030942808165fcd1057a0d8d4e76827df31ec9baefa731866301adc32d2056347e55c4112eb2c43400a8eb4cfaaf3df833cf86204dc74c872369826414b7445f54d18b68974c4b162ffff54b82c649e77a3476daed9f535c9e36a7a1ac9baf05c43c84dd060b79937b636c524bd6fd17659218c9cc69b2e4f1bb04eae73e7005f4cd79ae964d1611d28a045eda50e339e78208ebd33065a932e98f8642490b19113aabe6cb6ee6116b052e047c7125f1e11f2382d59978682c09a84f7aa9752eff2dfeabaee35b6e3f60dafc5d27b59efe166fc947f41"
+ "issued": "2026-12-01T13:49:03+05:00",
+ "sig": "0a6a79d8ffbd4b1673efb1701adc2d34a4c743545798710dce9d7c19b7836ee56c95724dd77d774276de3d1d72cef1994f873c8d58330a6c74e5a6981b86cbee33e2db848daff7db2ecc1c820874cc30b571d0951273d0ef8728ee2e85c456cef23c5745f4ccc9ed894f0ac1efebf9589555de5f81556bf5d8fb7d6c79086ac2f3ba9c5837fd731c60493080c33c73d274734243fd687aa4298fd86c4c9edf869cb8bda7870e8e8399b69a55ef350ac96e63715249d6b3cb97a9339ce0703221ff5809afdc3eaa8ffbf178d9e8cfca06725254ac4b944f046599aadebfa5331450a6b7b06abc4ce1ba5073145260a31134dfcc03a5be8365f069251d5b40d8e44693311d8b6cb03acf70771e893077df96436250df892914308184ef23f2317e8d719fb7e7118c6d1ce4ef518bac384ac7462b8ec1bf2280e3b330dab61dbbdeb7421d61301605058e9b355929c1e74f581c0655f53f7e041e9b5af897a39b12eae1aeeda779a97487023abcd90a9d4c04e8680cf64d68fe0ddd515e6c728c7b"
 }
