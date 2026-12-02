@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 402,
+ "serial": 403,
  "modules": [
   {
    "family": "smi_nvme",
@@ -17809,6 +17809,57 @@
    "min_build": 240,
    "python_tag": "cp313-win_amd64",
    "note": "MAS1102: после ошибки чтения - только пауза без команд диску; Flash ID в прошивке - каналы 0-1; MAP1202: остановка при чтении служебной таблицы опознаётся"
+  },
+  {
+   "family": "maxio",
+   "version": 107,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/maxio-107.ssdmod",
+   "size": 5276825,
+   "sha256": "6e3a125353220aa6293c4624accce940f86ea3779e50c2d5ef78b74007a76e4b",
+   "modules": [
+    "controllers.maxio._shared.start_stops",
+    "controllers.maxio.map1202.bridge_wake",
+    "controllers.maxio.map1202.gui_actions",
+    "controllers.maxio.map1202.ram_patches",
+    "controllers.maxio.map1202.ram_start",
+    "controllers.maxio.map1202.start_heads",
+    "controllers.maxio.map1202.write_guard",
+    "controllers.maxio.mas1102.binding",
+    "controllers.maxio.mas1102.capture",
+    "controllers.maxio.mas1102.codeblock_keep",
+    "controllers.maxio.mas1102.fw_flash_id",
+    "controllers.maxio.mas1102.gdp_build",
+    "controllers.maxio.mas1102.gui_actions",
+    "controllers.maxio.mas1102.l2p",
+    "controllers.maxio.mas1102.label_dialect",
+    "controllers.maxio.mas1102.mode_probe",
+    "controllers.maxio.mas1102.native_rr",
+    "controllers.maxio.mas1102.p2l",
+    "controllers.maxio.mas1102.pagekey",
+    "controllers.maxio.mas1102.pagekey_table",
+    "controllers.maxio.mas1102.patch",
+    "controllers.maxio.mas1102.power_state",
+    "controllers.maxio.mas1102.progress",
+    "controllers.maxio.mas1102.protocol",
+    "controllers.maxio.mas1102.ram_plan",
+    "controllers.maxio.mas1102.ram_start",
+    "controllers.maxio.mas1102.read_plan",
+    "controllers.maxio.mas1102.reflash",
+    "controllers.maxio.mas1102.save_fw",
+    "controllers.maxio.mas1102.seed_probe",
+    "controllers.maxio.mas1102.service",
+    "controllers.maxio.mas1102.start_check",
+    "controllers.maxio.mas1102.translator"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-02T20:41:52+05:00",
+   "min_build": 240,
+   "python_tag": "cp313-win_amd64",
+   "note": "MAP1202: защита при запуске из ОЗУ - ещё две сборки прошивки"
   }
  ],
  "revoked": [
@@ -17889,6 +17940,6 @@
    "version": 24
   }
  ],
- "issued": "2026-12-02T20:29:29+05:00",
- "sig": "7b0d33de8515870401e2ae9fb4528af026ab55185848b6108a35d44727f82e57210179130ebefc093d0b24ce598ad6ef9c014c901bc1d163f29f92a2a35294cd90d093195f62c4d1f9e3ef3b68fcd797757f2c32ae8b3ea13043832326674343a30d313954052d0273bd1bb4cf3456aeb806fa41e0590ee2fd4f636b5a2f6bc2f164493fd053f1194bbd2d486a71b2104985a35ece057054488572966d3d3e1fb25d4db161580d38b36614340cb286c88a4a9c7c15d00eb755b08a255c3e33fc7c9f476d22ef6d5fe219c820206e72fa508f24ed0dd94808d0932c4844c787524b481fd7b1df858f6667574c3fac8c4bbb805b535d8f86f67d4b4da8439aab7158ded511c655022ab74769179d89a49d91f0d5a42ea95d15e4e2e3bd09d86c135f34562c575c583e6838969624690aace19359273e5ce0dfb92ed7632cc992631824c400ce4d90d88fa561e022e7b5913a07f577d1e7e58010b7ddb186ebbce6235a209d12b4faedcf7a3371f580e9b18dd5372a7daeca19de5bd077a561246a"
+ "issued": "2026-12-02T20:43:28+05:00",
+ "sig": "55ed3f57b7f8f6b061af7816cd273c49b26ea76fa35a9ac27411a60cf0ae5e1fa75c13d9a9eb0db8b1cb23749cc2c17ddb142e8215066d7077d7282835a852cb0e79370a79dbe302f26563770275a845a3f9c463fa1efb925b9b325ef208ebb93b03bc486020a2ee245b667e70b4b3e146c037b4d030ab01983a4135f963a0209050e2ffe6eae341965f5b9ebae1bb8e9cd23b2dfc4c4f79e19aad8ff08ec2a080d1307bfb039f6725da3a2f0839d8973540aa691a4832e19cbb8a41e6d3a31b802ed4ca39d5520a1c1e4d5541b5be722b79741905c8a1051b37d07975ad49aedcee514de3ce5c68c1d24eaf1fd8f7136e069074d819ee29565b20034b31bd65025ec2df08da3b174d6d7e333793ef2ce62a22aee0996a3148898aa73c641f2bf9bfa6376e228c30ec17e6e1059f68d45217304e84e1582a7fc94ba0f79f4d640f488b76e13e2a1e0659f524ef138c061ab050e3b4371bc73439cdff2b645f52dbe3d0f2ccec5166137eacf11a2d6465f43e5031e0dde7de943056934a2c67f3"
 }
