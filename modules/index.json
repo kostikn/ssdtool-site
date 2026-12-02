@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 388,
+ "serial": 389,
  "modules": [
   {
    "family": "smi_nvme",
@@ -16503,6 +16503,60 @@
    "min_build": 240,
    "python_tag": "cp313-win_amd64",
    "note": "MAS1102: исправления запуска из ОЗУ по прошивке диска, Flash ID у диска в своей прошивке, порядок кнопок, общие слова запуска, шаг после ошибки - страница памяти"
+  },
+  {
+   "family": "maxio",
+   "version": 104,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/maxio-104.ssdmod",
+   "size": 5263346,
+   "sha256": "5b8e27d1140aa82091cd39a096693deb8060e2745816da488b81c83f0defc00b",
+   "modules": [
+    "controllers.maxio._shared.start_stops",
+    "controllers.maxio.map1202.bridge_wake",
+    "controllers.maxio.map1202.gui_actions",
+    "controllers.maxio.map1202.ram_patches",
+    "controllers.maxio.map1202.ram_start",
+    "controllers.maxio.map1202.start_heads",
+    "controllers.maxio.map1202.write_guard",
+    "controllers.maxio.mas1102.binding",
+    "controllers.maxio.mas1102.capture",
+    "controllers.maxio.mas1102.codeblock_keep",
+    "controllers.maxio.mas1102.fw_flash_id",
+    "controllers.maxio.mas1102.gdp_build",
+    "controllers.maxio.mas1102.gui_actions",
+    "controllers.maxio.mas1102.l2p",
+    "controllers.maxio.mas1102.label_dialect",
+    "controllers.maxio.mas1102.mode_probe",
+    "controllers.maxio.mas1102.native_rr",
+    "controllers.maxio.mas1102.p2l",
+    "controllers.maxio.mas1102.pagekey",
+    "controllers.maxio.mas1102.pagekey_table",
+    "controllers.maxio.mas1102.patch",
+    "controllers.maxio.mas1102.power_state",
+    "controllers.maxio.mas1102.progress",
+    "controllers.maxio.mas1102.protocol",
+    "controllers.maxio.mas1102.ram_plan",
+    "controllers.maxio.mas1102.ram_start",
+    "controllers.maxio.mas1102.read_plan",
+    "controllers.maxio.mas1102.reflash",
+    "controllers.maxio.mas1102.save_fw",
+    "controllers.maxio.mas1102.seed_probe",
+    "controllers.maxio.mas1102.service",
+    "controllers.maxio.mas1102.start_check",
+    "controllers.maxio.mas1102.translator"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-02T12:11:43+05:00",
+   "min_build": 240,
+   "python_tag": "cp313-win_amd64",
+   "note": "MAS1102: размер запроса чтения по диску из облака, снятие блокировки после ошибки чтения, Flash ID у диска в своей прошивке; MAP1202: первое чтение после запуска под захватом USB",
+   "cases": [
+    "I-2026-1202-01-40D2"
+   ]
   }
  ],
  "revoked": [
@@ -16583,6 +16637,6 @@
    "version": 24
   }
  ],
- "issued": "2026-12-02T11:47:39+05:00",
- "sig": "39f713a9301d866775df21d7a2618f421e33aea724a3f76b4b0657b3046f73a9a8395313425b73f86b13329ed65d6b7cbe9fdae83557fcd67f5bed0c776127655b8e1a13131c6c270a03b8347360e4d3c502567ddcea83c270b292504b6dd3a28a585d3e78ff6978445da8ff0d8c49e5809ef567e9887c1904d583f97a52921741ae9dcf750519f25b525c628fc033512293f00d85a82eb2b7115991c5faa684d3c01a5e8ae1057a1b13fdf75453458486a0beca40008fa16b8d7696dc3f4b9f5e8346cbb19e5c7698605ad1061dd97efda6bc367880f139ecbbf0ee00e8a0656e0db00433f71d3ea0a28f4a195b62ed2f747fb4d2477a10f18b8c3b716a48f21f79d42d5f21983f9119b6f7bfec7c3995679ad0b988d34b136a8ec5b9862e0a80eaf7c084343720fc616592529dbe4e128fb76ca0d17afc5714f806948aa289278095d24f36be5aa6eed898c55babe5b443d8353123d97377647054cf87e4a767ae8b78453664c5ee790f5951e7bac746e6a5ccb5b3bcf9be2c76522086c8a5"
+ "issued": "2026-12-02T12:14:04+05:00",
+ "sig": "916fd43bebd86c2ab8fa588bfaf53f77877c3656c56fa769abac763425be6987ea3ee617304bc81ca908dcb46bb88bd9a1ed206584c1a44f0e37f32f493a152070c353520b5116a8ff450fe20d6c81fa808c21106d45da538fc6997349e2c06afbdb007abeed5de55c03d3cac6904263b9da1ae1a213de095352dedd7e5f74315154604ce58f2538118803af03a62794fb46b1f6946cd316db61c359de339cb30356908c0f1de7f0cf1dd90fd704aeb39666c95dad6246f4fee1354d2583e62a584de31de26659fe97e7568546167dc529f1bd4811bcf7874bf3d40967d324a557f19ee51c5900cb0da136e6cf1f4c9150b3c1c95e1dc1cb9d5217f28d93bd81fd8babd57f753af34c33bcae1d94961360f19f39bbbd0d32537b3b8bba551230430a4c2b337d23b7a2284cc173c099ea1cb4a4cedf5b47d54dac5d1ed91b5c5fbef84f59410bd7702ca828e677cbf388e6fe3bc24d7343b3f53deeb857037867dfc4a36af3ca67068e38f6414d439e62cb7799a5153077177f3b72632f2fd3c5"
 }
