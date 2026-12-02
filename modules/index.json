@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 387,
+ "serial": 388,
  "modules": [
   {
    "family": "smi_nvme",
@@ -16454,6 +16454,55 @@
    "min_build": 240,
    "python_tag": "cp313-win_amd64",
    "note": "RTS5766: запуск из ОЗУ - режим только чтение, исправления запуска из облака для конкретного диска"
+  },
+  {
+   "family": "maxio",
+   "version": 103,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/maxio-103.ssdmod",
+   "size": 5165780,
+   "sha256": "4b2a17f792a665c6e5971afdfbce88ef310a8826864f2f8d9fe380848e79a157",
+   "modules": [
+    "controllers.maxio._shared.start_stops",
+    "controllers.maxio.map1202.gui_actions",
+    "controllers.maxio.map1202.ram_patches",
+    "controllers.maxio.map1202.ram_start",
+    "controllers.maxio.map1202.start_heads",
+    "controllers.maxio.map1202.write_guard",
+    "controllers.maxio.mas1102.binding",
+    "controllers.maxio.mas1102.capture",
+    "controllers.maxio.mas1102.codeblock_keep",
+    "controllers.maxio.mas1102.fw_flash_id",
+    "controllers.maxio.mas1102.gdp_build",
+    "controllers.maxio.mas1102.gui_actions",
+    "controllers.maxio.mas1102.l2p",
+    "controllers.maxio.mas1102.label_dialect",
+    "controllers.maxio.mas1102.mode_probe",
+    "controllers.maxio.mas1102.native_rr",
+    "controllers.maxio.mas1102.p2l",
+    "controllers.maxio.mas1102.pagekey",
+    "controllers.maxio.mas1102.pagekey_table",
+    "controllers.maxio.mas1102.patch",
+    "controllers.maxio.mas1102.power_state",
+    "controllers.maxio.mas1102.progress",
+    "controllers.maxio.mas1102.protocol",
+    "controllers.maxio.mas1102.ram_plan",
+    "controllers.maxio.mas1102.ram_start",
+    "controllers.maxio.mas1102.reflash",
+    "controllers.maxio.mas1102.save_fw",
+    "controllers.maxio.mas1102.seed_probe",
+    "controllers.maxio.mas1102.service",
+    "controllers.maxio.mas1102.start_check",
+    "controllers.maxio.mas1102.translator"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-02T11:45:41+05:00",
+   "min_build": 240,
+   "python_tag": "cp313-win_amd64",
+   "note": "MAS1102: исправления запуска из ОЗУ по прошивке диска, Flash ID у диска в своей прошивке, порядок кнопок, общие слова запуска, шаг после ошибки - страница памяти"
   }
  ],
  "revoked": [
@@ -16534,6 +16583,6 @@
    "version": 24
   }
  ],
- "issued": "2026-12-02T10:36:40+05:00",
- "sig": "06b2a6025ec10ad2a02e65ee8c6b1556f6aca7ecfb23ced2b5af406ff47b28d1032b53fe0f8b2f1d657f0312aea40cd379bbb8566d80b4b820edc8208438611083cae625a124abbe08918d53260eba93eb96fea3fbbeb444afec8b8506c29d501b7dd09a6bfa02d7c7cba771b440ec6a707b94f64cdf3c49385dfef32b12a4d49dd668ac125061dd740f01c6d3a547d37717b1f80571d72e35378854435fd225d5a618582649fcb686f168ba0fc25406cbbbfab13a892b8c792af50a535663e7adac7f97aa388349e179363a4a3f4f296521140047c6823ccaf174ff74463a4e91b39036fe15faed87e0aea5c616c40eaf315c02fc288c900c63f75979a75cbd345e0c8fbcdbda45e87d2a1a52e9c88141e072591da5d94892c01ce7d21b8b9209d2bbc327341cb7afd98ff4f9ac21c1d25adcc6e08f894b786792466afabdf32a03d066ee75edcc491347da2614935ac688c254d6d65193918a86d9fde603fd1f7e84a74c7925ccbbbdf2b25c108a7b1a7776f92e336b80ea981aacf2aa27d2"
+ "issued": "2026-12-02T11:47:39+05:00",
+ "sig": "39f713a9301d866775df21d7a2618f421e33aea724a3f76b4b0657b3046f73a9a8395313425b73f86b13329ed65d6b7cbe9fdae83557fcd67f5bed0c776127655b8e1a13131c6c270a03b8347360e4d3c502567ddcea83c270b292504b6dd3a28a585d3e78ff6978445da8ff0d8c49e5809ef567e9887c1904d583f97a52921741ae9dcf750519f25b525c628fc033512293f00d85a82eb2b7115991c5faa684d3c01a5e8ae1057a1b13fdf75453458486a0beca40008fa16b8d7696dc3f4b9f5e8346cbb19e5c7698605ad1061dd97efda6bc367880f139ecbbf0ee00e8a0656e0db00433f71d3ea0a28f4a195b62ed2f747fb4d2477a10f18b8c3b716a48f21f79d42d5f21983f9119b6f7bfec7c3995679ad0b988d34b136a8ec5b9862e0a80eaf7c084343720fc616592529dbe4e128fb76ca0d17afc5714f806948aa289278095d24f36be5aa6eed898c55babe5b443d8353123d97377647054cf87e4a767ae8b78453664c5ee790f5951e7bac746e6a5ccb5b3bcf9be2c76522086c8a5"
 }
