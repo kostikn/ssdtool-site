@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 400,
+ "serial": 401,
  "modules": [
   {
    "family": "smi_nvme",
@@ -17703,6 +17703,61 @@
    "min_build": 240,
    "python_tag": "cp313-win_amd64",
    "note": "флэшки SM3267 без прошивки: процедуры служебного режима находятся по коду самой флэшки"
+  },
+  {
+   "family": "realtek",
+   "version": 31,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/realtek-31.ssdmod",
+   "size": 2663884,
+   "sha256": "4260dbf8284d83676fb2f6143b2e17cdec9eaab8382a0456fee4725e8bb7c415",
+   "modules": [
+    "controllers.realtek._shared.ram_patches",
+    "controllers.realtek._shared.started",
+    "controllers.realtek.rts5735dlq.committed_checkpoint",
+    "controllers.realtek.rts5735dlq.gui_actions",
+    "controllers.realtek.rts5735dlq.original_parameters",
+    "controllers.realtek.rts5735dlq.partial_source",
+    "controllers.realtek.rts5735dlq.plugin",
+    "controllers.realtek.rts5735dlq.ram_resume",
+    "controllers.realtek.rts5735dlq.ram_start",
+    "controllers.realtek.rts5735dlq.ram_start_diagnosis",
+    "controllers.realtek.rts5735dlq.ram_start_stub",
+    "controllers.realtek.rts5735dlq.ram_window",
+    "controllers.realtek.rts5735dlq.recovery_backend",
+    "controllers.realtek.rts5735dlq.recovery_pipeline",
+    "controllers.realtek.rts5735dlq.retry_sequence_layout",
+    "controllers.realtek.rts5735dlq.schema_search",
+    "controllers.realtek.rts5735dlq.service_dump",
+    "controllers.realtek.rts5735dlq.single_segment_source",
+    "controllers.realtek.rts5735dlq.snapshot_cache",
+    "controllers.realtek.rts5735dlq.staged_backend",
+    "controllers.realtek.rts5735dlq.staged_reader",
+    "controllers.realtek.rts5735dlq.tester_read",
+    "controllers.realtek.rts5735dlq.translator_evidence",
+    "controllers.realtek.rts5735dlq.uart_loop",
+    "controllers.realtek.rts5766dl.cloud_patches",
+    "controllers.realtek.rts5766dl.detect",
+    "controllers.realtek.rts5766dl.flash_id",
+    "controllers.realtek.rts5766dl.gui_actions",
+    "controllers.realtek.rts5766dl.jmicron",
+    "controllers.realtek.rts5766dl.nvme_identity",
+    "controllers.realtek.rts5766dl.operations",
+    "controllers.realtek.rts5766dl.passport",
+    "controllers.realtek.rts5766dl.plugin",
+    "controllers.realtek.rts5766dl.protocol",
+    "controllers.realtek.rts5766dl.ram_button",
+    "controllers.realtek.rts5766dl.ram_start",
+    "controllers.realtek.rts5766dl.session"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-02T20:19:58+05:00",
+   "min_build": 240,
+   "python_tag": "cp313-win_amd64",
+   "note": "RTS5766: прошивка запущена и восстанавливает таблицы - честная строка, без перезапуска повторным нажатием"
   }
  ],
  "revoked": [
@@ -17783,6 +17838,6 @@
    "version": 24
   }
  ],
- "issued": "2026-12-02T19:41:41+05:00",
- "sig": "0f4bdcae4a1c899eddd3c92d785d46849e920daf2b3407aa0795e4b737d9ac60bcee24de799517e1d3dc70d6caf74013ce8ef02eb34d151c29f9fe7edd5e360811b20fb875c99a39c74f3b2689ed8019266b450608731e4766586548cd8a0ce0ebe051dadb897fbb071befb76e8ee73b884611bf90460f8e156e1de63f3003f1dc871b3edff0e72347c6dbc3141b28510349337343b11c1f943f36e597c6035328de8a5cb5aa0227c176a6204cad80d0de99444e7335bb9b3660d55cbf7f01cd8d7dcd023fb22f59024d71950d3a9c32058ed865416467cd6ceb8f5427b1299c65a36a0f56d33fe1c0125a7667493c9f3800b0020db610ef58dc1d2285eac22f21e39648b1cdb6ed402c051854a36eb64a7a9b7eae4165992574b2c4e8ddcb45b2b7d7b82eb404433738fd7e8feabce370b8f8fdf17f920d896e1cc8c9ad4a52c81270709b241306d0db683904e23bb4f4db4502172199b4d4eebbb596c50985bf44ce059abd733101afb95a6e532ad1a544d2f236bc9770b8dd18e04521378a"
+ "issued": "2026-12-02T20:21:39+05:00",
+ "sig": "88409a4248776a97b73b77cc4a1cb5a9b2703a8fdc566ebb0d870d6afc7c45462d12e0c77622608adb04a5ad38faeb7c54b3da533098532c3f5f53e1c225af5735e65833ee6c47deb3b8dd88d275254eaea4610a0338c75d4e0d765e0be614dcc95f57904f9ba9693a44c000d1ddc871cec26cb503b1526c6893c36ef36984cd6fdb22738462b742c506f0040ec5c4f7a6d16c587f2be21d1eefeddd739ffa91e7703a7fb7f1e753b049145b5c1b967ce8ceee9ed86c02b8b35445879ace55f63d669e8a6eb06c2d3af10e80af7ef107715f911585938f5da5615f0dbeee48960055f6ccb83d7ce8eed825be304d713a76dd0d22363008dfddb8fa6390a6e49ed4ecee545d4cf0aed9c76c2b15cd3b173c6bdc1884966854d0ffda603138651e957a0ca904ec36430969466f90129473586a6c8195f05b798716661baf919d9a11ec66721d81e83355ea4c63d64148a138bd30be7fb30aaf4caca2b226ddcd1bbf78a0e759ae837492e2036bdb34749c766c9b68f9220779063b5180c42ba662"
 }
