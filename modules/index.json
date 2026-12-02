@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 389,
+ "serial": 390,
  "modules": [
   {
    "family": "smi_nvme",
@@ -16557,6 +16557,57 @@
    "cases": [
     "I-2026-1202-01-40D2"
    ]
+  },
+  {
+   "family": "maxio",
+   "version": 105,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/maxio-105.ssdmod",
+   "size": 5273337,
+   "sha256": "4ba1ef1b9f6c66d7d06eaf160ac946e10740139270a812c98f1a17771d5bc260",
+   "modules": [
+    "controllers.maxio._shared.start_stops",
+    "controllers.maxio.map1202.bridge_wake",
+    "controllers.maxio.map1202.gui_actions",
+    "controllers.maxio.map1202.ram_patches",
+    "controllers.maxio.map1202.ram_start",
+    "controllers.maxio.map1202.start_heads",
+    "controllers.maxio.map1202.write_guard",
+    "controllers.maxio.mas1102.binding",
+    "controllers.maxio.mas1102.capture",
+    "controllers.maxio.mas1102.codeblock_keep",
+    "controllers.maxio.mas1102.fw_flash_id",
+    "controllers.maxio.mas1102.gdp_build",
+    "controllers.maxio.mas1102.gui_actions",
+    "controllers.maxio.mas1102.l2p",
+    "controllers.maxio.mas1102.label_dialect",
+    "controllers.maxio.mas1102.mode_probe",
+    "controllers.maxio.mas1102.native_rr",
+    "controllers.maxio.mas1102.p2l",
+    "controllers.maxio.mas1102.pagekey",
+    "controllers.maxio.mas1102.pagekey_table",
+    "controllers.maxio.mas1102.patch",
+    "controllers.maxio.mas1102.power_state",
+    "controllers.maxio.mas1102.progress",
+    "controllers.maxio.mas1102.protocol",
+    "controllers.maxio.mas1102.ram_plan",
+    "controllers.maxio.mas1102.ram_start",
+    "controllers.maxio.mas1102.read_plan",
+    "controllers.maxio.mas1102.reflash",
+    "controllers.maxio.mas1102.save_fw",
+    "controllers.maxio.mas1102.seed_probe",
+    "controllers.maxio.mas1102.service",
+    "controllers.maxio.mas1102.start_check",
+    "controllers.maxio.mas1102.translator"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-02T13:31:25+05:00",
+   "min_build": 240,
+   "python_tag": "cp313-win_amd64",
+   "note": "MAP1202: первое чтение и пульс под захватом USB через общий слой, слова ожидания запуска"
   }
  ],
  "revoked": [
@@ -16637,6 +16688,6 @@
    "version": 24
   }
  ],
- "issued": "2026-12-02T12:14:04+05:00",
- "sig": "916fd43bebd86c2ab8fa588bfaf53f77877c3656c56fa769abac763425be6987ea3ee617304bc81ca908dcb46bb88bd9a1ed206584c1a44f0e37f32f493a152070c353520b5116a8ff450fe20d6c81fa808c21106d45da538fc6997349e2c06afbdb007abeed5de55c03d3cac6904263b9da1ae1a213de095352dedd7e5f74315154604ce58f2538118803af03a62794fb46b1f6946cd316db61c359de339cb30356908c0f1de7f0cf1dd90fd704aeb39666c95dad6246f4fee1354d2583e62a584de31de26659fe97e7568546167dc529f1bd4811bcf7874bf3d40967d324a557f19ee51c5900cb0da136e6cf1f4c9150b3c1c95e1dc1cb9d5217f28d93bd81fd8babd57f753af34c33bcae1d94961360f19f39bbbd0d32537b3b8bba551230430a4c2b337d23b7a2284cc173c099ea1cb4a4cedf5b47d54dac5d1ed91b5c5fbef84f59410bd7702ca828e677cbf388e6fe3bc24d7343b3f53deeb857037867dfc4a36af3ca67068e38f6414d439e62cb7799a5153077177f3b72632f2fd3c5"
+ "issued": "2026-12-02T13:33:16+05:00",
+ "sig": "7f472ccdb1757d82953425aea06c884176a834dae53f5484db9889d0c6efb90bf7c012992e662a11d8b9559194a0a390141afcf99f84b911834d849b7f26e073fb1abd54bd4ceced70a124dc1e69162f0453a026f6384ea726b51897de43f07b3fdd3bbc9a7f763a2eb548e66a91e3f9de7813bf5611ff8e2321c5ed3991599c152296376dd6761120cef965d64882717f9b3a265b5e47002e8f6b34bcb958205497c73b2d26f4755b8185036dcfed628a863ff5c15e661f88fc73544a249e3e239ead8408dfd33fae50e04cc0cf467c25cf264ae596d3bcc926590f4b2f14e88ef7d3bb5a7d6d7802beea0457b9ed1fd70354d5b98b1f2366463eab708aab739f3770631f7d5a1aa4c764fa304b7f273ffc3f73b572c225f1d54f79a1f2ca5a1e8eec73e7736e89e1a5773162e1e9090b93f22b4034b64e6255939ddbb0f3ab312a232c8456dcf3425b679f78b62451c9bccbc7975b53014b6c3d220e927097dc58cbcd48c2baacbaa876fb9b2767a7e7fce639e9f38a4b785ed6d495f4cd15"
 }
