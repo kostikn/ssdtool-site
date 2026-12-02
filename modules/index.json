@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 401,
+ "serial": 402,
  "modules": [
   {
    "family": "smi_nvme",
@@ -17758,6 +17758,57 @@
    "min_build": 240,
    "python_tag": "cp313-win_amd64",
    "note": "RTS5766: прошивка запущена и восстанавливает таблицы - честная строка, без перезапуска повторным нажатием"
+  },
+  {
+   "family": "maxio",
+   "version": 106,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/maxio-106.ssdmod",
+   "size": 5271786,
+   "sha256": "0ab5911829f1fc0aa5ffad9dcfd1ffc66c04c85b2c07c6d9e787771797e381ca",
+   "modules": [
+    "controllers.maxio._shared.start_stops",
+    "controllers.maxio.map1202.bridge_wake",
+    "controllers.maxio.map1202.gui_actions",
+    "controllers.maxio.map1202.ram_patches",
+    "controllers.maxio.map1202.ram_start",
+    "controllers.maxio.map1202.start_heads",
+    "controllers.maxio.map1202.write_guard",
+    "controllers.maxio.mas1102.binding",
+    "controllers.maxio.mas1102.capture",
+    "controllers.maxio.mas1102.codeblock_keep",
+    "controllers.maxio.mas1102.fw_flash_id",
+    "controllers.maxio.mas1102.gdp_build",
+    "controllers.maxio.mas1102.gui_actions",
+    "controllers.maxio.mas1102.l2p",
+    "controllers.maxio.mas1102.label_dialect",
+    "controllers.maxio.mas1102.mode_probe",
+    "controllers.maxio.mas1102.native_rr",
+    "controllers.maxio.mas1102.p2l",
+    "controllers.maxio.mas1102.pagekey",
+    "controllers.maxio.mas1102.pagekey_table",
+    "controllers.maxio.mas1102.patch",
+    "controllers.maxio.mas1102.power_state",
+    "controllers.maxio.mas1102.progress",
+    "controllers.maxio.mas1102.protocol",
+    "controllers.maxio.mas1102.ram_plan",
+    "controllers.maxio.mas1102.ram_start",
+    "controllers.maxio.mas1102.read_plan",
+    "controllers.maxio.mas1102.reflash",
+    "controllers.maxio.mas1102.save_fw",
+    "controllers.maxio.mas1102.seed_probe",
+    "controllers.maxio.mas1102.service",
+    "controllers.maxio.mas1102.start_check",
+    "controllers.maxio.mas1102.translator"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-02T20:27:24+05:00",
+   "min_build": 240,
+   "python_tag": "cp313-win_amd64",
+   "note": "MAS1102: после ошибки чтения - только пауза без команд диску; Flash ID в прошивке - каналы 0-1; MAP1202: остановка при чтении служебной таблицы опознаётся"
   }
  ],
  "revoked": [
@@ -17838,6 +17889,6 @@
    "version": 24
   }
  ],
- "issued": "2026-12-02T20:21:39+05:00",
- "sig": "88409a4248776a97b73b77cc4a1cb5a9b2703a8fdc566ebb0d870d6afc7c45462d12e0c77622608adb04a5ad38faeb7c54b3da533098532c3f5f53e1c225af5735e65833ee6c47deb3b8dd88d275254eaea4610a0338c75d4e0d765e0be614dcc95f57904f9ba9693a44c000d1ddc871cec26cb503b1526c6893c36ef36984cd6fdb22738462b742c506f0040ec5c4f7a6d16c587f2be21d1eefeddd739ffa91e7703a7fb7f1e753b049145b5c1b967ce8ceee9ed86c02b8b35445879ace55f63d669e8a6eb06c2d3af10e80af7ef107715f911585938f5da5615f0dbeee48960055f6ccb83d7ce8eed825be304d713a76dd0d22363008dfddb8fa6390a6e49ed4ecee545d4cf0aed9c76c2b15cd3b173c6bdc1884966854d0ffda603138651e957a0ca904ec36430969466f90129473586a6c8195f05b798716661baf919d9a11ec66721d81e83355ea4c63d64148a138bd30be7fb30aaf4caca2b226ddcd1bbf78a0e759ae837492e2036bdb34749c766c9b68f9220779063b5180c42ba662"
+ "issued": "2026-12-02T20:29:29+05:00",
+ "sig": "7b0d33de8515870401e2ae9fb4528af026ab55185848b6108a35d44727f82e57210179130ebefc093d0b24ce598ad6ef9c014c901bc1d163f29f92a2a35294cd90d093195f62c4d1f9e3ef3b68fcd797757f2c32ae8b3ea13043832326674343a30d313954052d0273bd1bb4cf3456aeb806fa41e0590ee2fd4f636b5a2f6bc2f164493fd053f1194bbd2d486a71b2104985a35ece057054488572966d3d3e1fb25d4db161580d38b36614340cb286c88a4a9c7c15d00eb755b08a255c3e33fc7c9f476d22ef6d5fe219c820206e72fa508f24ed0dd94808d0932c4844c787524b481fd7b1df858f6667574c3fac8c4bbb805b535d8f86f67d4b4da8439aab7158ded511c655022ab74769179d89a49d91f0d5a42ea95d15e4e2e3bd09d86c135f34562c575c583e6838969624690aace19359273e5ce0dfb92ed7632cc992631824c400ce4d90d88fa561e022e7b5913a07f577d1e7e58010b7ddb186ebbce6235a209d12b4faedcf7a3371f580e9b18dd5372a7daeca19de5bd077a561246a"
 }
