@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 411,
+ "serial": 412,
  "modules": [
   {
    "family": "smi_nvme",
@@ -18743,6 +18743,59 @@
    "min_build": 240,
    "python_tag": "cp313-win_amd64",
    "note": "слой режимов SMI: ROMDEBUG распознаётся до штатной прошивки, SM2258H в графе"
+  },
+  {
+   "family": "maxio",
+   "version": 108,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/maxio-108.ssdmod",
+   "size": 5330391,
+   "sha256": "3da3c1775eb22954c3e3c62193b62f3a76d9d61f563ef229a2225f61be82f535",
+   "modules": [
+    "controllers.maxio._shared.start_stops",
+    "controllers.maxio.map1202.bridge_wake",
+    "controllers.maxio.map1202.gui_actions",
+    "controllers.maxio.map1202.modes",
+    "controllers.maxio.map1202.ram_patches",
+    "controllers.maxio.map1202.ram_start",
+    "controllers.maxio.map1202.start_heads",
+    "controllers.maxio.map1202.write_guard",
+    "controllers.maxio.mas1102.binding",
+    "controllers.maxio.mas1102.capture",
+    "controllers.maxio.mas1102.codeblock_keep",
+    "controllers.maxio.mas1102.fw_flash_id",
+    "controllers.maxio.mas1102.gdp_build",
+    "controllers.maxio.mas1102.gui_actions",
+    "controllers.maxio.mas1102.l2p",
+    "controllers.maxio.mas1102.label_dialect",
+    "controllers.maxio.mas1102.mode_probe",
+    "controllers.maxio.mas1102.modes",
+    "controllers.maxio.mas1102.native_rr",
+    "controllers.maxio.mas1102.p2l",
+    "controllers.maxio.mas1102.pagekey",
+    "controllers.maxio.mas1102.pagekey_table",
+    "controllers.maxio.mas1102.patch",
+    "controllers.maxio.mas1102.power_state",
+    "controllers.maxio.mas1102.progress",
+    "controllers.maxio.mas1102.protocol",
+    "controllers.maxio.mas1102.ram_plan",
+    "controllers.maxio.mas1102.ram_start",
+    "controllers.maxio.mas1102.read_plan",
+    "controllers.maxio.mas1102.reflash",
+    "controllers.maxio.mas1102.save_fw",
+    "controllers.maxio.mas1102.seed_probe",
+    "controllers.maxio.mas1102.service",
+    "controllers.maxio.mas1102.start_check",
+    "controllers.maxio.mas1102.translator"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-03T12:24:59+05:00",
+   "min_build": 240,
+   "python_tag": "cp313-win_amd64",
+   "note": "слой режимов MAS1102/MAP1202: в ПЗУ командой до питания"
   }
  ],
  "revoked": [
@@ -18823,6 +18876,6 @@
    "version": 24
   }
  ],
- "issued": "2026-12-03T11:58:03+05:00",
- "sig": "72f27899abf955d3f7ea58358f97a7d2f4d2c995be7540b01be4ec985aa65b16b42f220c856da137f43e3ff045923002b868b6d53ffb43d6330e3fde5c79408a53344180186a8f0d9d02459b948e0401791d1085e46ede2ff73ea6c494d393619007c01871b23a0504b98edd7c11ec20e74346441b4085860725697de9c67493c6d5ea096e5bc878f09cc7334d39301640036f21f383461b18cf3d8269b93a9e2d7229cee8ded632b0cc2f0c45ad61d34f5b53b1006dd8bca678e6b8e746005b177b2d140d5b1ac11ebb22e6d83b43c3b5855202c9d4dc65b8b5cb3aa4dfdef02a170690163b0de53c154ec584f16dc576c6fa88b99203ead8461b4f81af197bbfeb3c9ad1a2c7c339f67981c13e78a433f37b85b302e10d47c3c37ee216877f32f486076cc8e577a8f775e7a36c901fb6a564f0867a61ffba254f50b2fb8c0332ded7367ba7a023840b645a63435e49ed4bb969d1ed946c3c51a9a13a4252a1d9938201448777d3a67714170b2815bc5e6246044f5163f390dbee5a7ec5777a"
+ "issued": "2026-12-03T12:26:39+05:00",
+ "sig": "561bd7fa3ba7ffb5c929cf75a178cd313d30a4167a383f52efc9dbedf285ce41c18c968b28e3abc3002f463b5906e39025269301a9d1a539734057a46cf557172884cc1f88301315f73d08ef80a88c1a04dec30301f74ab4ff5fdb22545b8ca8b0422502fe9a375b8dc0a4cf4a7d6a369b961c704b1562d18caf5fbc698508b0e9fa2f993b93bbe6a1cb0f9b9d076bb7d3ad364ca804be4464bf0e102a2081128fac8ea07bd9366b778fae9d8fa83354ec66e2a4a2557796554e6da914e9f0a2d18f075992d509293fd5b58977036dd0c5c02b5cffe38fccf98d2a4d5deb409e2054dc467237c62026c770d8e3a17c77d468cb6ea479b7a0923e78897fee0e0bbec5ebb79c945ea31cbc4b227b719c0dce48aaa43de9b441124970276906d2856ccf51c76a4db12ee0650d09214a096a2c83831aab9d4821cc7eef89bfdea567d623334f83642c9aeb614f3cc4828867bb25c8ca8ba9ec67b40fd06e77b1c365a9cccb6e69529f9a4ccc17926ee47b47f50bf9607a1b8ae87d5b4221d69c7ba5"
 }
