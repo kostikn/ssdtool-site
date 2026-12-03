@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 413,
+ "serial": 414,
  "modules": [
   {
    "family": "smi_nvme",
@@ -18852,6 +18852,56 @@
    "min_build": 240,
    "python_tag": "cp313-win_amd64",
    "note": "RTS5766: чтение NAND под ПЗУ, паспорт из служебной области, сохранение служебной области"
+  },
+  {
+   "family": "phison",
+   "version": 35,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/phison-35.ssdmod",
+   "size": 2776535,
+   "sha256": "985aa5eddb1103dbc6f9e8ea9e1a3c24da7ab840373c1d0ca0e3f9bbd49fb043",
+   "modules": [
+    "controllers.phison._shared.detect",
+    "controllers.phison._shared.loader",
+    "controllers.phison._shared.neighbours",
+    "controllers.phison._shared.passport_reader",
+    "controllers.phison._shared.sa",
+    "controllers.phison._shared.sa_firmware",
+    "controllers.phison._shared.sa_passport",
+    "controllers.phison._shared.session",
+    "controllers.phison.as2258.loader",
+    "controllers.phison.as2258.passport_reader",
+    "controllers.phison.ps3111.api",
+    "controllers.phison.ps3111.burner_reader",
+    "controllers.phison.ps3111.cluster_codec",
+    "controllers.phison.ps3111.crash_analysis",
+    "controllers.phison.ps3111.firmware_package",
+    "controllers.phison.ps3111.firmware_update",
+    "controllers.phison.ps3111.firmware_writer",
+    "controllers.phison.ps3111.gui_actions",
+    "controllers.phison.ps3111.live_memory",
+    "controllers.phison.ps3111.modes",
+    "controllers.phison.ps3111.nand_build",
+    "controllers.phison.ps3111.nand_translator",
+    "controllers.phison.ps3111.native_sa_writer",
+    "controllers.phison.ps3111.plugin",
+    "controllers.phison.ps3111.ram_analysis",
+    "controllers.phison.ps3111.ram_boot",
+    "controllers.phison.ps3111.ram_snapshot",
+    "controllers.phison.ps3111.recovery",
+    "controllers.phison.ps3111.restart",
+    "controllers.phison.ps3111.revive",
+    "controllers.phison.ps3111.sa_diagnosis",
+    "controllers.phison.ps3111.start_fixes"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-03T12:42:05+05:00",
+   "min_build": 240,
+   "python_tag": "cp313-win_amd64",
+   "note": "слой режимов PS3111: в ПЗУ командой до питания"
   }
  ],
  "revoked": [
@@ -18932,6 +18982,6 @@
    "version": 24
   }
  ],
- "issued": "2026-12-03T12:33:19+05:00",
- "sig": "411c3d92b1624945d841ab511d054b655efe45135a258d1a6590be55b5dcba179c750c35800883ad1ccedbf1ba1235ba8b5b1f80c110ff14d6b2858915ca4f6cd82e81677ae91febe6104b0f40c3db8513b75b806adfee9881ba94ed2f1270415af40d0929ac1c5b42ba14f46c386ce13491c66767e305634f26c7141fef3b9fa7e244b230922be2e644c46d019c09805a72f983248a4e550297b03962834a02400fa6ede7e4ab1c387e1b3bef7cddcfb58b1745ba435b72a5741d3c077d807f938d9151c0865115210c1fe07e4b6c23b25a363653a6f48c2fb5ad45dab1a04a8d6649f20360740d5e335038103b7de623caa63d4f71c26ad9ccc630e61293259227936b5bc840f23f2eedaf1ff7bddb339a45c5b4c230e8f5c89d68583c46637aa26f44b46ff3df4ff8052aecfd5abefec5b1cad08a8efc92f6dc91804b885048e7fb6e1e2fb21a16ef5e0ce710fef3012b7e6ded899522ae83644ebad16869fc85ea9f5c1c611e3d1efa1d3943b986aa2a7d4c79f89c8c8c6cae9a9506e544"
+ "issued": "2026-12-03T12:43:35+05:00",
+ "sig": "39ed97dd7eb950a8e2ea7f445ac5d3fa68c28f6583e0735c4f4272c874aa6bb665109b94a54835c12d8391a0923a7ce888a30eaa9ae94e71740fbd99cc3aee167be92c330025c023d853812164ed770dddbd0404bf79f000ed162a59fb0c171e30a1f951c7a46cba437dcbbab81ae1e1dfd756c0bb4b4699d7c281d1f286810d4af404f57f2c67c942d88f34bd673d0370ae0d9f611e002346f27aa9a235040a5e81f8f67169c630eb9bc9aeb210d765e41d7dec9718fdc51f96d5b24574c0295c185d4448cb7b8be5bffaec938c363316c5ce6e8f00a35d7874ed7c4cf0b74047a9bd89de8dfa58fd38bfb5332f45d9e16240754d99dbbc3b6a99884a3543d0e2adbb0b4c2a851cb2d3ae094d7893b91c30f0e06a2579b0ec1a48b97f6597296160d796be82b090279ed2bfe225c2b9c0de60275d521cb8df868a43cb431c6ffea4e7ebfa1f9bbaec63ad089955f3977cd32796b8c21314d28823825ec51120f2d0fd7c10df39b18f1b67e5d460ae8273c0e18f233b60fb2c1b53ed108560f7"
 }
