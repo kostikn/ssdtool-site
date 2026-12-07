@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 418,
+ "serial": 419,
  "modules": [
   {
    "family": "smi_nvme",
@@ -19194,6 +19194,59 @@
    "min_build": 240,
    "python_tag": "cp313-win_amd64",
    "note": "PS2251: подготовка флешки по меткам — транслятор и источник для образа"
+  },
+  {
+   "family": "maxio",
+   "version": 109,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/maxio-109.ssdmod",
+   "size": 5426745,
+   "sha256": "d58c670e10a61776ef32a76fb3ae5280600b3fc18eeb52225a4d08ed195ff560",
+   "modules": [
+    "controllers.maxio._shared.start_stops",
+    "controllers.maxio.map1202.bridge_wake",
+    "controllers.maxio.map1202.gui_actions",
+    "controllers.maxio.map1202.modes",
+    "controllers.maxio.map1202.ram_patches",
+    "controllers.maxio.map1202.ram_start",
+    "controllers.maxio.map1202.start_heads",
+    "controllers.maxio.map1202.write_guard",
+    "controllers.maxio.mas1102.binding",
+    "controllers.maxio.mas1102.capture",
+    "controllers.maxio.mas1102.codeblock_keep",
+    "controllers.maxio.mas1102.fw_flash_id",
+    "controllers.maxio.mas1102.gdp_build",
+    "controllers.maxio.mas1102.gui_actions",
+    "controllers.maxio.mas1102.l2p",
+    "controllers.maxio.mas1102.label_dialect",
+    "controllers.maxio.mas1102.mode_probe",
+    "controllers.maxio.mas1102.modes",
+    "controllers.maxio.mas1102.native_rr",
+    "controllers.maxio.mas1102.p2l",
+    "controllers.maxio.mas1102.pagekey",
+    "controllers.maxio.mas1102.pagekey_table",
+    "controllers.maxio.mas1102.patch",
+    "controllers.maxio.mas1102.power_state",
+    "controllers.maxio.mas1102.progress",
+    "controllers.maxio.mas1102.protocol",
+    "controllers.maxio.mas1102.ram_plan",
+    "controllers.maxio.mas1102.ram_start",
+    "controllers.maxio.mas1102.read_plan",
+    "controllers.maxio.mas1102.reflash",
+    "controllers.maxio.mas1102.save_fw",
+    "controllers.maxio.mas1102.seed_probe",
+    "controllers.maxio.mas1102.service",
+    "controllers.maxio.mas1102.start_check",
+    "controllers.maxio.mas1102.translator"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-07T12:18:44+05:00",
+   "min_build": 243,
+   "python_tag": "cp313-win_amd64",
+   "note": "MAS1102: повторы чтения с другими порогами больше не выключаются по страницам карты блоков; перед дочиткой трудных страниц проверяются заново"
   }
  ],
  "revoked": [
@@ -19274,6 +19327,6 @@
    "version": 24
   }
  ],
- "issued": "2026-12-03T14:57:25+05:00",
- "sig": "951cff5447ab5c406c1f2b16b756764c4e9d70d3d5c31e964ae192fd93c507720bc0902862633ec0b605029361c46e04b8c1772db70bd22dec3c7e95e413aa7edfd0b5ddd98cc0e7d30a9015229f19527c41c555257596da343ad0c1d5287f27a1f34354d3202c1381ec778f9596af4ee77dbd85802cf37f62f63f438555a4fc1f0f9afb56f4f84804c784d12682f2798265d918f18a278eec8174de98b08dcc51b1574b7332bbf96ae84c1ad84586ad0d1fdac89fe32ad08ec6f578d7b2fc754b8a99fd4af7d5c40d567c01742fdd8339bb55bbb9e10c7fddddb87c313d989b68b6f7cb23bc818f77df70c2c0f72ab641c1b5ddf0b0b502e5f153e8f16ca86d0c16519073e3404ac2dc62cebc333a74b8eccfc042f2255a242d797c95dda65d05d235b9f3ee73ad88ea093db759c8e89705f1ff8a4499bdedbbd5dec1a5e1b6c73e05b2e940f06f61758e0010ba4990bae9a3d6a4357553480ed578ccd355d7c0ac8831bbba39564338ac65c647d7dfb603929e115333d5ece9853bb6f77faa"
+ "issued": "2026-12-07T12:20:06+05:00",
+ "sig": "45f1ad9861a71d941afec39e65937dd82145514f80a034622131527621b1ebbad2e06a1ab312364014c564881a195c146447d7ec63780c568ec49d797fae30bc1af7daba7c2dc969275f50703f7f0339a53f85b2e47ba8f807a58f8f36bf8137c68e34e1c10dbe6316e83953ce661124c1cdaa593e4a7f65234ccdf3ce6ea54624dfb9d29234056de63a7ccc5271a8f0c6793f9db69857c7075dc97cc3dd23fdd4ee0b975d0101c2275188677e670f2135f1136e8dd9d0d87e78edcd2521b309ca271794bc4d64663d218dbd673512347c9035fbf6e35090ae8f9f35cd0cc4c11dadc661b8b0a08f39237987b51ec80f1ffd738943a1aa95d31eca0989ca3f951384a5dd9a9e3075f1a9a047cc6e1b4611a0ebcc6d881f34403170e9c9cfb1b3e66779a78b5af8dcf4d52c728fc09cab628169081bedc079a32608a6956cca2fe4643c17482529386d9893be9f7541c73a328ddafc038e662b1e5a8dbf67e4a64c85849cc4447e169a008d3aba8a641f1df2812e3c1f0166328b9491e55822f2"
 }
