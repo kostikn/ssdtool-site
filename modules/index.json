@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 426,
+ "serial": 427,
  "modules": [
   {
    "family": "smi_nvme",
@@ -19782,6 +19782,72 @@
    "cases": [
     "I-2026-1207-06-0ED5"
    ]
+  },
+  {
+   "family": "realtek",
+   "version": 38,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/realtek-38.ssdmod",
+   "size": 3939825,
+   "sha256": "ee77dccdf63304b8efd33c8c10bd37c97f1cf0be81b5291a17e8fd9ef60816db",
+   "modules": [
+    "controllers.realtek._shared.ram_patches",
+    "controllers.realtek._shared.started",
+    "controllers.realtek.rts5732dl.mapbuild",
+    "controllers.realtek.rts5732dl.old_data",
+    "controllers.realtek.rts5732dl.prepare",
+    "controllers.realtek.rts5732dl.refine",
+    "controllers.realtek.rts5732dl.rom_reader",
+    "controllers.realtek.rts5732dl.samsung_rr",
+    "controllers.realtek.rts5732dl.source",
+    "controllers.realtek.rts5735dlq.committed_checkpoint",
+    "controllers.realtek.rts5735dlq.gui_actions",
+    "controllers.realtek.rts5735dlq.original_parameters",
+    "controllers.realtek.rts5735dlq.partial_source",
+    "controllers.realtek.rts5735dlq.plugin",
+    "controllers.realtek.rts5735dlq.ram_resume",
+    "controllers.realtek.rts5735dlq.ram_start",
+    "controllers.realtek.rts5735dlq.ram_start_diagnosis",
+    "controllers.realtek.rts5735dlq.ram_start_stub",
+    "controllers.realtek.rts5735dlq.ram_window",
+    "controllers.realtek.rts5735dlq.recovery_backend",
+    "controllers.realtek.rts5735dlq.recovery_pipeline",
+    "controllers.realtek.rts5735dlq.retry_sequence_layout",
+    "controllers.realtek.rts5735dlq.schema_search",
+    "controllers.realtek.rts5735dlq.service_dump",
+    "controllers.realtek.rts5735dlq.single_segment_source",
+    "controllers.realtek.rts5735dlq.snapshot_cache",
+    "controllers.realtek.rts5735dlq.staged_backend",
+    "controllers.realtek.rts5735dlq.staged_reader",
+    "controllers.realtek.rts5735dlq.tester_read",
+    "controllers.realtek.rts5735dlq.translator_evidence",
+    "controllers.realtek.rts5735dlq.uart_loop",
+    "controllers.realtek.rts5766dl.cloud_patches",
+    "controllers.realtek.rts5766dl.detect",
+    "controllers.realtek.rts5766dl.flash_id",
+    "controllers.realtek.rts5766dl.gui_actions",
+    "controllers.realtek.rts5766dl.jmicron",
+    "controllers.realtek.rts5766dl.nvme_identity",
+    "controllers.realtek.rts5766dl.operations",
+    "controllers.realtek.rts5766dl.passport",
+    "controllers.realtek.rts5766dl.plugin",
+    "controllers.realtek.rts5766dl.protocol",
+    "controllers.realtek.rts5766dl.ram_button",
+    "controllers.realtek.rts5766dl.ram_start",
+    "controllers.realtek.rts5766dl.rom_nand",
+    "controllers.realtek.rts5766dl.session"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-07T17:59:24+05:00",
+   "min_build": 244,
+   "python_tag": "cp313-win_amd64",
+   "note": "RTS5732: остались ли старые данные - старым считается только то, что старше текущей карты; числа для сверки в журнале",
+   "cases": [
+    "I-2026-1207-08-0ED5"
+   ]
   }
  ],
  "revoked": [
@@ -19862,6 +19928,6 @@
    "version": 24
   }
  ],
- "issued": "2026-12-07T17:37:39+05:00",
- "sig": "6ed712fd861378d143418f43f2f0b30aebcb2bbde0d69eb539ce7449d18416e64c59eb0389de4b222013695f6a8870f387eaf9afc55f6a58c3c60fe1275082bda53f739c45780f38c138e55e97c6862f215b02134eaf6b7834133e7026c0bd84e2b973a93be2dda70c6a28113a8d27188989301909639675f979ca89d3eec546c7e7cd3bb0d99e76b5411207d990665d4fbf7de56f1a86c2f1a0ac60d2796a037f0dcdac83d6660a59c206f2a74529f6d1a0672bcee9c97c3be5823448fb0967ddaa336e029272cca4d36940029d7059a81e8a978483e9f8fb2b9ca9dab25c5bd79ff1ebd7edac6e3dada4b34d774118e394d73a28ecfa80433b03a6efbe20310151f2803508729af61050e26a760aaf317c3aee3af18b4c50a20cdc3640381293b3854621352352b37701a69bce7a09cbb9793c54e037ca8c425fe85f6a3b753ef10bfccfe2fb2157d1fc48fb8a7a06aab932243da5d53bdf9c3e030118951275cd8ad8c2733e7b92baac0816a0790212509884e0f8fe386d34f8914c798cd4"
+ "issued": "2026-12-07T18:01:37+05:00",
+ "sig": "7b08cdf42a0d38a2430d7cfb5e255096b8393b746c330b62bef52b402c11e001eed424d248eebe3b2b29eb3b0ffd355ed0e67a1d566ff98ff0c59ac7b626e21a9c4f3fd908763fbb174d9fd35c363b062e388d909b91cd71478d252732db783f60f0c02ec64201dbe278b143d19bed04a45b09029932a22ce66310405079cd43b3a6cdd7e336982179351327f5c63f7446e9d406a7c4a957eee672c32fc9a76f4d4e44a236ee428a76497914a2ea157c2d0546c3fc0c176eeed4f99fe9a77041d5bb093dd2562bb3b7c2c1666790bf2cf2e3c2fe7f1e7f9143dd70fd60f463e3b23a03c0bbc7cb67d4fee735e41c6c5431e2328f9d36cc594dcac9ed5256331fca76f87df617e034858ee8bd4385b816e51bc678e9443992ed677d5be41bc68693b8d0e4daf31cc410f70e9862d9ec09f0526d6a74d8e07a9db438994704384678e3518b4b49d5aff5d9e76e600cdc346b37742086addfe366d9168f3d36b3272a60b0fd8dbf500f90a180e35a306160e040e347f95eb5f4d233ee6fb7f02de1"
 }
