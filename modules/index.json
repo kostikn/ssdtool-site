@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 427,
+ "serial": 428,
  "modules": [
   {
    "family": "smi_nvme",
@@ -19848,6 +19848,73 @@
    "cases": [
     "I-2026-1207-08-0ED5"
    ]
+  },
+  {
+   "family": "realtek",
+   "version": 39,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/realtek-39.ssdmod",
+   "size": 4140113,
+   "sha256": "6f0678cc24af89d9b4080dd346b64dc1d977488fe8bb64f33876f3721c4d9fe5",
+   "modules": [
+    "controllers.realtek._shared.ram_patches",
+    "controllers.realtek._shared.started",
+    "controllers.realtek.rts5732dl.before_reinstall",
+    "controllers.realtek.rts5732dl.mapbuild",
+    "controllers.realtek.rts5732dl.old_data",
+    "controllers.realtek.rts5732dl.prepare",
+    "controllers.realtek.rts5732dl.refine",
+    "controllers.realtek.rts5732dl.rom_reader",
+    "controllers.realtek.rts5732dl.samsung_rr",
+    "controllers.realtek.rts5732dl.source",
+    "controllers.realtek.rts5735dlq.committed_checkpoint",
+    "controllers.realtek.rts5735dlq.gui_actions",
+    "controllers.realtek.rts5735dlq.original_parameters",
+    "controllers.realtek.rts5735dlq.partial_source",
+    "controllers.realtek.rts5735dlq.plugin",
+    "controllers.realtek.rts5735dlq.ram_resume",
+    "controllers.realtek.rts5735dlq.ram_start",
+    "controllers.realtek.rts5735dlq.ram_start_diagnosis",
+    "controllers.realtek.rts5735dlq.ram_start_stub",
+    "controllers.realtek.rts5735dlq.ram_window",
+    "controllers.realtek.rts5735dlq.recovery_backend",
+    "controllers.realtek.rts5735dlq.recovery_pipeline",
+    "controllers.realtek.rts5735dlq.retry_sequence_layout",
+    "controllers.realtek.rts5735dlq.schema_search",
+    "controllers.realtek.rts5735dlq.service_dump",
+    "controllers.realtek.rts5735dlq.single_segment_source",
+    "controllers.realtek.rts5735dlq.snapshot_cache",
+    "controllers.realtek.rts5735dlq.staged_backend",
+    "controllers.realtek.rts5735dlq.staged_reader",
+    "controllers.realtek.rts5735dlq.tester_read",
+    "controllers.realtek.rts5735dlq.translator_evidence",
+    "controllers.realtek.rts5735dlq.uart_loop",
+    "controllers.realtek.rts5766dl.cloud_patches",
+    "controllers.realtek.rts5766dl.detect",
+    "controllers.realtek.rts5766dl.flash_id",
+    "controllers.realtek.rts5766dl.gui_actions",
+    "controllers.realtek.rts5766dl.jmicron",
+    "controllers.realtek.rts5766dl.nvme_identity",
+    "controllers.realtek.rts5766dl.operations",
+    "controllers.realtek.rts5766dl.passport",
+    "controllers.realtek.rts5766dl.plugin",
+    "controllers.realtek.rts5766dl.protocol",
+    "controllers.realtek.rts5766dl.ram_button",
+    "controllers.realtek.rts5766dl.ram_start",
+    "controllers.realtek.rts5766dl.rom_nand",
+    "controllers.realtek.rts5766dl.session"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-07T19:01:20+05:00",
+   "min_build": 244,
+   "python_tag": "cp313-win_amd64",
+   "note": "RTS5732: остались ли старые данные - поиск данных до переустановки системы: время переустановки, прежний загрузочный сектор, записи о прежних файлах",
+   "cases": [
+    "I-2026-1207-09-0ED5"
+   ]
   }
  ],
  "revoked": [
@@ -19928,6 +19995,6 @@
    "version": 24
   }
  ],
- "issued": "2026-12-07T18:01:37+05:00",
- "sig": "7b08cdf42a0d38a2430d7cfb5e255096b8393b746c330b62bef52b402c11e001eed424d248eebe3b2b29eb3b0ffd355ed0e67a1d566ff98ff0c59ac7b626e21a9c4f3fd908763fbb174d9fd35c363b062e388d909b91cd71478d252732db783f60f0c02ec64201dbe278b143d19bed04a45b09029932a22ce66310405079cd43b3a6cdd7e336982179351327f5c63f7446e9d406a7c4a957eee672c32fc9a76f4d4e44a236ee428a76497914a2ea157c2d0546c3fc0c176eeed4f99fe9a77041d5bb093dd2562bb3b7c2c1666790bf2cf2e3c2fe7f1e7f9143dd70fd60f463e3b23a03c0bbc7cb67d4fee735e41c6c5431e2328f9d36cc594dcac9ed5256331fca76f87df617e034858ee8bd4385b816e51bc678e9443992ed677d5be41bc68693b8d0e4daf31cc410f70e9862d9ec09f0526d6a74d8e07a9db438994704384678e3518b4b49d5aff5d9e76e600cdc346b37742086addfe366d9168f3d36b3272a60b0fd8dbf500f90a180e35a306160e040e347f95eb5f4d233ee6fb7f02de1"
+ "issued": "2026-12-07T19:01:59+05:00",
+ "sig": "23096f48d72a3685e2f6e4bb9e28592eb7e23125f78fa6c95017e90a843c8268e8ba9c316e9f86be3b5ecb84b7be57b3761d5675fe898fafe4c5c6a97273288d2772af54f2ddc5f3f52a245d3a5fc75125663df1807ee414c8259ea773bf786bc0f6ca523a7c8f7979e5c3efaf379bbc7399cbacbab29aebe56c5c3eee0b6a8cd8d96f6f074ab7d8a8c5446f1a1c3e9e3a81a5f13084a8e67d3e3aa776918131786af5e5287e06456ab2cd629001cd05112239da9e5edd1b479df5676ce347cfd1bce479408618858f97809372160ea61def45721f290a6bbbb80d7f6ddd640c8e92147810f2d8f26a92930189676026ecc2747982e0cd9628d76825a929a2601e2e8420e3f97c55278a7d3167f8e8f5432ea3ae1b3a717355ec5e7995aa5edb66b92068ced41fe5c92a71cc6a849ab0ad22ca8ec2c5eb791bd9327783b2f4c7aa2d26ea9644d9360314dc9bf3af0ecbc42293464ae1fc3b2582154987e879012db1f1fa2929a6c58970a0acc40ebc6bf51187bdd653b64dcdd85dd42aeda9c7"
 }
