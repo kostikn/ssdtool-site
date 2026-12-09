@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 435,
+ "serial": 436,
  "modules": [
   {
    "family": "smi_nvme",
@@ -20416,6 +20416,63 @@
    "cases": [
     "I-2026-1208-10-5A1D"
    ]
+  },
+  {
+   "family": "maxio",
+   "version": 111,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/maxio-111.ssdmod",
+   "size": 5646235,
+   "sha256": "74e11120ee569af8f47ecc2df9f17d96fb5e46a85c2b098d670ebd1044b9fe6e",
+   "modules": [
+    "controllers.maxio._shared.start_stops",
+    "controllers.maxio.map1202.bridge_wake",
+    "controllers.maxio.map1202.gui_actions",
+    "controllers.maxio.map1202.modes",
+    "controllers.maxio.map1202.ram_patches",
+    "controllers.maxio.map1202.ram_start",
+    "controllers.maxio.map1202.start_heads",
+    "controllers.maxio.map1202.write_guard",
+    "controllers.maxio.mas1102.binding",
+    "controllers.maxio.mas1102.capture",
+    "controllers.maxio.mas1102.codeblock_keep",
+    "controllers.maxio.mas1102.fw_flash_id",
+    "controllers.maxio.mas1102.gdp_build",
+    "controllers.maxio.mas1102.gui_actions",
+    "controllers.maxio.mas1102.l2p",
+    "controllers.maxio.mas1102.label_dialect",
+    "controllers.maxio.mas1102.mode_probe",
+    "controllers.maxio.mas1102.modes",
+    "controllers.maxio.mas1102.native_rr",
+    "controllers.maxio.mas1102.p2l",
+    "controllers.maxio.mas1102.pagekey",
+    "controllers.maxio.mas1102.pagekey_table",
+    "controllers.maxio.mas1102.patch",
+    "controllers.maxio.mas1102.power_state",
+    "controllers.maxio.mas1102.progress",
+    "controllers.maxio.mas1102.protocol",
+    "controllers.maxio.mas1102.ram_plan",
+    "controllers.maxio.mas1102.ram_start",
+    "controllers.maxio.mas1102.read_plan",
+    "controllers.maxio.mas1102.reflash",
+    "controllers.maxio.mas1102.retry",
+    "controllers.maxio.mas1102.save_fw",
+    "controllers.maxio.mas1102.seed_probe",
+    "controllers.maxio.mas1102.service",
+    "controllers.maxio.mas1102.start_check",
+    "controllers.maxio.mas1102.translator"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-09T10:08:07+05:00",
+   "min_build": 246,
+   "python_tag": "cp313-win_amd64",
+   "note": "MAS1102: транслятор - ключ таблиц и вид указателя измеряются на диске",
+   "cases": [
+    "I-2026-1120-01-2843"
+   ]
   }
  ],
  "revoked": [
@@ -20500,6 +20557,6 @@
    "version": 43
   }
  ],
- "issued": "2026-12-08T23:33:41+05:00",
- "sig": "6fa933f0a747957fca6ed97691f4df65d5142c4e29adc574c0c2a12f96b1e91512f6160c55e75105c78bd4f68de46e4da753a59985a81272df5f9246b4a9fc26154966bc7e0a680ebc44b8768efa040bd9a4ccdb8e49df0f6dcbd662943ff86f3caa4b8f1ebf22f308bd0f6bf2da2abd94a67d8f834688098f1f01d750565294fc263272a818da38b146f7b851f92a20c29cad1efb8778a6a02ea815bc0a72e8274d3b0d620b119c3fcf002c2089b318cc46d0437ab95a3c628b412c58452e11c054c3677c73a9cc6e9a8cc6e5a6a7599e89c965cf3545f7fc2116bbb17c09ab4970c3ffff61656aa73842374db649d1cdd8b86cd544aa507068c02ad703b317cd258d6b8b72bd090c1f2907e5d32af1e88af335669bab4ebb09af3f6f7d1bfc14067555c850cb46208c58d81f89bd37b1046a6b925be6fea0f96f20e4ee1ca37224243f0f8475133b3c03dfbb428e3be8950bf4f80ceaa4b489e05b1d41da21c0e9ae66c4904af7f72e2cd15ba79f6215372df44269901cc98cb791429ff3fc"
+ "issued": "2026-12-09T10:10:01+05:00",
+ "sig": "1c741c85cfc0c67ed9f07c4832bcef9f3a90f38ef33edf63322434b214f24f4e3dfa98bd95e8784ab602f84fc91375e62d5aaa817a3dcfaff99ec10ffb4d068d14459ec32b2513b66bc10085d6ff7ef987a65dd6ddb1951fcd538633c41a76dac39f7555592c7b9e9b084fc8591cbaf06f6db0ab718b289d5d0e07733d4dc55313a7693ab0263b37941e43ecbade0b2f824a1e20704bae2f44c29f44d717c71a10719180d33e9bfd3981aae2cff7f85b874d19a115a69448016d314f09378440900242767247e33dea8404f539ebb0f2a71f43044a98275ae9f64e20a4a98474f128639a32a08aad86a58fac20caf2318e7ea085b543ef36003691bdbbe27c57d4a0786a2dd7e34740252b37b479de2b44597de6c34527b48b254a58a3ccbd667f977a5ffa37473041882c972441048288d2cfbcba69eff7f474744c913aeecb20fb959095f44bcf7a9f0fd11894f7c7f4663c3081532683b209d2e4bbe116e6f859399e141563613abf18d928e218b84c52b1c8278dcd34ecc68af4a700328d"
 }
