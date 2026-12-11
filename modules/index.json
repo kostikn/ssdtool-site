@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 458,
+ "serial": 459,
  "modules": [
   {
    "family": "smi_nvme",
@@ -22688,6 +22688,69 @@
    "min_build": 246,
    "python_tag": "cp313-win_amd64",
    "note": "SMI: правки запуска под диск сверяются с облаком при нажатии кнопки"
+  },
+  {
+   "family": "maxio",
+   "version": 116,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/maxio-116.ssdmod",
+   "size": 6244558,
+   "sha256": "3e3b84bc3dfd92f70c6ea5f2dfddb8a9576b73f758b1615dce31c77e5096fce1",
+   "modules": [
+    "controllers.maxio._shared.start_stops",
+    "controllers.maxio.map1202.bridge_wake",
+    "controllers.maxio.map1202.codeblock",
+    "controllers.maxio.map1202.gui_actions",
+    "controllers.maxio.map1202.modes",
+    "controllers.maxio.map1202.passport",
+    "controllers.maxio.map1202.ram_patches",
+    "controllers.maxio.map1202.ram_start",
+    "controllers.maxio.map1202.save_fw",
+    "controllers.maxio.map1202.start_heads",
+    "controllers.maxio.map1202.write_guard",
+    "controllers.maxio.mas1102.binding",
+    "controllers.maxio.mas1102.capture",
+    "controllers.maxio.mas1102.codeblock_keep",
+    "controllers.maxio.mas1102.fw_flash_id",
+    "controllers.maxio.mas1102.gdp_build",
+    "controllers.maxio.mas1102.gui_actions",
+    "controllers.maxio.mas1102.l2p",
+    "controllers.maxio.mas1102.label_dialect",
+    "controllers.maxio.mas1102.leaf_history",
+    "controllers.maxio.mas1102.mode_probe",
+    "controllers.maxio.mas1102.modes",
+    "controllers.maxio.mas1102.native_rr",
+    "controllers.maxio.mas1102.p2l",
+    "controllers.maxio.mas1102.pagekey",
+    "controllers.maxio.mas1102.pagekey_table",
+    "controllers.maxio.mas1102.patch",
+    "controllers.maxio.mas1102.power_state",
+    "controllers.maxio.mas1102.progress",
+    "controllers.maxio.mas1102.protocol",
+    "controllers.maxio.mas1102.ram_plan",
+    "controllers.maxio.mas1102.ram_start",
+    "controllers.maxio.mas1102.read_plan",
+    "controllers.maxio.mas1102.reflash",
+    "controllers.maxio.mas1102.rerun",
+    "controllers.maxio.mas1102.retry",
+    "controllers.maxio.mas1102.save_fw",
+    "controllers.maxio.mas1102.seed_probe",
+    "controllers.maxio.mas1102.service",
+    "controllers.maxio.mas1102.start_check",
+    "controllers.maxio.mas1102.state_marks",
+    "controllers.maxio.mas1102.translator"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-11T16:56:50+05:00",
+   "min_build": 246,
+   "python_tag": "cp313-win_amd64",
+   "note": "MAP1202: копии прошивки, разные только паспортом, запуску из ОЗУ не мешают",
+   "cases": [
+    "I-2026-1211-02-9C39"
+   ]
   }
  ],
  "revoked": [
@@ -22776,6 +22839,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-11T15:14:34+05:00",
- "sig": "972333952c0d941d995863ce436735c9e3da0cfcfa53f0e45d574727b54079f333d9514072243fcc75036a755aeb9e0c3d3d6adf6a41b2f479942c4bcc9aa4d8f2c167cd38b69943058527bbe49ec869c6220f0d641f62f9774cc525a9e54cb2e3d8d963d7ca9f44c642030b8a6a7ac1b2afdaedc0e353d57023f52ac34b47dc5544c00f88be24641e4d588e2c6e1d6fb7e8c3e4d8281dad299914e4985358e0e57431578ccd3c1aa1576884b794979df2120a44f0289466dd5a9372505a8351c97dd892530b9cb527dac3bae7919811434361d2818c16e70dca4d3dad5a114dcf29c8da6c929010146003b38419a4afb6c6667eca689d61d46a9f6ecaa3ecafa36cab56d002599d3c34b5934c569e48f7845b1b5e6b06a19c49c0d63711ebc57263e2ab134e99031a694b01235ac1991e104c92fca04206b33d6d16056f382792664883554d94f47cdcd2c9c655f0df76a4cb390b2b728d668bfe42b2c66a0de726fdb33bd23682332cac7d31f86a807df382bf14191230f3b7a8dd0759af75"
+ "issued": "2026-12-11T16:57:53+05:00",
+ "sig": "9ccc169b0b21387769aec42c6f640cdeac09f5dfa34def73e9e565e6f35ebcdd65a9e51d0a76f11dfa3b702391c8a0230dc5d1fafd7eb5a21795fe535989857eeb0214b2dc2ea465e4d45c9c48c456a84ebf4206f02f8ef40ce6f9cf44ec0eeeb65cbeda6d22820136b22c7aceaf450d921d4518eac2c3732852c8d094a2de8afd6d076e8fec542d2b80195c341de32c88116d2e08d5c8fabff7a187d5f838c2d1747d14ca1ee366d29fd67a6febc7bc631ed015b41be895cb64a6c75d27d1c2b80b2f7a434f8e8c0f05f91f70ead72e8856c7b5a0579ae926198a142f81171bd2a0633e53f88fa74dc5ef4b67d4f1ed0227005fd63e9224254fea8a4a7811d1b5b8ca4cd9ab64a231fec1e226f917eff0840aa2f1f7360a0f7276c5d11da29fc53e6518a6fe538874228e25deafd4eaccce11063dfb52a9480769c71eeb8d0c09b76164f8ca672e02fac3635e3775b1cc549adcbbafd545e1da2e0a18b807b6cc67c6d6672925d087c3920c792284f1c422de01a8fbd1d056bb7ae6a90cc8f4"
 }
