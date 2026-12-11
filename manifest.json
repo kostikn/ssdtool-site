@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-10T23:04:55",
+ "generated": "2026-12-11T13:30:02",
  "files": {
   "runtime/numpy-2.5.4-cp313-win_amd64.zip": {
    "size": 10323411,
@@ -21,6 +21,10 @@
   "_detect/signatures.json.sealed": {
    "size": 39819,
    "sha256": "0651592f433dfd77e8ae857d07e0ddbf939dcab5e5089fc1eaf851e72c8641a1"
+  },
+  "_firmware/known.json.sealed": {
+   "size": 11916,
+   "sha256": "cd05c6320e987071f7801eb110f413772be5045114aa58930486d254f2e6dafa"
   },
   "i18n/bg.json.sealed": {
    "size": 315132,
@@ -105,10 +109,6 @@
   "YS9085N/flash_id.json.sealed": {
    "size": 886,
    "sha256": "627ce20e8b91fbbc261c9e21afed29402d1a6ff2ac4642409254f8766e454028"
-  },
-  "_firmware/known.json.sealed": {
-   "size": 10922,
-   "sha256": "093d4ee0c84708c470b094e40b2e5fbf3475e92f7a0d787a4ff592d63b4428cc"
   },
   "FirstChip/3532/extmp.bin.sealed": {
    "size": 8241,
@@ -10658,6 +10658,22 @@
    "size": 1928,
    "sha256": "091a28dda73d7f1c7a7578eda001821efbe35c0d070ae06a28de38bfb9136093"
   },
+  "NAND/retry/453A99927656_TLC.json.sealed": {
+   "size": 1478,
+   "sha256": "5ddccb75be89932bb7fa52590bf46125f28efab49304111214bb06cdfc3cba32"
+  },
+  "NAND/retry/453A999276D6_TLC.json.sealed": {
+   "size": 1481,
+   "sha256": "c3ac62a3e6341d2ba09a2cbf6c01dbe37bccae3cd4dad5dfde7f4fbb29d34a84"
+  },
+  "NAND/retry/453AA8927657_TLC.json.sealed": {
+   "size": 1477,
+   "sha256": "c041a7323cc5b0b04e3cc601a7696d83eadbf01fc31cca4e2204be1f76da9a6d"
+  },
+  "NAND/retry/453AA89276D7_TLC.json.sealed": {
+   "size": 1480,
+   "sha256": "d80c7d0139d50aa7f57571122971563472da57317baa59921380ad98d47632c9"
+  },
   "NAND/retry/453C98B37663_TLC.json.sealed": {
    "size": 1386,
    "sha256": "9e45e8e3992af745d0a0346d9fd6b1b767fefb6867ce809527a3574e201dbf85"
@@ -10681,6 +10697,18 @@
   "NAND/retry/453C98B3F6E3_TLC.json.sealed": {
    "size": 2114,
    "sha256": "2255e1dd0fdfd801e1d327bbda8a3634c24ece8df0e0f2299d51a5b18f7b0913"
+  },
+  "NAND/retry/453C9A927A56_TLC.json.sealed": {
+   "size": 1486,
+   "sha256": "95fb20ba854627684bd27cbc63fd10bb7e43a455cd296652bfaeda37b1c285eb"
+  },
+  "NAND/retry/453C9A927A57_TLC.json.sealed": {
+   "size": 1477,
+   "sha256": "9b3ddebf32b1f1846dfe9a29ec90be2290ff73141896a1cf3a65eea0e4b0691a"
+  },
+  "NAND/retry/453CA9927A57_TLC.json.sealed": {
+   "size": 1477,
+   "sha256": "74e8276b844cb787c356659b73335ab7087a9e4793ca6a29a21029765445bf49"
   },
   "NAND/retry/453E98037664_TLC.json.sealed": {
    "size": 2334,
@@ -10726,6 +10754,14 @@
    "size": 1202,
    "sha256": "516d40e909f93b0526df6666ed716be875f2ecf5265167563ecc8397a1f5424f"
   },
+  "NAND/retry/453E9B927E56_TLC.json.sealed": {
+   "size": 1478,
+   "sha256": "ced789ede4391571eac75d75e88e66d9fafc2fb8a50e639937ed27efbfc38018"
+  },
+  "NAND/retry/453EAA927E57_TLC.json.sealed": {
+   "size": 1476,
+   "sha256": "2023f814feab4ae55ace6654100eaad8f61d407d71b17ddc413676e3f725063f"
+  },
   "NAND/retry/454898037664_TLC.json.sealed": {
    "size": 1452,
    "sha256": "721ccbf06bccc56acbace9047a179be411815f32cb9c55dcaa72d10e180a92f5"
@@ -10761,6 +10797,62 @@
   "NAND/retry/45499AB37E6B_TLC.json.sealed": {
    "size": 1159,
    "sha256": "738c9177b784c96fbd02d070266d1fc21d56703fc4acf54ba69e7f275c490274"
+  },
+  "NAND/retry/454C98927256_TLC.json.sealed": {
+   "size": 1484,
+   "sha256": "3d7dbfbeec7c6a6b188cf2aef2c108e453363a6e14410a2467c9590ac0d45c12"
+  },
+  "NAND/retry/454C99927650_TLC.json.sealed": {
+   "size": 1484,
+   "sha256": "242a12bc80e18114327059ce3878d438d466c6238e58cf623f52ad00db3c2bd0"
+  },
+  "NAND/retry/454C99927656_TLC.json.sealed": {
+   "size": 1484,
+   "sha256": "882563d69da48127afa41b9e489cff0cd24c221a62d3b9fc98d0e41c25354d8b"
+  },
+  "NAND/retry/454C99927657_TLC.json.sealed": {
+   "size": 1484,
+   "sha256": "e4403870486412e92f267fdf8416c2c45473a53dd9198fcc9202e288a0f84f06"
+  },
+  "NAND/retry/454CA8927657_TLC.json.sealed": {
+   "size": 1477,
+   "sha256": "171c5385a2c1d95067ee1eeef411436eec091f9cf28d6f4072e3fe1e7c8966fe"
+  },
+  "NAND/retry/454CA89276D7_TLC.json.sealed": {
+   "size": 1480,
+   "sha256": "2449f1ef39ee995b3f5170b7e4b486626ae5b217a16782fc9687d8f83d843ea6"
+  },
+  "NAND/retry/45D798927256_TLC.json.sealed": {
+   "size": 1484,
+   "sha256": "b0c1154dbd3ea5e74668dc40a37f7191fb05a741aa29b7d2a63127466e322697"
+  },
+  "NAND/retry/45D798927257_TLC.json.sealed": {
+   "size": 1483,
+   "sha256": "f3c3c3dbb5289f1fe3a3bff363c88693cea54ced63feb4890fabef8e91d36809"
+  },
+  "NAND/retry/45D7989272D6_TLC.json.sealed": {
+   "size": 1481,
+   "sha256": "166d75ba31280391053bcf75406672329826d2d611a060a7162d00ffccbca8a0"
+  },
+  "NAND/retry/45D7989272D7_TLC.json.sealed": {
+   "size": 1480,
+   "sha256": "5ced4902c9d3ac44ef0d61fc22e88bb7f41f604683b634d444f1d2ea4f8d6a55"
+  },
+  "NAND/retry/45DE98927256_TLC.json.sealed": {
+   "size": 1484,
+   "sha256": "0dcebf7b1f45fa937dd0eb838c478424b00669672799b9dd6b8a92833f59850e"
+  },
+  "NAND/retry/45DE98927257_TLC.json.sealed": {
+   "size": 1483,
+   "sha256": "28ad0a6b17675ecdb4066e040def6b5683aad75b27bd6cc2907fd79bf5affaa3"
+  },
+  "NAND/retry/45DE989272D6_TLC.json.sealed": {
+   "size": 1481,
+   "sha256": "215ba5fcc5fb2353607779787cdaac33f21b9038d406860933539a7405046b98"
+  },
+  "NAND/retry/45DE989272D7_TLC.json.sealed": {
+   "size": 1480,
+   "sha256": "f726873da6b5fd85b2ce3731b80107db00a81b33a3afd0bce6ab5f6423a50577"
   },
   "NAND/retry/89A40832A100_TLC.json.sealed": {
    "size": 3911,
@@ -10818,6 +10910,26 @@
    "size": 2420,
    "sha256": "ec5eb90cbd8e90b37857b5b12e0036379486f922e7c9f1a5da932f19852f02cc"
   },
+  "NAND/retry/983A99927656_TLC.json.sealed": {
+   "size": 1478,
+   "sha256": "b2786a287a5b0c7509c67371a06a2b9463a69e287cf008550612cd3af039177b"
+  },
+  "NAND/retry/983A999276D6_TLC.json.sealed": {
+   "size": 1478,
+   "sha256": "96e05f0b99fbf1dd69c8aaa2cd645b6af95ff6e4aa39dbc2e46ebf1d5dcb4b44"
+  },
+  "NAND/retry/983A999276D7_TLC.json.sealed": {
+   "size": 1478,
+   "sha256": "734091cbf90c70567bc830c0e3cc6a7ca59fb9af3bc2eafc76d7c7a3e427bce2"
+  },
+  "NAND/retry/983AA8927657_TLC.json.sealed": {
+   "size": 1478,
+   "sha256": "6dc02d6570279bf47878518fe198f4f5846ec46a271698507e38cf3734684e78"
+  },
+  "NAND/retry/983AA89276D7_TLC.json.sealed": {
+   "size": 1478,
+   "sha256": "26643044d637e17109c7ae96b48846610a451506a6fede2f4623cde5098224f2"
+  },
   "NAND/retry/983C98B3766B_TLC.json.sealed": {
    "size": 2572,
    "sha256": "9afd34a8f1c3e7d82542dc14644834cee0b90ff40c7ebf104c38bdcdef3deee3"
@@ -10841,6 +10953,10 @@
   "NAND/retry/983C98B3F6EB_TLC.json.sealed": {
    "size": 2116,
    "sha256": "edce28de856f9564f372ce417de73712f266f366753b2b0dd770148722cb52e3"
+  },
+  "NAND/retry/983CA9927AD7_TLC.json.sealed": {
+   "size": 1474,
+   "sha256": "7bb187ce3a76d3513462c5ff88581d087c45565528b9065d11f6d6caa933bcc1"
   },
   "NAND/retry/983E98037664_TLC.json.sealed": {
    "size": 1052,
@@ -10901,6 +11017,50 @@
   "NAND/retry/984899B37AF2_TLC.json.sealed": {
    "size": 1853,
    "sha256": "f65628cb6c4673a1cf1e8beae85af5f44d1da7897dd146f8459a722321ee1153"
+  },
+  "NAND/retry/984C99927656_TLC.json.sealed": {
+   "size": 1492,
+   "sha256": "ff095fe2182af9b3e7ec7f072858eec236035847f98cdc687b15b2e76107695f"
+  },
+  "NAND/retry/984CA8927657_TLC.json.sealed": {
+   "size": 1478,
+   "sha256": "d5418d075f8292bd8108fe39c88e5386834f5256700a7731e2dd5b7c9924c119"
+  },
+  "NAND/retry/984CA89276D7_TLC.json.sealed": {
+   "size": 1478,
+   "sha256": "2a299abe6723038986fc5c1a8035d26b51aefdfc85a55d5f5a6c2ea375de411b"
+  },
+  "NAND/retry/98D798927256_TLC.json.sealed": {
+   "size": 1478,
+   "sha256": "f0d037f397d06b7603cfc87f087ee5f57a11645b10fefc7c1767530ac1c6ed35"
+  },
+  "NAND/retry/98D798927257_TLC.json.sealed": {
+   "size": 1478,
+   "sha256": "717035fb2928e3f9c384ab2d212780be5c895efdbb51b68f20323bc2805e2d9c"
+  },
+  "NAND/retry/98D7989272D6_TLC.json.sealed": {
+   "size": 1478,
+   "sha256": "e957248f5401c7d1aa06aeac590b032767fb6f2766f8a63b5738adf9b07f2df9"
+  },
+  "NAND/retry/98D7989272D7_TLC.json.sealed": {
+   "size": 1478,
+   "sha256": "4ab547dc5a7b8e1d992ee10891ea54e0b9541fb28273c380e2fcf1123bb8e609"
+  },
+  "NAND/retry/98DE98927256_TLC.json.sealed": {
+   "size": 1478,
+   "sha256": "00432b87fc99d970d2e5312604193368bad5494196f72619fc28d5d24d13c7d2"
+  },
+  "NAND/retry/98DE98927257_TLC.json.sealed": {
+   "size": 1478,
+   "sha256": "bf77a2db492bc535332725ea9061ea852a628e026de2a93a52807718f6ffae7f"
+  },
+  "NAND/retry/98DE989272D6_TLC.json.sealed": {
+   "size": 1478,
+   "sha256": "fc95e01f675ae8cc172f4de35d1a4c5c8fa3271bfe6ad98a4402290bdb9d9760"
+  },
+  "NAND/retry/98DE989272D7_TLC.json.sealed": {
+   "size": 1478,
+   "sha256": "46fbd6c44be1d3a88ea587b1b84bc1499c69fb5d4286e7d68be19ee6fe12aab0"
   },
   "NAND/retry/9BC348251000_TLC.json.sealed": {
    "size": 2140,
@@ -12243,8 +12403,8 @@
    "sha256": "08e6c0d08222e40ea2d1866684b4f205b3271bd78f1511eaf5fdd3d8dd086a4f"
   },
   "RTS5732DL/rom_reader/catalog.json.sealed": {
-   "size": 219772,
-   "sha256": "8bedd0c02d9c678119ae47a2a9a8dffe832e40b7e6d097e1a21ee7d0eb9336c3"
+   "size": 219950,
+   "sha256": "5f0e48754606209aed84f1479d8a8cb24a906fa33848e4f258cbd69998ea8c79"
   },
   "RTS5732DL/rom_reader/dbd16b8d00142b0c05b7c70a2fbbc5971d521201608941cbf094293a36566bfd.bin.sealed": {
    "size": 52331,
@@ -17291,5 +17451,5 @@
    "sha256": "9eb19364a85a095c58f3fb4b6fe98620f1b5c5655bf451ca2487c759e361060d"
   }
  },
- "sig": "8ba2f6e8b948aae32953d2363f7b966050d6fdc529cfd8b0e400f65622244dc28a2db858b7377fd4fa25a328dce543c57de2a4d8d4e9e0a7b59c2793cb712aff5ac2fa8e944084290cdf92bc5d19fa88b8e01853cba81b7876a74dd7f08262052eccf0409f32ef55f3efde1f2984d81f79a6f6ea6ef521f3d2ce592733de4d73505c2a8b05d70f3df4bc6fb369847ad014da5dc664361bb7784f03c0544155b9356376b1a608dc48bd18ce07f15139fc6d10ce7e7173779dae2f0f1adb39239f0e789e8a17ba51df7075b5748fe477cba1e94152b8dc52002686b7633d7758272cbc4d1a68a0250851ed58b563cf2b31c426c6f4be47d566ff461dcb7e1f55d29166eb9195a773409efae189b2d5872bf82c3f2e032960c2e887335ea7372430b0a711dbcd0850694837278bc84a6854960aa5b92443db862878db6c1e49a0635448fac3d7e2562491e8b4f11ed49e7ad41cbf82dde6af695e1a8dfca9c0008960017813f0403b46d1e8fe37cbceb6bba0c29b4341fbb9a2e4ec728e876a5abd"
+ "sig": "45a66fe49b1153b88ca5cb6962bddfa88d83d61a22012b3e422b9383a70ef07ebb3f2e57050a78d02cbe60dce5eff236efe539f9a640f507bbd7f5c282546e97431997d198d0c424820682a527246e59cba386332f717587683c9ee4fa4671eab4286712f04f70ed03684f339e27ee79b6028e60c8e429c7774bc06ed02fd63e58e91bbf691d2ea02344a700c7c477b086a2b8c2a07c95c7cc996146c6d781b9fa33d86a02b98f68929c6e02c60eb67654f0e78bf8998af50cf74680139146db12075377e36f61830312b2d61f4f9c2510a7ff74f87a3553b5d013c193ecc5bee6e5f1237d817d4dc2490019e840ae9de9ddd1758ff09c0b26dc7ae9ab4f861162d77f69db1522472102000c2e337f989d4616d224e716b04183fbfef79612f2d11a11527420f61d8e8a300657e78e4850da89985ba98bd644a8053a790a0bdca4cd35bfacacf90342d7bd86b27ea66484d666ad5d2c00cedad9363e6713b246706a161a245f3abe5ba2627409c3420f9367f3521f8ae99c1a057a02b60a9b97"
 }
