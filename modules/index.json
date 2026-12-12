@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 463,
+ "serial": 464,
  "modules": [
   {
    "family": "smi_nvme",
@@ -23119,6 +23119,70 @@
    "cases": [
     "I-2026-1211-01-93FB"
    ]
+  },
+  {
+   "family": "maxio",
+   "version": 119,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/maxio-119.ssdmod",
+   "size": 6408888,
+   "sha256": "f29e66bb48daba1f08c9179b5a9ad6faaedf5283782ea3d3e34546c509c53fb1",
+   "modules": [
+    "controllers.maxio._shared.start_stops",
+    "controllers.maxio.map1202.bridge_wake",
+    "controllers.maxio.map1202.codeblock",
+    "controllers.maxio.map1202.gui_actions",
+    "controllers.maxio.map1202.modes",
+    "controllers.maxio.map1202.passport",
+    "controllers.maxio.map1202.ram_patches",
+    "controllers.maxio.map1202.ram_start",
+    "controllers.maxio.map1202.save_fw",
+    "controllers.maxio.map1202.service",
+    "controllers.maxio.map1202.start_heads",
+    "controllers.maxio.map1202.write_guard",
+    "controllers.maxio.mas1102.binding",
+    "controllers.maxio.mas1102.capture",
+    "controllers.maxio.mas1102.codeblock_keep",
+    "controllers.maxio.mas1102.fw_flash_id",
+    "controllers.maxio.mas1102.gdp_build",
+    "controllers.maxio.mas1102.gui_actions",
+    "controllers.maxio.mas1102.l2p",
+    "controllers.maxio.mas1102.label_dialect",
+    "controllers.maxio.mas1102.leaf_history",
+    "controllers.maxio.mas1102.mode_probe",
+    "controllers.maxio.mas1102.modes",
+    "controllers.maxio.mas1102.native_rr",
+    "controllers.maxio.mas1102.p2l",
+    "controllers.maxio.mas1102.pagekey",
+    "controllers.maxio.mas1102.pagekey_table",
+    "controllers.maxio.mas1102.patch",
+    "controllers.maxio.mas1102.power_state",
+    "controllers.maxio.mas1102.progress",
+    "controllers.maxio.mas1102.protocol",
+    "controllers.maxio.mas1102.ram_plan",
+    "controllers.maxio.mas1102.ram_start",
+    "controllers.maxio.mas1102.read_plan",
+    "controllers.maxio.mas1102.reflash",
+    "controllers.maxio.mas1102.rerun",
+    "controllers.maxio.mas1102.retry",
+    "controllers.maxio.mas1102.save_fw",
+    "controllers.maxio.mas1102.seed_probe",
+    "controllers.maxio.mas1102.service",
+    "controllers.maxio.mas1102.start_check",
+    "controllers.maxio.mas1102.state_marks",
+    "controllers.maxio.mas1102.translator"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-12T23:01:19+05:00",
+   "min_build": 249,
+   "python_tag": "cp313-win_amd64",
+   "note": "MAS1102: места, где прошивка при подъёме пропустила обновление карты, помечаются в образе как непрочитанные",
+   "cases": [
+    "I-2026-1212-15-A08A"
+   ]
   }
  ],
  "revoked": [
@@ -23207,6 +23271,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-12T22:32:57+05:00",
- "sig": "50b8c337f54c275135aa51ce2a1800c6aff39c9550ccc435f04c918e7ba29fff6ce55b7416f66c993b0fbac37b9fde8676539432ba032bebfa8112e7b259e6172fd09bc2214451c2067c80cd940db4e1fcb2dc4605af91970475f54ae8d6410bd8491b110a4cee13921083dabdb69f59c4d3732a77c0f2a9d1e294bdb151a55da106f8af5cefcfdc540b564d368bc7691df5a1c89dda76710e591dfb92f91c445468460ffc56b632f454aedc5f34403392f57cb89f080217d497f5ce80548adf74307144ea288cc5d101194da8aa48ecb1ad46370f2faaf97aa0e5e47562a478a6d3fa7f1f4af1e93a17d6992a9b6041ffb90bd5cc7caf7c1805fd82e1d36dca8c84c9248e087b2e6298e65b15fb4a481aab715de3f0d365a7f623e0400a7d02d5fdc45cf5d25f8c27174ded7a428d4ef91e914ce2385f91ac05fbf92a4e9ff9f5852c460e6e277658c2b81d0ae901c3fb5e58520da115b0dd2a697508365e046dc4a925f053a51cd442d5cbce8d46308818c08dc850f06a8350ad9d6a8a9375"
+ "issued": "2026-12-12T23:03:59+05:00",
+ "sig": "67ad848c6bdb42a7bdb072ba0747942b4c0509815ba1d92a66d610cca23ed6f3963313814aeccf373100ea6b34bbb8f7654e62ec278a4a8d25e6449e02d1f48b43ae3057226404c793eb723f91fe17a678635f7cb1844625caea4cb9bd96440a66c69b4151bf491886867beeddda7115b9b4a83e87dca2b3f9b743e5a014a36076908a53c60800c8fd3996bfca5991eac461e1ac8f3221cffd7eb3a6ea0f247e98a28a8d3b05391d35942089d495de3b5eb793a7dd8f1c8446cddef68bad9586c5d5550480292be99f1c42b549102eaa14e964d717f07bb16942fc2e7c0e872dc4272576480ba597e408a67d58adbc082a3bd06d527d5701d17249ca62e5d732c87bb8608d3e62aef42c33a862ac39a6c2653f4031755e8e78004d75de4274e884684aae9b98685aa0ad4d441ea478f4bcc0dbdf8c462abb4ebac996191a192f45d52f397c1e7243fd3c5b945d8512fdd4d67e8d9016ebebc48b16d9ed27228c610eee0f90e0b594916565a89014030a8f909be9739a8badaec7cb1f1fc94b1c"
 }
