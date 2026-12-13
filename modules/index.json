@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 471,
+ "serial": 472,
  "modules": [
   {
    "family": "smi_nvme",
@@ -23925,6 +23925,83 @@
    "python_tag": "cp313-win_amd64",
    "note": "SM2263XT: перемещённые блоки 8006 при запуске через ОЗУ, выбор пути по сектору 0, запрос NVMe по замеру, кнопка «Штатный старт» снята",
    "min_api": 2
+  },
+  {
+   "family": "maxio",
+   "version": 121,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/maxio-121.ssdmod",
+   "size": 7303145,
+   "sha256": "22f2a04bdefe09b476ccc666589cd643c345573ddfce123e0cfddb7e545743d6",
+   "modules": [
+    "controllers.maxio._shared.start_stops",
+    "controllers.maxio.map1202.bridge_wake",
+    "controllers.maxio.map1202.catalogue",
+    "controllers.maxio.map1202.codeblock",
+    "controllers.maxio.map1202.firmware",
+    "controllers.maxio.map1202.flash_id",
+    "controllers.maxio.map1202.fw_probe",
+    "controllers.maxio.map1202.gui_actions",
+    "controllers.maxio.map1202.modes",
+    "controllers.maxio.map1202.nandcfg",
+    "controllers.maxio.map1202.passport",
+    "controllers.maxio.map1202.power_restart",
+    "controllers.maxio.map1202.protocol",
+    "controllers.maxio.map1202.ram_patches",
+    "controllers.maxio.map1202.ram_start",
+    "controllers.maxio.map1202.repair_resources",
+    "controllers.maxio.map1202.save_fw",
+    "controllers.maxio.map1202.sealed_start",
+    "controllers.maxio.map1202.self_repair",
+    "controllers.maxio.map1202.service",
+    "controllers.maxio.map1202.spl1_konst",
+    "controllers.maxio.map1202.spl1_stub",
+    "controllers.maxio.map1202.start_heads",
+    "controllers.maxio.map1202.trial_gdp",
+    "controllers.maxio.map1202.uart_signs",
+    "controllers.maxio.map1202.write_guard",
+    "controllers.maxio.mas1102.binding",
+    "controllers.maxio.mas1102.capture",
+    "controllers.maxio.mas1102.codeblock_keep",
+    "controllers.maxio.mas1102.fw_flash_id",
+    "controllers.maxio.mas1102.gdp_build",
+    "controllers.maxio.mas1102.gui_actions",
+    "controllers.maxio.mas1102.l2p",
+    "controllers.maxio.mas1102.label_dialect",
+    "controllers.maxio.mas1102.mode_probe",
+    "controllers.maxio.mas1102.modes",
+    "controllers.maxio.mas1102.native_rr",
+    "controllers.maxio.mas1102.p2l",
+    "controllers.maxio.mas1102.pagekey",
+    "controllers.maxio.mas1102.pagekey_table",
+    "controllers.maxio.mas1102.patch",
+    "controllers.maxio.mas1102.power_state",
+    "controllers.maxio.mas1102.progress",
+    "controllers.maxio.mas1102.protocol",
+    "controllers.maxio.mas1102.ram_plan",
+    "controllers.maxio.mas1102.ram_start",
+    "controllers.maxio.mas1102.read_plan",
+    "controllers.maxio.mas1102.reflash",
+    "controllers.maxio.mas1102.rerun",
+    "controllers.maxio.mas1102.retry",
+    "controllers.maxio.mas1102.save_fw",
+    "controllers.maxio.mas1102.seed_probe",
+    "controllers.maxio.mas1102.service",
+    "controllers.maxio.mas1102.start_check",
+    "controllers.maxio.mas1102.state_marks",
+    "controllers.maxio.mas1102.translator"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-13T19:56:39+05:00",
+   "min_build": 250,
+   "python_tag": "cp313-win_amd64",
+   "note": "MAP1202: проба служебной программы по ключу облака (выбор службы), отметки запуска; MAS1102: строка диагностики L307",
+   "cases": [
+    "I-2026-1213-07-9C39"
+   ]
   }
  ],
  "revoked": [
@@ -24013,6 +24090,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-13T19:42:05+05:00",
- "sig": "1255de9c87b5c49ff94a8fceaf6757163d0143d85ade1fd04f5fb13012c796ab996613d7964cc68036cfc7e6bcc5d12c70e1bacb0252fba81eb64b0605173e3a8618b704184f80c916e3110f2f7b697c96c83248cd4c7fbf34a0cf4ed610020d52901b5f9179f096fd0b3f77f1d1f5cc45c077a6c325352cf48211a0d4a0c999c2980bd3e720a3d1f78f754d8f8319be2db1673c3913603d022fe958ed9fbadfc5f681369530c33a6570eaffb2a26f2d86fb606e1a543e1726bdcfc682d553a6f39ecf4e498ccc0b20eca4460d71b207dfa41ba3586b65b37eb5916143b123ac35931262d7e9de72a3c33195656a2abeddcfb41ba243c1d82a98ccdc09f9d3924a7f1bc0d13ffc35a2f07a5afd9874db801fd5c8c7d57807a6f11be867363b846e3af8317bcf7f75e1b6c6d2349fcab082affbdfa4ac19b08d85f75c27e85eaffe43d4fab0478958b8a2ba21182911f24e0a29a12c0bd0cd55267cef58065f8c29ffd8045b962845695d2f94d86a612e436e7e473f8e8b33dc07bce65dfe0429"
+ "issued": "2026-12-13T19:57:10+05:00",
+ "sig": "612057bcf39b564c9a835982b8e33989789665994a144758663b88809486b937e2bad5ab80c1420086b863a67f031547d2c5a1644548de2e58a9299fd2185a15b722ef6abd74ee4f1a090c7b536af7c2457c63fbf97021a64064ef3fe6e93ed21ae3b4583c5fc3c49d3039c1eaefa0037093ad2dbf1d9d32e7210bacc03e64de53f1d49a575a7f6c004a0a3ba4acbb25036978b4cacfd992dc578d788821f41c44cd787944fbb54ee90637361abdf4dda681ce25a1cde2d04867c771b1903c3a129813985a30268a9543fcb27304368082a127fce50c9348629771ef4f47dacc17c5c1d2126d6da77ff7ee9ec0d2478268ec638c21dc85c9f56b74da1d3e51ccb7e397b7098d3b7ac1635f8d64e5baf6e3cd0fb11b9620f6ca798002092c9ca2fa3b98c6682af551b06d7584b5310a6b60f436c3508905d7b52373ff5ebd541a985a0ff352fd55a4ad94b64bc1f4c1261468b60db211104dbb8510061c9c4f52715cdc00c808c43353564791acfa4354144f493e0a26d69ac6dc0ebe12013c60"
 }
