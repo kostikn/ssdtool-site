@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 474,
+ "serial": 475,
  "modules": [
   {
    "family": "smi_nvme",
@@ -24177,6 +24177,72 @@
    "replaces": [
     "maxio"
    ]
+  },
+  {
+   "family": "smi_usb",
+   "version": 2,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/smi_usb-2.ssdmod",
+   "size": 3479936,
+   "sha256": "932c8bd21ad824ff08d3fe5cb1e13d9c8f7b1a5ae96e788a57c58d73e7b2321c",
+   "modules": [
+    "controllers.smi.sm3281",
+    "controllers.smi.sm3281.binding",
+    "controllers.smi.sm3281.column_window",
+    "controllers.smi.sm3281.dirtree",
+    "controllers.smi.sm3281.fsmeta",
+    "controllers.smi.sm3281.geometry",
+    "controllers.smi.sm3281.gui_actions",
+    "controllers.smi.sm3281.health",
+    "controllers.smi.sm3281.keys",
+    "controllers.smi.sm3281.layout",
+    "controllers.smi.sm3281.passport_reader",
+    "controllers.smi.sm3281.plan",
+    "controllers.smi.sm3281.plugin",
+    "controllers.smi.sm3281.pool",
+    "controllers.smi.sm3281.prepare",
+    "controllers.smi.sm3281.progress",
+    "controllers.smi.sm3281.protocol",
+    "controllers.smi.sm3281.ram_retry_v4",
+    "controllers.smi.sm3281.raw_bch",
+    "controllers.smi.sm3281.recover",
+    "controllers.smi.sm3281.scan",
+    "controllers.smi.sm3281.scrambler",
+    "controllers.smi.sm3281.sm3265",
+    "controllers.smi.sm3281.sm3265_retry",
+    "controllers.smi.sm3281.sm3267",
+    "controllers.smi.sm3281.sm3270",
+    "controllers.smi.sm3281.sm3270_cache",
+    "controllers.smi.sm3281.sm3270_retry",
+    "controllers.smi.sm3281.sm3270_shift",
+    "controllers.smi.sm3281.sm32xx",
+    "controllers.smi.sm3281.sm32xx_key_skips",
+    "controllers.smi.sm3281.sm32xx_nand",
+    "controllers.smi.sm3281.sm32xx_pages",
+    "controllers.smi.sm3281.sm32xx_rom",
+    "controllers.smi.sm3281.source",
+    "controllers.smi.sm3281.store",
+    "controllers.smi.sm3281.tailmap",
+    "controllers.smi.sm3281.unitio",
+    "controllers.smi.sm3281.volume"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-14T17:56:13+05:00",
+   "min_build": 250,
+   "python_tag": "cp313-win_amd64",
+   "note": "SM3265 без прошивки: лесенка порогов из первого прохода с отсевом; стёртые/чужие слова - не лесенка; прежняя папка образа",
+   "to": "93fb5dca29e64b4db7a6e9ae354d1428",
+   "cases": [
+    "I-2026-1213-04-93FB"
+   ],
+   "min_api": 2,
+   "requires": {
+    "firstchip": 5,
+    "smi_sata": 150
+   }
   }
  ],
  "revoked": [
@@ -24265,6 +24331,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-14T17:24:08+05:00",
- "sig": "531df6cb73eb2c5077874c1dd60a0ba33aafa015596b17edb9dfad196b0dfc29f4037a8363179d38d3903e9b0724b528d452430c98712eaebeb7a3ac593c1ae623e072bdb380533026ff7108d630a9470125243292bff12a510aa8fc45887005e657b4c7bc8e0d229617ca4c987307bf8f4b734104eb64605b70c0b9dddd5cc2a8481c5dc3337add0110730bb0de8f4c32a33b022ec7d713077e70e430e7b45d3d152511e476086ef6a5bf5f8f9372fedacefb55355188df4fe3e3ed2509c05f8196f0dd0149c242b09921711b6acd17e3b3af64318ae280c46874d2b436d3c3b0791a7250f5dcecc607689f241ee22e1f9d7634d1883ba7bb4a0e2bd58fce6bbc9698d94fa719e5622d98b0779d500d432516f001f458d3d2325caf592fa7a69b78cbcc853d28c1160222b3b8e6ee441f4dd2056c90b8fa82a0fb8d3f6ade66c81447b8a559242e26679dcc4c5c916da2a34ce40909a4ed351821af27c543db0c42a533d731cee23d8e6f6f0861f0169bc9c07c533975e0b923166e435c8289"
+ "issued": "2026-12-14T17:56:43+05:00",
+ "sig": "7d92ff05d5206539af1858378c5e70746df36619265afe310a613f232fd6ba2b850e85cd681a1850492c1429430ac783feab9f7b967bc5b1a7fb91b195a42cd25edd97aa7001db8bb96d94f377d29f01c64e44fdd6e9a2d45ab5c8f0cd38f8d8b189df117781ca5f00ba1bccff81e3c8a46d7682c7433e34d0d20ea8b9e27727e345b6aa55ee0a978cba1f2f543d2a6df42e5180613ad60353deff9547fbdfce8a003646f897dfa5bad489b76f6f4c66e2a569f0227a262f1f1058bba5c85e1f1cff646f236c5a720c30a58fec378ed8b0c72f1bce245a74e713f97e30e801257ca020a56609a85ecf22940197913aac7bcee86e8b2e1c55bc89114fbe8f2ce951371bfa71e13da19a3959b8adcb56df2048ec462e9aa06937beb068b37447777a137cae12d8df496d883dabb49d82b7cebcea2337df8a09532c0bf1bcd0caef7c565eaa641e82402a9f8fb0a21b407431290b0af9e281b9f70407078db83e10efb3bb48caa34b0f6f11a5461195d0af68b23a121075e9203a8fe27ece933aa2"
 }
