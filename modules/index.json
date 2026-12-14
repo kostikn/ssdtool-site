@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 473,
+ "serial": 474,
  "modules": [
   {
    "family": "smi_nvme",
@@ -24079,6 +24079,104 @@
    "cases": [
     "I-2026-1213-09-9C39"
    ]
+  },
+  {
+   "family": "maxio_sata",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/maxio_sata-1.ssdmod",
+   "size": 7376430,
+   "sha256": "998a487c994ab0bc391f19f07b4ee107cfad8f9aa2d6dd3f5ad4d7d494371281",
+   "modules": [
+    "controllers.maxio",
+    "controllers.maxio._shared",
+    "controllers.maxio._shared.disk_tables",
+    "controllers.maxio._shared.line",
+    "controllers.maxio._shared.power_session",
+    "controllers.maxio._shared.service_line",
+    "controllers.maxio._shared.vendor_link",
+    "controllers.maxio.mas0902",
+    "controllers.maxio.mas0902.catalogue",
+    "controllers.maxio.mas0902.early_loader",
+    "controllers.maxio.mas0902.flash_id",
+    "controllers.maxio.mas0902.fw_family",
+    "controllers.maxio.mas0902.gdp_build",
+    "controllers.maxio.mas0902.gui_actions",
+    "controllers.maxio.mas0902.passport",
+    "controllers.maxio.mas0902.ram_start",
+    "controllers.maxio.mas0902.service",
+    "controllers.maxio.mas1102",
+    "controllers.maxio.mas1102.binding",
+    "controllers.maxio.mas1102.capture",
+    "controllers.maxio.mas1102.catalogue",
+    "controllers.maxio.mas1102.codeblock_build",
+    "controllers.maxio.mas1102.codeblock_keep",
+    "controllers.maxio.mas1102.fw_flash_id",
+    "controllers.maxio.mas1102.gdp_build",
+    "controllers.maxio.mas1102.geometry",
+    "controllers.maxio.mas1102.gui_actions",
+    "controllers.maxio.mas1102.l2p",
+    "controllers.maxio.mas1102.label_dialect",
+    "controllers.maxio.mas1102.locate",
+    "controllers.maxio.mas1102.mode_probe",
+    "controllers.maxio.mas1102.modes",
+    "controllers.maxio.mas1102.native_rr",
+    "controllers.maxio.mas1102.p2l",
+    "controllers.maxio.mas1102.pagekey",
+    "controllers.maxio.mas1102.pagekey_table",
+    "controllers.maxio.mas1102.passport_nand",
+    "controllers.maxio.mas1102.patch",
+    "controllers.maxio.mas1102.power_restart",
+    "controllers.maxio.mas1102.power_state",
+    "controllers.maxio.mas1102.progress",
+    "controllers.maxio.mas1102.protocol",
+    "controllers.maxio.mas1102.ram_plan",
+    "controllers.maxio.mas1102.ram_start",
+    "controllers.maxio.mas1102.raw_read",
+    "controllers.maxio.mas1102.read_paths",
+    "controllers.maxio.mas1102.read_plan",
+    "controllers.maxio.mas1102.reflash",
+    "controllers.maxio.mas1102.repair_resources",
+    "controllers.maxio.mas1102.rerun",
+    "controllers.maxio.mas1102.retry",
+    "controllers.maxio.mas1102.rr_pio",
+    "controllers.maxio.mas1102.rr_pio.cursor_backend",
+    "controllers.maxio.mas1102.rr_pio.cursor_qualification",
+    "controllers.maxio.mas1102.rr_pio.cursor_trial",
+    "controllers.maxio.mas1102.rr_pio.mark",
+    "controllers.maxio.mas1102.rr_pio.rr_pass",
+    "controllers.maxio.mas1102.rr_pio.session",
+    "controllers.maxio.mas1102.rr_pio.setup",
+    "controllers.maxio.mas1102.rr_pio.sites",
+    "controllers.maxio.mas1102.rr_pio.slc",
+    "controllers.maxio.mas1102.rr_pio.stub",
+    "controllers.maxio.mas1102.rr_pio.table",
+    "controllers.maxio.mas1102.save_fw",
+    "controllers.maxio.mas1102.seed_probe",
+    "controllers.maxio.mas1102.self_repair",
+    "controllers.maxio.mas1102.service",
+    "controllers.maxio.mas1102.start_check",
+    "controllers.maxio.mas1102.state_marks",
+    "controllers.maxio.mas1102.thumb_nop",
+    "controllers.maxio.mas1102.translator",
+    "controllers.maxio.mas1102.uart_signs"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-14T17:23:40+05:00",
+   "min_build": 250,
+   "python_tag": "cp313-win_amd64",
+   "note": "MAS1102: готовый транслятор сверяется с диском так, как читает образ (ключ как у прошивки, LAA 0/BOOT/$MFT); откат службы диска на всех путях; предел лестницы оглавления 300 с; пробы C100 сняты",
+   "to": "28435c80d646430e978908ccfa443135",
+   "cases": [
+    "I-2026-1214-01-2843"
+   ],
+   "min_api": 2,
+   "replaces": [
+    "maxio"
+   ]
   }
  ],
  "revoked": [
@@ -24167,6 +24265,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-13T21:16:17+05:00",
- "sig": "7b85776976914efbb4765d20c5276b267a36ade5453fbe1081feec620a498f587cdee8e6f439a9085a3cd310d5352e46f54e734170bf4f1bc49367adbfae41502c849dcc6dc301d841cc9e794b7bd5447c09d6b0962c25cbe03eab56e1ade510b253a6da1fba567a17affbd47a1d4dd8c8ea15823cdfb3f2695ec18eb33482fce926c2e6af6f16b78d7a5aafab0c08bf0ae5ddda79b44a6adfb4caf927a929f2ee031e58593e70c89bdada8f2278823d43905400f1f4ef9ee416b2a2ba1ee9f391df65c6a97741d975b0f371aa9d611bd20ffc220e56a564fefd1fbfb3d0ec5627386102376991ba4a1b69e67b6420865fb4cec772b58d20e9e4a35699fd9812ff4f404abf2ed276e7effb7f5501a26b9e22c5884716e206a51eff642a422a8623cfcbf29d28832a344216b5710de94b11cbe25fc504b24a319f8f349a41ee3b898aad6986a43bd6729af06b65348a00a2ff51a952fab50317ad8802a1fc46d8f1782896493e42415953d9970ce24de564860bb87c44c558970712d41c69aa98"
+ "issued": "2026-12-14T17:24:08+05:00",
+ "sig": "531df6cb73eb2c5077874c1dd60a0ba33aafa015596b17edb9dfad196b0dfc29f4037a8363179d38d3903e9b0724b528d452430c98712eaebeb7a3ac593c1ae623e072bdb380533026ff7108d630a9470125243292bff12a510aa8fc45887005e657b4c7bc8e0d229617ca4c987307bf8f4b734104eb64605b70c0b9dddd5cc2a8481c5dc3337add0110730bb0de8f4c32a33b022ec7d713077e70e430e7b45d3d152511e476086ef6a5bf5f8f9372fedacefb55355188df4fe3e3ed2509c05f8196f0dd0149c242b09921711b6acd17e3b3af64318ae280c46874d2b436d3c3b0791a7250f5dcecc607689f241ee22e1f9d7634d1883ba7bb4a0e2bd58fce6bbc9698d94fa719e5622d98b0779d500d432516f001f458d3d2325caf592fa7a69b78cbcc853d28c1160222b3b8e6ee441f4dd2056c90b8fa82a0fb8d3f6ade66c81447b8a559242e26679dcc4c5c916da2a34ce40909a4ed351821af27c543db0c42a533d731cee23d8e6f6f0861f0169bc9c07c533975e0b923166e435c8289"
 }
