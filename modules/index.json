@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 475,
+ "serial": 476,
  "modules": [
   {
    "family": "smi_nvme",
@@ -24243,6 +24243,72 @@
     "firstchip": 5,
     "smi_sata": 150
    }
+  },
+  {
+   "family": "smi_usb",
+   "version": 3,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/smi_usb-3.ssdmod",
+   "size": 3487331,
+   "sha256": "0fef64003e74ef01b4956625f2d8b28fa626ab1643016f20d43ede1655c02d52",
+   "modules": [
+    "controllers.smi.sm3281",
+    "controllers.smi.sm3281.binding",
+    "controllers.smi.sm3281.column_window",
+    "controllers.smi.sm3281.dirtree",
+    "controllers.smi.sm3281.fsmeta",
+    "controllers.smi.sm3281.geometry",
+    "controllers.smi.sm3281.gui_actions",
+    "controllers.smi.sm3281.health",
+    "controllers.smi.sm3281.keys",
+    "controllers.smi.sm3281.layout",
+    "controllers.smi.sm3281.passport_reader",
+    "controllers.smi.sm3281.plan",
+    "controllers.smi.sm3281.plugin",
+    "controllers.smi.sm3281.pool",
+    "controllers.smi.sm3281.prepare",
+    "controllers.smi.sm3281.progress",
+    "controllers.smi.sm3281.protocol",
+    "controllers.smi.sm3281.ram_retry_v4",
+    "controllers.smi.sm3281.raw_bch",
+    "controllers.smi.sm3281.recover",
+    "controllers.smi.sm3281.scan",
+    "controllers.smi.sm3281.scrambler",
+    "controllers.smi.sm3281.sm3265",
+    "controllers.smi.sm3281.sm3265_retry",
+    "controllers.smi.sm3281.sm3267",
+    "controllers.smi.sm3281.sm3270",
+    "controllers.smi.sm3281.sm3270_cache",
+    "controllers.smi.sm3281.sm3270_retry",
+    "controllers.smi.sm3281.sm3270_shift",
+    "controllers.smi.sm3281.sm32xx",
+    "controllers.smi.sm3281.sm32xx_key_skips",
+    "controllers.smi.sm3281.sm32xx_nand",
+    "controllers.smi.sm3281.sm32xx_pages",
+    "controllers.smi.sm3281.sm32xx_rom",
+    "controllers.smi.sm3281.source",
+    "controllers.smi.sm3281.store",
+    "controllers.smi.sm3281.tailmap",
+    "controllers.smi.sm3281.unitio",
+    "controllers.smi.sm3281.volume"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-14T19:00:40+05:00",
+   "min_build": 250,
+   "python_tag": "cp313-win_amd64",
+   "note": "SM3265 без прошивки: причина, по которой пороги чтения не включились, пишется точно; подсказка про захват USB после переподключения",
+   "to": "93fb5dca29e64b4db7a6e9ae354d1428",
+   "cases": [
+    "I-2026-1213-04-93FB"
+   ],
+   "min_api": 2,
+   "requires": {
+    "firstchip": 5,
+    "smi_sata": 150
+   }
   }
  ],
  "revoked": [
@@ -24331,6 +24397,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-14T17:56:43+05:00",
- "sig": "7d92ff05d5206539af1858378c5e70746df36619265afe310a613f232fd6ba2b850e85cd681a1850492c1429430ac783feab9f7b967bc5b1a7fb91b195a42cd25edd97aa7001db8bb96d94f377d29f01c64e44fdd6e9a2d45ab5c8f0cd38f8d8b189df117781ca5f00ba1bccff81e3c8a46d7682c7433e34d0d20ea8b9e27727e345b6aa55ee0a978cba1f2f543d2a6df42e5180613ad60353deff9547fbdfce8a003646f897dfa5bad489b76f6f4c66e2a569f0227a262f1f1058bba5c85e1f1cff646f236c5a720c30a58fec378ed8b0c72f1bce245a74e713f97e30e801257ca020a56609a85ecf22940197913aac7bcee86e8b2e1c55bc89114fbe8f2ce951371bfa71e13da19a3959b8adcb56df2048ec462e9aa06937beb068b37447777a137cae12d8df496d883dabb49d82b7cebcea2337df8a09532c0bf1bcd0caef7c565eaa641e82402a9f8fb0a21b407431290b0af9e281b9f70407078db83e10efb3bb48caa34b0f6f11a5461195d0af68b23a121075e9203a8fe27ece933aa2"
+ "issued": "2026-12-14T19:01:09+05:00",
+ "sig": "7532eb4a9f758c69e4c2e71095c383d07f1fa5aa5542f9ef12c61f3d0d4143ea02c8c3d07df44e796d89be8ccdf95df05a356416b43e47dceed5e29f19bd990af091ad982220b98c9fe6515e04b81bc0b0f0818c9a488e590aa02a71f49ada7e90a1a9c9a171149f6cc41bb909d5be188d7705d784da9bd31476eaf6c56f289e1f60592d0ae6f0b7afb2110e6a2086b265f5f45d7443ff404c68e27c9df0d9b70c24d698e07ec786bc6b0740b7deb2b908930359ea0ac8e402857cfd33eb69e7c90f684c4cc6b012460e40ad47496b65053295cf64713dbc483c80f0e919df29be3f65875054804693020d3533954a85e3d94e44504e9571b95279156191cd269055ee81aa45805944f64851e693180431f445d55064dd14ec9d21dce155cb437d6211f1b299819b7cc5ed03607047d16f344e7af68a447dea5a718f51d623fc3b5d8c6645ddbc09e07e2351b0262f24b23ddf11bf53a9e2bb5aa237baa7bd5a6e32495c29dc5ca2ff07795037ce5d40f5dd4c7e23487ebcf1d78e8ad5e0408c"
 }
