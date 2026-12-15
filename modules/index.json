@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 490,
+ "serial": 491,
  "modules": [
   {
    "family": "smi_nvme",
@@ -25301,6 +25301,37 @@
     "fs": 2,
     "ui_base": 1
    }
+  },
+  {
+   "family": "quickview",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/quickview-1.ssdmod",
+   "size": 110054,
+   "sha256": "3daa38af25b73ce75e699a91cba17889a1121236b45c654eda627279163de1ac",
+   "modules": [
+    "ssd_tool.quickview.access",
+    "ssd_tool.quickview.checks",
+    "ssd_tool.quickview.fileops",
+    "ssd_tool.quickview.hexview",
+    "ssd_tool.quickview.mftscan",
+    "ssd_tool.quickview.reader",
+    "ssd_tool.quickview.search",
+    "ssd_tool.quickview.source",
+    "ssd_tool.quickview.tree"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-15T13:36:11+05:00",
+   "min_build": 251,
+   "note": "Окна и их функции: комплект к карте занятого без повторного чтения секторов с ошибкой",
+   "to": "28435c80d646430e978908ccfa443135",
+   "cases": [
+    "I-2026-1214-03-2843"
+   ],
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -25389,6 +25420,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-15T13:35:39+05:00",
- "sig": "8a13b7c5fa100b6606a1908ffc5f4a9886d3130299771a7c77d9400e2c8fe389f2a42b3ffe895be201dd428bbcd98f82e63eff20972cebe1a66409b049ac9c010fabb1e7f9b4ba9c03cdbf6cea6673ea2dbd9b45592be9f6409ed40610bf723d79aa001f53c57e4d53ab60802398aec720c8484b004417d86a583d17cdeb5600aa9c6884a84d549e8ed5cd7af3dc5168cabaf720788ad18db03e82f3a380d121b6993d6af8b473c06f8208334ea69d32db87291d2dfe6e3180f4e26ec76090fde45c60ab4652374dab7d30ba9c8f4a002116c0e76609e5fa991ac1495d620dfe721bcd9af2ebba99c83857c1fd0fbcd49f0d05a427473c686453d07219307ab0c1c5d8502c7a8b95f2ff3db2892489a474c47b9551ab90022e05c086311eac4373205e2a45caa077416082350f49f98c360ece43cb35c3ec8f45371881623fa4b2eeda2876cb808156500abf696904f4a7b30dd9db549dfe7d2693044b1637543b46af7cdac926f6b5ed438ab457bc6ff0606e38dc3d01f4d246e51f61149e8d"
+ "issued": "2026-12-15T13:36:32+05:00",
+ "sig": "4eaee8c9336aae324422cbe8295d933f0b3bc856e971170519cacae25d7cde76c68e472614aa114a498a27e63fe52d616c4c5d3107a56730689d1ca4989fae693b8707f39f6bbc9e3d288077aa803fb89cbbe24d62148d4a5ce04e534aa553be72656eccfbb3e8e3b607dd90db5643a3f214b72e306dc03d4fe5496cff53403173009f60eaeba3a6584e855f29aeb10370a7246e25f594826a7710ca0f519e2ae2129ec7d95ce658a90596bdf298c64dc4c96445453cb6e643862dec219b4354d69221635fa73b8aa4da49d9ae78e668034a42eb5b8278b7ea20ff03dc5e74533a58fe2354fb2ce1dffa54f0bff14f79ee4deef6c63bef752fdd04ff8363f924fb36748f25fda47be4d47f41e8a69d8e1666e4d3e41523139fa9e0a139fe030f97b176110ccaec852aa0b089ba17d5aec6776e822615660ea6d5cb67c98e1f9b625c9f807d9f49cfad82f4e2bd9c264692b044dd1a2a68be5e04034edc4ae24ef721d4bacd778b4e4a8e11fdb44a5eda57bab87e4c49ae4b1131dac8d098e24d"
 }
