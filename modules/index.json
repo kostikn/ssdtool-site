@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 482,
+ "serial": 483,
  "modules": [
   {
    "family": "smi_nvme",
@@ -24841,6 +24841,87 @@
    "replaces": [
     "maxio"
    ]
+  },
+  {
+   "family": "fs",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/fs-1.ssdmod",
+   "size": 610694,
+   "sha256": "70df10fcae9b3c1a3734a95fa904a222977e4b10ce64c70c08d7a943032d8c0e",
+   "modules": [
+    "ssd_tool.fs.boot_copy",
+    "ssd_tool.fs.btrfs_plan",
+    "ssd_tool.fs.catalogue",
+    "ssd_tool.fs.catalogue_store",
+    "ssd_tool.fs.check_marks",
+    "ssd_tool.fs.corestorage",
+    "ssd_tool.fs.document_preview",
+    "ssd_tool.fs.exfat_plan",
+    "ssd_tool.fs.export_report",
+    "ssd_tool.fs.ext_plan",
+    "ssd_tool.fs.fat32_plan",
+    "ssd_tool.fs.fat_files",
+    "ssd_tool.fs.fat_index",
+    "ssd_tool.fs.fat_lost",
+    "ssd_tool.fs.fat_map",
+    "ssd_tool.fs.fat_tables",
+    "ssd_tool.fs.file_check",
+    "ssd_tool.fs.file_export",
+    "ssd_tool.fs.file_health",
+    "ssd_tool.fs.file_preview",
+    "ssd_tool.fs.file_repair",
+    "ssd_tool.fs.filesystem_plan",
+    "ssd_tool.fs.filter_rules",
+    "ssd_tool.fs.gpt_types",
+    "ssd_tool.fs.identify_volume",
+    "ssd_tool.fs.layout",
+    "ssd_tool.fs.lazy_volume",
+    "ssd_tool.fs.mapper",
+    "ssd_tool.fs.marked_files",
+    "ssd_tool.fs.mft_chains",
+    "ssd_tool.fs.mft_parallel",
+    "ssd_tool.fs.ntfs_bitmap_search",
+    "ssd_tool.fs.ntfs_browser",
+    "ssd_tool.fs.ntfs_contents",
+    "ssd_tool.fs.ntfs_file_extents",
+    "ssd_tool.fs.ntfs_found",
+    "ssd_tool.fs.ntfs_index",
+    "ssd_tool.fs.ntfs_logfile",
+    "ssd_tool.fs.ntfs_meta_map",
+    "ssd_tool.fs.ntfs_metadata",
+    "ssd_tool.fs.ntfs_versions",
+    "ssd_tool.fs.occupied_chains",
+    "ssd_tool.fs.paged_catalogue",
+    "ssd_tool.fs.partition_search",
+    "ssd_tool.fs.roles",
+    "ssd_tool.fs.scanner",
+    "ssd_tool.fs.signatures",
+    "ssd_tool.fs.stream",
+    "ssd_tool.fs.superfloppy",
+    "ssd_tool.fs.tick_map",
+    "ssd_tool.fs.tick_marks",
+    "ssd_tool.fs.tolerant_read",
+    "ssd_tool.fs.tree_index",
+    "ssd_tool.fs.units",
+    "ssd_tool.fs.usb_cbw",
+    "ssd_tool.fs.user_filter",
+    "ssd_tool.fs.user_rules",
+    "ssd_tool.fs.user_tree_cache",
+    "ssd_tool.fs.volumes"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-15T11:46:50+05:00",
+   "min_build": 251,
+   "note": "Дерево MFT: каталог на сетевом диске копируется на локальный и читается с копии; шаги в журнале",
+   "to": "28435c80d646430e978908ccfa443135",
+   "cases": [
+    "I-2026-1214-03-2843"
+   ],
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -24929,6 +25010,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-15T09:46:50+05:00",
- "sig": "49263913a7cab7dfc031aabc841066df6f578ae03ae1bb3d02fdd9e99b873e32a7a92c873e3bb73cebe791f4189feac6efa98f67817120e2af852f739ddd296cd0f691a216735a7f17994e3936c563913ba0971f18396c07eee1e1b95f32fe55e288aa8be1cf333a964869b0e15f6d9251f1fb196da1582d6ff70ee7b6717b32fa38edf197ad10fde7e4fd37a74aece5b8278df0d0d04cff32bb659dab9cf651dcd4756a059214c7bdf92161106dbefae9a883094614cbee07ae3dc93146fac04f5d3b7c578ab2d05ec7b08ad3d6846780b2649378f8f205135c29e839562df89ed1b949982f80330e4df7094be6d178897e5d00173e24d4ae7c026c6ccaf13c79db2457d926b28d914fbbc1448ebe0b47b7268687fffbc5c3350e7ea84a6357fee055c90be249731f5ba2750b639b8359de090927a499dc7aff7a00bd95c433836a84cbe97f3eea203c0d30ed76d33b3fd0c025e2c7c5c346c041c1e3f04a406003c0180e8150d695206434e019ac838df9c0445862c17b1f675b49a9b99df0"
+ "issued": "2026-12-15T11:46:55+05:00",
+ "sig": "2146e7506506145ddb9365fad117e407bc3e8ed1e7f62ab2c2a3ad1da7af19a21fffec9a0dbe4f28ea47777bfca635affe50e2ef43e7f4322d55f60fcef8c1a6bd664fe5b7cf6b3bf395d83ffbe2672d48ffa272193cc36c7efc9fc1fabb3f535c9c82dfbb7bb5c51ced4bf6457d03b610321ceee10e4b8b340d1c6cd2a0d9d4e6698eb1bfeeb4cb285b02f4e531150e856135af8f2e8245387a4793b7f270356244572062dc9e8ed6416da57b0ada2262bdcf60d9a970057ef0e6fac8b9dd57fc3753fe30f49f145dc2c30f209088097d312c37b991a4ae646db693ab33fbbda2bb71430d89fac9e5380a9e5a7e7384231403e3895a83ec3f3a2afb144a2199ee87f956ddb7e61701a06985d3847d13e536c94ce9fcda1e4b10667e2fb621408071db260ec8a781b687c1e78ae99a693a9557d2ea16650bcc22b579dfeba657b5c336385ed90aa3c083eddcbf137e553e9825c046b61a4a38e0b8190912764b148eb9f063d1fd92662d321057c1a091960d743202945d7d6643857381dd5124"
 }
