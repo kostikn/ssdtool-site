@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 485,
+ "serial": 486,
  "modules": [
   {
    "family": "smi_nvme",
@@ -25112,6 +25112,52 @@
    "requires": {
     "fs": 2
    }
+  },
+  {
+   "family": "ui_base",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_base-1.ssdmod",
+   "size": 301301,
+   "sha256": "5681736a6e92936d782a34003b1aa0795901b52267750a6fd9e5ce83bbd722d5",
+   "modules": [
+    "ssd_tool.gui.build_progress",
+    "ssd_tool.gui.client_text",
+    "ssd_tool.gui.date_picker",
+    "ssd_tool.gui.dock",
+    "ssd_tool.gui.dot_line",
+    "ssd_tool.gui.file_icons",
+    "ssd_tool.gui.file_tree",
+    "ssd_tool.gui.health_rows",
+    "ssd_tool.gui.i18n",
+    "ssd_tool.gui.i18n_data_phrases",
+    "ssd_tool.gui.i18n_phrases",
+    "ssd_tool.gui.i18n_ui",
+    "ssd_tool.gui.instance_color",
+    "ssd_tool.gui.lazy_fetch",
+    "ssd_tool.gui.map_palette",
+    "ssd_tool.gui.screens",
+    "ssd_tool.gui.scroll_box",
+    "ssd_tool.gui.stage_line",
+    "ssd_tool.gui.tab_order",
+    "ssd_tool.gui.theme",
+    "ssd_tool.gui.theme_images",
+    "ssd_tool.gui.tooltip",
+    "ssd_tool.gui.widgets",
+    "ssd_tool.gui.window_state"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-15T13:10:57+05:00",
+   "min_build": 251,
+   "note": "Окна: карта занятого и таблицы FAT не ходят на диск за секторами с ошибкой; ход чтения bitmap",
+   "to": "28435c80d646430e978908ccfa443135",
+   "cases": [
+    "I-2026-1214-03-2843"
+   ],
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -25200,6 +25246,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-15T13:07:12+05:00",
- "sig": "1cd9b0a9b0fef76fb20dcd95d56eb07f216ae50d09bc63fc4ac04e376ab933088fc09f1c4de81e7f346ca5cfa2be57b92fbb5812213c727e2a9404f9ba1815db60264ed24ca8b03fb4edb54392034654866af4efb887be6da6b5dd5a829b6aaec5c4ee276a2e84bf925f9dfffe437e432737a68c9784d93710a0f7213c454aeb7f2514d7d6c616a9d3abc98b1d3783667d34932c015e9709db2ece121a35a4f19b77aa2e4183262cffe397750bff9d778fe2c5da6ae8337165fd6b388dc84ab8e729500691931141877b9223237a8e8a4ae3ac3a3e2f8b60f671636c8c228cb2fb4a88ff920aea38cc17f331558f1fcc35c7d0e1a75449906775ad0ff28ff5e5abcf6acd06fc7fb7c457d1c2cd3b10cd69943458beae74c6028a36c89b075faec48967ab8e8af6b040b5bd87533dad07b93e65a6a67ef0937a967d07176b01cefc24eac3a43a3851691fcbb154ce649f5116df528bed081bda45b9a0f3510bffa5242ebb9f11d794fc0e20c3dd19131f6347bd646ea647f08532807ff7c15df4"
+ "issued": "2026-12-15T13:11:21+05:00",
+ "sig": "5b0040592215240b5ae41f9eead916bdee661bf2e2428fa5ceaf019b6d5c9eae3f0c5429735bb33394747f0af0e1ebf45e58f8d16520b1d805ea6bce1a619a3a947b6423594d0487ce95d295d1202b8af5c50700bcb77b2945ce8104989d829bd5450e244568384ce043caa934d08b38eb92bc5e77f89dfb7b707274a7e4f3f542492eb7d2044193a7237cfee50911dacb216989c030940bea3d07790623271a6029ed8c8866ae2b3faead121b1ef610fdcdda80aea34614526661d3944edccd63d7b8fa3354df6fc517cf9fe2fc0ae63ce7b4cc1b3305b97e2d1a80dede51d6dd9ca796f4ac87ede98f2b263e0973074e6ef13f9056f858a0e8c015e4a5b617b89a97b1310bc367ff89e4997ddf724963569350720b1ebe69fc33f365fbeffbc1380459b25816c0db8b49446e3f547e75499e2246c28805b28942254aee1a947275b1bf21e831ff571ff8f7eca3f0381cb9c9cfb064cbe1514a514efdfe90a15819f3d3d54ef587fc8752824ae03462683777f48716232ba81da4e83b925e6e"
 }
