@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 491,
+ "serial": 492,
  "modules": [
   {
    "family": "smi_nvme",
@@ -25332,6 +25332,33 @@
     "I-2026-1214-03-2843"
    ],
    "min_api": 2
+  },
+  {
+   "family": "ui_quickview",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_quickview-1.ssdmod",
+   "size": 63913,
+   "sha256": "b2197837d219f83ce2eab16275db2b20995e0db8ab2ed9258ef01fa1c4e90b22",
+   "modules": [
+    "ssd_tool.gui.quick_view",
+    "ssd_tool.quickview.icons"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-15T13:37:02+05:00",
+   "min_build": 251,
+   "note": "Окна и их функции: комплект к карте занятого без повторного чтения секторов с ошибкой",
+   "to": "28435c80d646430e978908ccfa443135",
+   "cases": [
+    "I-2026-1214-03-2843"
+   ],
+   "min_api": 2,
+   "requires": {
+    "quickview": 1
+   }
   }
  ],
  "revoked": [
@@ -25420,6 +25447,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-15T13:36:32+05:00",
- "sig": "4eaee8c9336aae324422cbe8295d933f0b3bc856e971170519cacae25d7cde76c68e472614aa114a498a27e63fe52d616c4c5d3107a56730689d1ca4989fae693b8707f39f6bbc9e3d288077aa803fb89cbbe24d62148d4a5ce04e534aa553be72656eccfbb3e8e3b607dd90db5643a3f214b72e306dc03d4fe5496cff53403173009f60eaeba3a6584e855f29aeb10370a7246e25f594826a7710ca0f519e2ae2129ec7d95ce658a90596bdf298c64dc4c96445453cb6e643862dec219b4354d69221635fa73b8aa4da49d9ae78e668034a42eb5b8278b7ea20ff03dc5e74533a58fe2354fb2ce1dffa54f0bff14f79ee4deef6c63bef752fdd04ff8363f924fb36748f25fda47be4d47f41e8a69d8e1666e4d3e41523139fa9e0a139fe030f97b176110ccaec852aa0b089ba17d5aec6776e822615660ea6d5cb67c98e1f9b625c9f807d9f49cfad82f4e2bd9c264692b044dd1a2a68be5e04034edc4ae24ef721d4bacd778b4e4a8e11fdb44a5eda57bab87e4c49ae4b1131dac8d098e24d"
+ "issued": "2026-12-15T13:37:24+05:00",
+ "sig": "68d62b748f3a142e387563d7f907641c130d1d49075d20c8bdbee9eedf341bdd89a006c2e50cf03e409bbcfc905b296f3208f41b6f246a5bf107360cb4627020849192bc03585dcdea646e6e32cbf6a247a2b4f28bf2183981866a2788fb6297706de4eb9eb580c1284beccdf1cbb87ff76df3ed64b111b17b8a2285fa731085575042f3cd6d94644dea313e3e476f849b64c39949449f503e61ff0bcd5fb1f9a5f4018418f2f57c1da87674d9ccc83e64edabf65b67960810ccdbb07a909a8397a29ae9eccd150b0dd6e7a8496ed15b1201aeacd9691b7176836665d4f021a43167a38e025f240e77af7f375a9c46337a711f6470dc477397dce00aaa47901999d036302e4c1e701c24f3c66614a4b2ea2691bdd7a300d18eae20018b6fe25e08b7f14242887612e9040cfc07e6762e0564dd6afd495ef2d51eb49273a38cc567db372f92e9c5642a209fc9fd456c17cc28311b639b1427dbab1aad26c84cc9f822f760a6350de8c9481ec41155e7cd416b6dd953e5df98d75a70d7bd05643b"
 }
