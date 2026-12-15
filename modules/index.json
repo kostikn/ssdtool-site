@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 486,
+ "serial": 487,
  "modules": [
   {
    "family": "smi_nvme",
@@ -25158,6 +25158,47 @@
     "I-2026-1214-03-2843"
    ],
    "min_api": 2
+  },
+  {
+   "family": "ui_main",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_main-1.ssdmod",
+   "size": 265564,
+   "sha256": "e48a0b8025cc2d807aaa9e0b4f7077b693dcb413dac20e2644fc04b8ea80b016",
+   "modules": [
+    "ssd_tool.gui.app",
+    "ssd_tool.gui.code_window",
+    "ssd_tool.gui.consent_dialog",
+    "ssd_tool.gui.device_watch",
+    "ssd_tool.gui.files_dvr_host",
+    "ssd_tool.gui.files_tab",
+    "ssd_tool.gui.nand_window",
+    "ssd_tool.gui.point_chart",
+    "ssd_tool.gui.point_window",
+    "ssd_tool.gui.restart_when_free",
+    "ssd_tool.gui.rollback_window",
+    "ssd_tool.gui.side_tabs",
+    "ssd_tool.gui.support_journal",
+    "ssd_tool.gui.support_panel",
+    "ssd_tool.gui.terminal_panel",
+    "ssd_tool.gui.usbdk_dialog"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-15T13:12:09+05:00",
+   "min_build": 251,
+   "note": "Окна: карта занятого и таблицы FAT не ходят на диск за секторами с ошибкой; ход чтения bitmap",
+   "to": "28435c80d646430e978908ccfa443135",
+   "cases": [
+    "I-2026-1214-03-2843"
+   ],
+   "min_api": 2,
+   "requires": {
+    "ui_base": 1
+   }
   }
  ],
  "revoked": [
@@ -25246,6 +25287,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-15T13:11:21+05:00",
- "sig": "5b0040592215240b5ae41f9eead916bdee661bf2e2428fa5ceaf019b6d5c9eae3f0c5429735bb33394747f0af0e1ebf45e58f8d16520b1d805ea6bce1a619a3a947b6423594d0487ce95d295d1202b8af5c50700bcb77b2945ce8104989d829bd5450e244568384ce043caa934d08b38eb92bc5e77f89dfb7b707274a7e4f3f542492eb7d2044193a7237cfee50911dacb216989c030940bea3d07790623271a6029ed8c8866ae2b3faead121b1ef610fdcdda80aea34614526661d3944edccd63d7b8fa3354df6fc517cf9fe2fc0ae63ce7b4cc1b3305b97e2d1a80dede51d6dd9ca796f4ac87ede98f2b263e0973074e6ef13f9056f858a0e8c015e4a5b617b89a97b1310bc367ff89e4997ddf724963569350720b1ebe69fc33f365fbeffbc1380459b25816c0db8b49446e3f547e75499e2246c28805b28942254aee1a947275b1bf21e831ff571ff8f7eca3f0381cb9c9cfb064cbe1514a514efdfe90a15819f3d3d54ef587fc8752824ae03462683777f48716232ba81da4e83b925e6e"
+ "issued": "2026-12-15T13:12:28+05:00",
+ "sig": "3716b25a80140898843c48930e4370fe1ddf1785cf9a96a7d0854fa63967c7b50c4857783785e5c35177aa08023ca3522b37fb1f7114539f73c701f83e7706fb78dacadc6c82073e6cd4211ecb016b629195b3f8a72b4a3175b518c6fea047f5c72da2d9e64a7bcab6a0c9b5051555ae6c87ae7fb6a04de23eaf17855c2db9609acef75e0038ce474acefb66015943fda690cfcf83e25ece4fb7c64f2ba7fd54f20af52f530824b4731ee1afb5b8ced06fda2be378313738b44f03ad59056a832686061e1e6e65a1fe23f36b4529a0cda151ffb9a39151e7d90340fa5cd1bbb9cc709458c78676dde8bba79a535dee98121bdf2ebf05c372c09b91f8390e5ccaf1e7951b7b43e7dd5c327118fe01e65ad796455907b2c81eb8e35580cdc834530cef95cf66bbc7d780b592f3a7fbf3fd1636a453b7dc3c6c435b649e586fc488fcbf1d8b3f778f8afe3c17e4f5cb309514924c797a3ff0130a9a8140e7b85d80d7cdd06d58cf01bfdc504461a63c38a555fcf0b90f4e9d94f74664d5bd2dbff3"
 }
