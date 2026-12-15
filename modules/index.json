@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 488,
+ "serial": 489,
  "modules": [
   {
    "family": "smi_nvme",
@@ -25229,6 +25229,44 @@
    "requires": {
     "imaging": 1
    }
+  },
+  {
+   "family": "client_view",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/client_view-1.ssdmod",
+   "size": 93763,
+   "sha256": "395e68e94b1ae3864d5e31e5da9c17b47e79199b1ae828b167ca58e0a3767f6e",
+   "modules": [
+    "ssd_tool.client_view.build",
+    "ssd_tool.client_view.container",
+    "ssd_tool.client_view.dropsend",
+    "ssd_tool.client_view.glue",
+    "ssd_tool.client_view.orders",
+    "ssd_tool.client_view.package",
+    "ssd_tool.client_view.profiles",
+    "ssd_tool.client_view.reply",
+    "ssd_tool.client_view.resend",
+    "ssd_tool.client_view.schema",
+    "ssd_tool.client_view.shell_link",
+    "ssd_tool.client_view.thumbs",
+    "ssd_tool.client_view.viewer_fetch"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-15T13:34:08+05:00",
+   "min_build": 251,
+   "note": "Окна и их функции: комплект к карте занятого без повторного чтения секторов с ошибкой",
+   "to": "28435c80d646430e978908ccfa443135",
+   "cases": [
+    "I-2026-1214-03-2843"
+   ],
+   "min_api": 2,
+   "requires": {
+    "fs": 2
+   }
   }
  ],
  "revoked": [
@@ -25317,6 +25355,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-15T13:30:45+05:00",
- "sig": "69a0d78e7d88ae794b9f4aff0c90a39287bf88beab90af0b6d303bd11b288379e044f6b09acec874a714df188299c026b352c27c10c3a50f55cb3c80ec0d5c7c9e2ce306050dcfba2b6e9858e9f43df7087e15a3c5f2b4cf9772c26762bb4db4dce9f671d6929a7a28fe8bc6e5d185403fd94954c9f50a7d80bf3d1789257802996c289ef33b0f39dbec953065da022bcdaabf5fd980ced1093e8f209b55a03b66d40d76c011063cfa8208dacd2af30edde722d02478e85354819308c35ca078eb7fd7f6ab6f69bdd1a0f2bf62552971dad23dee44010ea1001ac70ec34ad87e3c3127bc54ef591df4ca9a22811bb2af46a7cc84712cc02be7957cb064ba8949d4ebad84c8399b1ce4c7393582f09e1840d83367d98b6675755f13dab84904fb4d33ae2f05c028c5d049823e78ba6d58e28053176f356a39aa7287ddcf5c1dcfe0090f7976d8c93ffab8c53f0d6295cbb101a581f17fcbe0ad141d9943797ea209aa2f918c9de0ffcf67bcb243d0399c9ac398d149daa5db3742531fe90c8393"
+ "issued": "2026-12-15T13:34:35+05:00",
+ "sig": "5ac4193c02b12d31c04bf945552fd4619be5dcf6a9236779362035760e42c6e6a6799f6c752e10eb74b7a6e52bcbb32e7dd91225a5e9322b023d3e6d6a4df09aed3c5a965b8169b88af94019e3e1b297f5edda4b854023f493c2ffbbe54053539e89e5ec2f8ce94afc71e41ff686fd6f851b214262260c4bf548f8cb6f2cf7533e077751520047340b7a444f10b72bfaca4a3aff1b58fd910a59a982ccec50e90049ccd3a7d1d616d834c884b57265fd046d0bd86fa5ebf41aa7da57247f74fdcd72547113ab17bec35cc004580005197b4ee587d3dae05726e82fbda836fd8c761d1d507888afa649b2e64e57128b80afd50ca24d2dceaedcdd042ec139e1d77022ca00bae54d9300cf68840396697687074033cc5aa0b389999e3ac6ab8e300512bc1c0096d84b66fe6b39fc9d8dfde59c0f42726d828a7385fb6e5cd28fcb069256f3fe1def7666ec9800c0013a89ff2e9b25f73391222d3d2623f3029bab8d0abec2580d25b4787fa53b896627128e404aa4f9c69a7b7a2a2d892c1bdd40"
 }
