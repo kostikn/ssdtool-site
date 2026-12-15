@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 489,
+ "serial": 490,
  "modules": [
   {
    "family": "smi_nvme",
@@ -25267,6 +25267,40 @@
    "requires": {
     "fs": 2
    }
+  },
+  {
+   "family": "ui_fs",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_fs-1.ssdmod",
+   "size": 273055,
+   "sha256": "ba53e044b42a592777b9ef0846bf2a84358cf05c4ac2f9abc043322dc839c8bf",
+   "modules": [
+    "ssd_tool.gui.client_view_dialog",
+    "ssd_tool.gui.fat_tables_dialog",
+    "ssd_tool.gui.filesystem_browser",
+    "ssd_tool.gui.filesystem_source",
+    "ssd_tool.gui.fs_panel",
+    "ssd_tool.gui.paged_catalogue",
+    "ssd_tool.gui.zip_preview"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-15T13:35:14+05:00",
+   "min_build": 251,
+   "note": "Окна и их функции: комплект к карте занятого без повторного чтения секторов с ошибкой",
+   "to": "28435c80d646430e978908ccfa443135",
+   "cases": [
+    "I-2026-1214-03-2843"
+   ],
+   "min_api": 2,
+   "requires": {
+    "client_view": 1,
+    "fs": 2,
+    "ui_base": 1
+   }
   }
  ],
  "revoked": [
@@ -25355,6 +25389,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-15T13:34:35+05:00",
- "sig": "5ac4193c02b12d31c04bf945552fd4619be5dcf6a9236779362035760e42c6e6a6799f6c752e10eb74b7a6e52bcbb32e7dd91225a5e9322b023d3e6d6a4df09aed3c5a965b8169b88af94019e3e1b297f5edda4b854023f493c2ffbbe54053539e89e5ec2f8ce94afc71e41ff686fd6f851b214262260c4bf548f8cb6f2cf7533e077751520047340b7a444f10b72bfaca4a3aff1b58fd910a59a982ccec50e90049ccd3a7d1d616d834c884b57265fd046d0bd86fa5ebf41aa7da57247f74fdcd72547113ab17bec35cc004580005197b4ee587d3dae05726e82fbda836fd8c761d1d507888afa649b2e64e57128b80afd50ca24d2dceaedcdd042ec139e1d77022ca00bae54d9300cf68840396697687074033cc5aa0b389999e3ac6ab8e300512bc1c0096d84b66fe6b39fc9d8dfde59c0f42726d828a7385fb6e5cd28fcb069256f3fe1def7666ec9800c0013a89ff2e9b25f73391222d3d2623f3029bab8d0abec2580d25b4787fa53b896627128e404aa4f9c69a7b7a2a2d892c1bdd40"
+ "issued": "2026-12-15T13:35:39+05:00",
+ "sig": "8a13b7c5fa100b6606a1908ffc5f4a9886d3130299771a7c77d9400e2c8fe389f2a42b3ffe895be201dd428bbcd98f82e63eff20972cebe1a66409b049ac9c010fabb1e7f9b4ba9c03cdbf6cea6673ea2dbd9b45592be9f6409ed40610bf723d79aa001f53c57e4d53ab60802398aec720c8484b004417d86a583d17cdeb5600aa9c6884a84d549e8ed5cd7af3dc5168cabaf720788ad18db03e82f3a380d121b6993d6af8b473c06f8208334ea69d32db87291d2dfe6e3180f4e26ec76090fde45c60ab4652374dab7d30ba9c8f4a002116c0e76609e5fa991ac1495d620dfe721bcd9af2ebba99c83857c1fd0fbcd49f0d05a427473c686453d07219307ab0c1c5d8502c7a8b95f2ff3db2892489a474c47b9551ab90022e05c086311eac4373205e2a45caa077416082350f49f98c360ece43cb35c3ec8f45371881623fa4b2eeda2876cb808156500abf696904f4a7b30dd9db549dfe7d2693044b1637543b46af7cdac926f6b5ed438ab457bc6ff0606e38dc3d01f4d246e51f61149e8d"
 }
