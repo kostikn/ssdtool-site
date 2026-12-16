@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 520,
+ "serial": 521,
  "modules": [
   {
    "family": "smi_nvme",
@@ -27790,6 +27790,32 @@
     "fs": 3,
     "ui_base": 1
    }
+  },
+  {
+   "family": "ui_imaging",
+   "version": 7,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_imaging-7.ssdmod",
+   "size": 261862,
+   "sha256": "82ed1e9cbc24d73ac8c7e9655a5e163dbf9834b19bc2486a7912b67cafd521d8",
+   "modules": [
+    "ssd_tool.gui.identify_partition",
+    "ssd_tool.gui.image_map",
+    "ssd_tool.gui.imaging_window",
+    "ssd_tool.gui.metadata_map_window",
+    "ssd_tool.gui.range_editor"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-16T18:17:02+05:00",
+   "min_build": 251,
+   "note": "«Нет адреса» — не дефект файла во всех ФС (нули, в хорошие при сохранении); метки UNC не теряются (файл на диске, тождество карты); окно не ждёт сеть",
+   "min_api": 2,
+   "requires": {
+    "imaging": 10
+   }
   }
  ],
  "revoked": [
@@ -27878,6 +27904,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-16T18:15:54+05:00",
- "sig": "42e814f36708b4128d301c3df51fc41ed4a40bb5c4fc05e3cba3e25612bd755ae633ec5bb7b81253b3de215af575e4fb3f4aa0894390ac0d69ca8b6406e60535c66c224ce2c95e4e1bf418f01ac1d327ea588225392e17b0b07fd7ebfe98a5efdb07515cb7d8379a1c375d0a86a186f5294b4589f425d8ae428d00de26cd7dcd42964d944ad0376b5914aa6bb3ec9a6ba4d6d0383eb4e3bcd521caed4d5c02eab724a0d885bf1b763a59c772a317caa1075c108980cd71cb3f7afceac27e2f4bfddda30ad774f5630426fc3753b1f34ccd592f86f63e277a7a142ede1b16d5e0fb2238cc3585c6d25e98ce3d0a60fdc2795b999c0a31751991b4c6c1155cd610a392b0244fdf182b55aea42a5d695fa8d7b9bd75317de504f11dcc6d605a3f154a6f3df93a84e3f802310290b43328128559ad57b667aa86263103198bf126af7e8197c43c7941353396485956ac2e9b3f585721bb4be221afec8fded267bcc339147b1a9e99b9bdb7293b33d4dc605e3b392e1032f5d70aeae06c29a6073d09"
+ "issued": "2026-12-16T18:19:18+05:00",
+ "sig": "2967b01500fe9a1fc36fb8fef4ac682190f36e9f59c19d8b0b7b6aa07d574ed985236d4ba7d7ecd9f084303b7e3d8421c16b7295d5dc648fc59cecb69bad65a1c3f37567eeb45a9cd9f56ab202046de3598e40266aac8fff65047e4ecfe75ce0a8c1ca47d4a54593a5f10598d1cd99a13cc73c9d5f7303e3e53ac7f84bfd16e93ca6c45c05922267cd359d0d10d5cba9eaa1ea42e6a44de7b591003cf0dd0eadd25e2e9ef65444fd854e4ac84e8e55a5c21239b7e680d28b427b1ae5d2bfa7f9aee45df6d40609b112d7bdf5fffaebeec7a08fc32948b89740aec31b1dc6823648fc3ba9903f26b50d27b6a7a1315ac1387c927a4d3fb7517fc5e4dd8c09bd99ce20f526d3327f655bb9ea3164d882ccd74c6588d25eb81b40dce0272c350370ee790a6d186432e3b3b056eb1f998f9f1aaf520a467bcbc415161de1508b4ec636ddc3a55027b1836348bde0dbacb6abb4f2d666f18ce343b8f9bee9724141368b5a07cd55f25266b98746b3a00b6cd320806ee2ece137ff5292abf1f4ee6297"
 }
