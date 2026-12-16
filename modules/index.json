@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 514,
+ "serial": 515,
  "modules": [
   {
    "family": "smi_nvme",
@@ -27350,6 +27350,32 @@
    "requires": {
     "fs": 2
    }
+  },
+  {
+   "family": "ui_imaging",
+   "version": 6,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_imaging-6.ssdmod",
+   "size": 254391,
+   "sha256": "bfb07eca4edcc7cf1a33f8f804503ecb5127f8916546ec0fc0bf06fde7131ef0",
+   "modules": [
+    "ssd_tool.gui.identify_partition",
+    "ssd_tool.gui.image_map",
+    "ssd_tool.gui.imaging_window",
+    "ssd_tool.gui.metadata_map_window",
+    "ssd_tool.gui.range_editor"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-16T16:55:09+05:00",
+   "min_build": 251,
+   "note": "Окно образа: без обращений к сетевому диску на потоке окна, «Считаю статистику…» вместо нулей, закрытие ждёт запись меток",
+   "min_api": 2,
+   "requires": {
+    "imaging": 9
+   }
   }
  ],
  "revoked": [
@@ -27438,6 +27464,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-16T16:54:00+05:00",
- "sig": "697252dacc09be1e4d036a269318adc91e521f60e2c75f0d252c5c2211b35bd57e1d085738187cf99b27d582184ac502f175979899f6f718e3122a24764cd304184a20eed3b527936aed4dea66f0876b4fcc090015a58acfe01635c62660cf7037898246736b7fd7fe1f20910f7a356862343ad739819eb95ade1e1c549b843e6586e1aa77b010c95084a7acef8d6d03899c4a45629c47114ff7775ccf3ad057e54832b9592b93b88583448c138d07839fd4e06041438e6ee53b3c29e0a349250562a725dbcedbf1db2c523d3148336b14acb04b5cd3264d587ea3ab8ee9b20322c2be105984bf1ddc7d2d4fccfa7d16f45fa869dda3b07e7603979b242e482697fa3e2717e808e8509df4217b58a1f2caa868283312caa123dbe298e41d94f7ec66c838e87f18a280557a659c0be2c80fd4493b2e08f2e6dd73f8d7f83dbb3e12dd659400757b94f3ed6e7e3ac667ea419b1aa118c8859150b7c475e54d156c3fae52ebd423e7e310fb01f4698cef3ecbb55eb2c3f02633331440d440045f61"
+ "issued": "2026-12-16T16:56:26+05:00",
+ "sig": "3cc94dc6b42e74f1ebbc7e8690fa6a478b4cfab18426cf8bff39657dbb4279084571f53e19f2790f04afd90e324f5915b0d778a80cbf9efc4dc8229149b8b70736948b01cc838bfbf979fbf8269f0e8224a9badf8fed6b6257e0aff53b57276a6b4b2170e8dba267d613e2a22a98424fcbbdb7d21d1813d891c6e5adf4a3c869e5dcd4ab14d365ff7519abc1241678f46c7cbcf4187a96181793174b7df66853380262851218f26607a986b5c89c52b0d4b381b4d71c12b1bd3fb2b0dc811e468362c72a152d3730b4ade1390917f5a36ef8b1ba7b87fbf1bd519d092a8daa97762dc604d1fabf81c859bdc72421e68cb25bc120440fa845780282e019a8c2b82e18a6fc5ee8342615635fb7395062df973a317c56f5cbdef523de7ec07d4c21ccfd15e51826ea5d2844c9bb018526012688efc64b3005c5817b5cdfa4d1d918e0ad969bafe35853cb5ff477fa19c007c5cf1a599a97bf73bcf8d1fe416a547a5fc23f248c46666ae46bd3baffebe6aeb2d120d6680bf8da8a8df64c42581a52"
 }
