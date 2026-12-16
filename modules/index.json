@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 519,
+ "serial": 520,
  "modules": [
   {
    "family": "smi_nvme",
@@ -27760,6 +27760,36 @@
    "min_build": 252,
    "note": "«Нет адреса» — не дефект файла во всех ФС (нули, в хорошие при сохранении); метки UNC не теряются (файл на диске, тождество карты); окно не ждёт сеть",
    "min_api": 2
+  },
+  {
+   "family": "ui_fs",
+   "version": 2,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_fs-2.ssdmod",
+   "size": 276523,
+   "sha256": "2c723c2fc495995c8ccca65c8b9fd89aec21d18dfdd9601f9d299eba5ac9a5c5",
+   "modules": [
+    "ssd_tool.gui.client_view_dialog",
+    "ssd_tool.gui.fat_tables_dialog",
+    "ssd_tool.gui.filesystem_browser",
+    "ssd_tool.gui.filesystem_source",
+    "ssd_tool.gui.fs_panel",
+    "ssd_tool.gui.paged_catalogue",
+    "ssd_tool.gui.zip_preview"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-16T18:14:51+05:00",
+   "min_build": 251,
+   "note": "«Нет адреса» — не дефект файла во всех ФС (нули, в хорошие при сохранении); метки UNC не теряются (файл на диске, тождество карты); окно не ждёт сеть",
+   "min_api": 2,
+   "requires": {
+    "client_view": 1,
+    "fs": 3,
+    "ui_base": 1
+   }
   }
  ],
  "revoked": [
@@ -27848,6 +27878,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-16T18:13:56+05:00",
- "sig": "6d9f3e75245eeecb7b6b22b905a5c865cf5b21c30754e333ab539a9e9ed10785cd0e34da0885cea815c6fa2ed6e1cfac07b28c763bbdfba0aaf281f43a1d0c586aa4935a9e14445b5b7fe0f4cbdab065d2d1c4b33aeae525ac136f6b91ed16d2e6bddcca29fa8a302d6f33ec7e9c56ff893362ceb80046c3acedc404c7abd3bfb1a1f9541e364580b0e70a4940a8966cf13e61367e833a1082af1f52eb9aeeedb474e9304e6d087b427ff5352f2e0bbf211eeb44bad22a4165910fcf55f4c9af1b6faad4786a27de786339b6f82b5d89a144da9de953164cbb85603d3a026b733bd241ff524e44ee80a3f62f4dced8d248ffbdaaec330d881404410fda3a3730b93960562e66895ba487e4f96847452a0579c0b236ef9428c3562d0e17130b85448b3c5d3c8b717a1273f411842eb3f19c2e485ff77e0b476693fe61db40812860d1f00b6389433f74e18cf9e7e5a020f2c6ec117cfedab7bce1ce59cb7aa03db6f19250fa3620eb585d9eb396ab13b99ee8e581df36235f865dbfb964ecf10b"
+ "issued": "2026-12-16T18:15:54+05:00",
+ "sig": "42e814f36708b4128d301c3df51fc41ed4a40bb5c4fc05e3cba3e25612bd755ae633ec5bb7b81253b3de215af575e4fb3f4aa0894390ac0d69ca8b6406e60535c66c224ce2c95e4e1bf418f01ac1d327ea588225392e17b0b07fd7ebfe98a5efdb07515cb7d8379a1c375d0a86a186f5294b4589f425d8ae428d00de26cd7dcd42964d944ad0376b5914aa6bb3ec9a6ba4d6d0383eb4e3bcd521caed4d5c02eab724a0d885bf1b763a59c772a317caa1075c108980cd71cb3f7afceac27e2f4bfddda30ad774f5630426fc3753b1f34ccd592f86f63e277a7a142ede1b16d5e0fb2238cc3585c6d25e98ce3d0a60fdc2795b999c0a31751991b4c6c1155cd610a392b0244fdf182b55aea42a5d695fa8d7b9bd75317de504f11dcc6d605a3f154a6f3df93a84e3f802310290b43328128559ad57b667aa86263103198bf126af7e8197c43c7941353396485956ac2e9b3f585721bb4be221afec8fded267bcc339147b1a9e99b9bdb7293b33d4dc605e3b392e1032f5d70aeae06c29a6073d09"
 }
