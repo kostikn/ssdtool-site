@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 526,
+ "serial": 527,
  "modules": [
   {
    "family": "smi_nvme",
@@ -28164,6 +28164,41 @@
     "fs": 3,
     "ui_base": 1
    }
+  },
+  {
+   "family": "realtek_base",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/realtek_base-1.ssdmod",
+   "size": 438283,
+   "sha256": "05d49e74dce89c30e979e92ed5775a7f044a661a4b8bdae2f7c1c74f8ebc7ac2",
+   "modules": [
+    "controllers.realtek",
+    "controllers.realtek._shared",
+    "controllers.realtek._shared.answer",
+    "controllers.realtek._shared.client_log",
+    "controllers.realtek._shared.flash_id",
+    "controllers.realtek._shared.marker",
+    "controllers.realtek._shared.named_licence",
+    "controllers.realtek._shared.original_parameters",
+    "controllers.realtek._shared.protocol",
+    "controllers.realtek._shared.rom_ram",
+    "controllers.realtek._shared.session",
+    "controllers.realtek._shared.started",
+    "controllers.realtek._shared.transport"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-19T00:34:55+05:00",
+   "min_build": 252,
+   "python_tag": "cp313-win_amd64",
+   "note": "Realtek — общий протокол: тот же код, что в EXE 253 (выпуск модулем для связки семейств)",
+   "min_api": 2,
+   "replaces": [
+    "realtek"
+   ]
   }
  ],
  "revoked": [
@@ -28252,6 +28287,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-18T21:59:01+05:00",
- "sig": "9afe92d338fb417465f33c887b369a50292d550452675dd645d2922a25cf9a5950a99c76ae3d12d9b3134f121fe6cfcd289991655bbd2aa264453e07ca1f1acf87a5f9371a4d1f313e328fb12ed5c4efb7593abe2e7efa6c28a5296b2a2e15dd806408ee0155dd45c40cc61a74e804185d466f4f1603dcb6ea097d113fbe34a3951c61e12a33481a0cfc6031472aabc11c72d10db98c4458c71facb8118fd384afe72a9a3ef59fe3986a45588d237b0cfdfad2e4f0defcaba241457ac470435d2ef0351963c2072ac21a0a315174748a04114f455c7b267cc09a0f21f83bcc4ff053bcc15f87060778a4db53612f0ff5759d322115c92397c118c588d838de6a3e0743b6df9b221fbdbf4fd2a40dc1216a6cdadb02e250de42479efffdd4e199fca390acf9ab502e8252ce969bbd0db3b1cc4cd5b405eeb2ec6abab2d9e38e3cbe26053cde704a81d5eb2ec8b2c2e7d450255b5c6e082ab3804d76478144f1312e77a4b8bd9f21c3a16f2bee1b3cd9b9c947229b0cdf6a5b35f7f36a4eed9230"
+ "issued": "2026-12-19T00:36:08+05:00",
+ "sig": "92c08c689fbf6be862eee76fa99664166fc0e9ca89434dd4050b14d5c507a239020bf007a912b8758573eb4ecbf763dc3b5174cffd739204ed8e408192441cee894553abac3b1423083862f5c724e54ffd1f2d4d279cf58060404f26d5be9b408ade8fb4644dea51523ea00d4ae5b911af63e820c92bb1c03ebda2e5452788ee9b4b533700dbfe858b976c48a8c1a19053ccc439856ad9c5d581f8da543462cc0950a4060cfa0d4851912a5967b23f5035bef620e08530b5d9b72edbdf1dddf266792a37e13223327a866c0b3934a8972b527e27fdd6025122fa1e8bca5ee0179235a118a805c5925a3df6e3df64016e11d41b2564302a13acde5bf6d1c8a45a7674445468ec381b75c7d9a9ac86b3be5aa29e0e1e1e5ae3472ec827505c2f0aebe79ba93b50c32499774f710000af4b2d949f44db4d9bbebde77275773a5699eb33d8e50c2122dfdddfc2a9d741b35fe338dba3a84d365f40c341735740e4079fe45db745e09a07e9316c4e195eb8e38f8c65851db69c56d03cb565466457a9"
 }
