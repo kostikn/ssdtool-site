@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 537,
+ "serial": 538,
  "modules": [
   {
    "family": "smi_nvme",
@@ -29117,6 +29117,35 @@
    "min_build": 253,
    "note": "2.3.000: ядро — код диска, окно образа, работа без оператора",
    "min_api": 2
+  },
+  {
+   "family": "check",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/check-1.ssdmod",
+   "size": 96735,
+   "sha256": "d5d4a824141eea28c4c32b724a82e5caa71ae44697dcf379533b3b5233231af5",
+   "modules": [
+    "ssd_tool.check.flow",
+    "ssd_tool.check.keystore",
+    "ssd_tool.check.licence_open",
+    "ssd_tool.check.map_handover",
+    "ssd_tool.check.report",
+    "ssd_tool.check.results",
+    "ssd_tool.check.sealing"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-19T12:37:51+05:00",
+   "min_build": 253,
+   "note": "2.3.000: ядро — код диска, окно образа, работа без оператора",
+   "min_api": 2,
+   "requires": {
+    "fs": 3,
+    "imaging": 13
+   }
   }
  ],
  "revoked": [
@@ -29205,6 +29234,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-19T12:36:05+05:00",
- "sig": "930da18da4adf7ab8a7999dc50b08a904b2790468513edf11f1c37d656deb0fa07aefe889a0d2c9006b283bd265d3497c2661798e78f4d2cd3240f74d585525c4d3a52b0e3077276619fc6c98e3bdd59afe1ce74e1a2b3c8fccf5fd3641b8358c95de95f962568a564d44294200a616cf7b9a85d5132acf47a3785db1f7b4ae82ed8319a5c6e708098becbe213b673595a6b3ee7e335b8ec49549546c9906626358e7494b5f9ca27738045e53f1f3d16858d1c9db0cee15efbe43f138e3cd871a918516c67dc91b999863c43044d9d396a94c4a0de99a9783ae92ebfdf07e817440ddde22f7db07a2062a6dc01fbc8c4cfcf12569e25c068f66ee4704d085fd715837a4ae305f082a885ecce352efe28d0423a113718241a2cf58a5f7c4a9c1ccaaac061aec28d2a1e44432633713c8fa9c8712153be9b0f3786358ba6d2d806cf28712fa76c3369b821e7ac4c520502bae3f61a4f47b5880f2f42aa7ee6bfff70bb9c6dd81fe59ba77a1cc5cbdb4ad333b97b1c2e4e997f359995c0d5133869"
+ "issued": "2026-12-19T12:38:20+05:00",
+ "sig": "3369a93ee52bcf0a2d97cd090f5e3a36eb610209474713e997e5baa60dee6f2f63fcd5571832e16408ae0a13f21a89711c7cedce8c6c235eb766743ab9ab0e7eaa1026f35ee3488945cf7562a705207af464dbcba01b1413dad2946011d9e105d1045e630e3d15619cc73a752a59c7cb4f5a9bffa6312f1689427a133704ab97bd4aa3a24fc42d20fb1a6593ca413ec8317dd1c9fbdb1989af902f246b35dc97c78fe76c6459f221a4747384180b1b3a185657365e6ed13ac2c96f9486ce17e07b4dd05c72b7aa85a97011f5011f3c5a3c980ff331fa2b4df2da6b480dc784e939dd47da27b61f2a5fb377dd942cb587bfd42db473ded058aa3c4d98eb381b3182080126f27b31673dc313c8a362ad0886ffb8d00ec9f91c806bda28a88932f17adc28c6f30401162377e39e8ab5d93e829cc63487f6a7287128f27b8266e22b745becbfc0b0451c5075fddeab9f4b12091e037a669b4f27201c8afefd0aca490f858c3d7ab3f40513cefc590766a18c7bb0ea7acbd47a142c4c2226fe6ae5ea"
 }
