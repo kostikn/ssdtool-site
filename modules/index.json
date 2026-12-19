@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 548,
+ "serial": 549,
  "modules": [
   {
    "family": "smi_nvme",
@@ -29898,6 +29898,83 @@
    "requires": {
     "fs": 3
    }
+  },
+  {
+   "family": "fs",
+   "version": 4,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/fs-4.ssdmod",
+   "size": 614107,
+   "sha256": "1c43d8ff1ef0e5c923f7f02166441b84d180098797f49815cf7fa7b7bb53b73b",
+   "modules": [
+    "ssd_tool.fs.boot_copy",
+    "ssd_tool.fs.btrfs_plan",
+    "ssd_tool.fs.catalogue",
+    "ssd_tool.fs.catalogue_store",
+    "ssd_tool.fs.check_marks",
+    "ssd_tool.fs.corestorage",
+    "ssd_tool.fs.document_preview",
+    "ssd_tool.fs.exfat_plan",
+    "ssd_tool.fs.export_report",
+    "ssd_tool.fs.ext_plan",
+    "ssd_tool.fs.fat32_plan",
+    "ssd_tool.fs.fat_files",
+    "ssd_tool.fs.fat_index",
+    "ssd_tool.fs.fat_lost",
+    "ssd_tool.fs.fat_map",
+    "ssd_tool.fs.fat_tables",
+    "ssd_tool.fs.file_check",
+    "ssd_tool.fs.file_export",
+    "ssd_tool.fs.file_health",
+    "ssd_tool.fs.file_preview",
+    "ssd_tool.fs.file_repair",
+    "ssd_tool.fs.filesystem_plan",
+    "ssd_tool.fs.filter_rules",
+    "ssd_tool.fs.gpt_types",
+    "ssd_tool.fs.identify_volume",
+    "ssd_tool.fs.layout",
+    "ssd_tool.fs.lazy_volume",
+    "ssd_tool.fs.mapper",
+    "ssd_tool.fs.marked_files",
+    "ssd_tool.fs.mft_chains",
+    "ssd_tool.fs.mft_parallel",
+    "ssd_tool.fs.ntfs_bitmap_search",
+    "ssd_tool.fs.ntfs_browser",
+    "ssd_tool.fs.ntfs_contents",
+    "ssd_tool.fs.ntfs_file_extents",
+    "ssd_tool.fs.ntfs_found",
+    "ssd_tool.fs.ntfs_index",
+    "ssd_tool.fs.ntfs_logfile",
+    "ssd_tool.fs.ntfs_meta_map",
+    "ssd_tool.fs.ntfs_metadata",
+    "ssd_tool.fs.ntfs_versions",
+    "ssd_tool.fs.occupied_chains",
+    "ssd_tool.fs.paged_catalogue",
+    "ssd_tool.fs.partition_search",
+    "ssd_tool.fs.roles",
+    "ssd_tool.fs.scanner",
+    "ssd_tool.fs.signatures",
+    "ssd_tool.fs.stream",
+    "ssd_tool.fs.superfloppy",
+    "ssd_tool.fs.tick_map",
+    "ssd_tool.fs.tick_marks",
+    "ssd_tool.fs.tolerant_read",
+    "ssd_tool.fs.tree_index",
+    "ssd_tool.fs.units",
+    "ssd_tool.fs.usb_cbw",
+    "ssd_tool.fs.user_filter",
+    "ssd_tool.fs.user_rules",
+    "ssd_tool.fs.user_tree_cache",
+    "ssd_tool.fs.volumes"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-19T20:13:47+05:00",
+   "min_build": 253,
+   "note": "exFAT: карта занятого по битовой карте, без чтения всей FAT",
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -29986,6 +30063,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-19T20:11:57+05:00",
- "sig": "22794c0b8eba6f7043ce58ea7c3db1873e5f6e2c7c41bca46c498f7048e56b2a9682f7082222f7ae683a6bd01b6f0aaeca67b91352519a60ae499b7fcb38a2cf085494677400f8ae6b774515fe18b661bf3bf44346463f90e4d610843fc5ca8a55d2a0baf03906e97f13ea1c1a5674e26929815cbb06479a9a5103579e20ed3958635a84bdfd5a8dd2d38a744e49ea29cc90a13114bd2306d50acb7a719c5900b0c6a33b9a51599da8c5bb6a6629d89162f9a460e79ca1753d1f0c90a4a2d04de8a761007868668c95276d55968acb14769f63688dd8265c3bc637a19c4700b41451d02fda55f39b2cb8501ac0b6a551184d770f0a839d8e3c3f74dc2c82fc54f3411215aa51f30faf2a5833bdbde85da5576242273435ffc752e978a309790652b25c466eb8328d14148c2cc5f6ed1d9ce17fb29f1db64ac8e71853f6b7129690127f29bdf956278b976263d084e815443c221b63258de4126861856b5b4ecb31165e770e3ba7a3714cacf54ae7d3c7f48a50dccd0e427a75f47a7f48a44f07"
+ "issued": "2026-12-19T20:14:04+05:00",
+ "sig": "144e1dd5af31a87004ea1837e4d3eea5c3ffaf9574cb9db994c91c0464315611c18a204dfd5e6f0d94a5a346a9690dd0088d923ce5dcf92de4a2eae067d91dfc95f1ff81eb3944a0f80bed4558a353cb58974e0d7a9723bd1bbd9ea6b6c01ef12dbd22f4104299f1d0994c88c73adcb8f76115379a4a70baceeff1854926653aba0c9f748021ee5d6b5a54370df3b00124253fd3c4388c21337d4bc7228f282383eb0dafbc44935ba2c7892bf3ebaf316d2ae8779837226fbef589abde8290406d397746c15e998967fea9e2c938dea5f8bee69738fc8c256e2993dd7725314180f6d532b2c4b4e634a0827b529655be053fcd38a444a5b99fe2220078f5614dde9b46536be6a0e94869d17bac2cbb5e8d7bac3e6e11daeaf9f191ec0fe5b4bbd72e188710aeb7c801abdb195a51de1a611f1ce2b9aa19ad8f2fc3261b20e04ca2bf8972e00959ffe3510b4e699e829b4a2a10d767fdc8702bab39b2f0676e5113181e4e92782a71334b46202352c84d844a4a59f7c9b0635b32a5ea7d177783"
 }
