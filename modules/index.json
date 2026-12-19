@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 539,
+ "serial": 540,
  "modules": [
   {
    "family": "smi_nvme",
@@ -29252,6 +29252,93 @@
    "requires": {
     "fs": 3
    }
+  },
+  {
+   "family": "hardware",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/hardware-1.ssdmod",
+   "size": 150387,
+   "sha256": "3467b141720f5db0acd9da3d37d9b468fd58706cac6243ee21ef7d6acef8c824",
+   "modules": [
+    "ssd_tool.power.base",
+    "ssd_tool.power.bench",
+    "ssd_tool.power.controls",
+    "ssd_tool.power.cycle",
+    "ssd_tool.power.disk_mode",
+    "ssd_tool.power.hardware",
+    "ssd_tool.power.pc3000",
+    "ssd_tool.power.presence",
+    "ssd_tool.power.relays",
+    "ssd_tool.power.serial_cmd",
+    "ssd_tool.power.session",
+    "ssd_tool.power.window_keys",
+    "ssd_tool.switchbox.backends",
+    "ssd_tool.switchbox.liveness",
+    "ssd_tool.switchbox.model",
+    "ssd_tool.switchbox.serial_box",
+    "ssd_tool.switchbox.um25c"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-19T13:22:06+05:00",
+   "min_build": 253,
+   "note": "2.3.000: окна «Параметры»/«Оборудование» и их основа для EXE 253",
+   "min_api": 2
+  },
+  {
+   "family": "state",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/state-1.ssdmod",
+   "size": 10981,
+   "sha256": "44f90316c2fada1a958d316ecd1a901f9fc2b0fbdd515a4cc95def142e6608c7",
+   "modules": [
+    "ssd_tool.power.modes",
+    "ssd_tool.power.rom_return"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-19T13:23:02+05:00",
+   "min_build": 253,
+   "note": "2.3.000: окна «Параметры»/«Оборудование» и их основа для EXE 253",
+   "min_api": 2,
+   "requires": {
+    "hardware": 1
+   }
+  },
+  {
+   "family": "ui_settings",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_settings-1.ssdmod",
+   "size": 121444,
+   "sha256": "2c92262956943d0fdc2809ab64f958662f46ce3ff703c269aab35b32eaaf1dae",
+   "modules": [
+    "ssd_tool.gui.hardware_choice",
+    "ssd_tool.gui.hardware_tab",
+    "ssd_tool.gui.locations_panel",
+    "ssd_tool.gui.power_panel",
+    "ssd_tool.gui.settings_stories",
+    "ssd_tool.gui.settings_window",
+    "ssd_tool.gui.story_fields"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-19T13:25:03+05:00",
+   "min_build": 253,
+   "note": "2.3.000: окна «Параметры»/«Оборудование» и их основа для EXE 253",
+   "min_api": 2,
+   "requires": {
+    "hardware": 1,
+    "state": 1
+   }
   }
  ],
  "revoked": [
@@ -29340,6 +29427,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-19T12:41:47+05:00",
- "sig": "23a882a2d0e80c36a5838a5932a4cd16e712e6a92b8287461cfc4152703077e4e51d80de4be2673d63652d6d58e51379a65e5014fd5c56dbe4e86cbbbb4c63e7ab04c71ca79e3fbb433813fb575c4bc1d4f0c392c7e2bc8fdfbfe45e48e5f7dcb594d1f2595296591d647b893a17574ea1b5286e361bf9bd44c23fa1cf4e0e9f0563bbccc6441812ef70ec88867bc575e0793c12d5025ee5bdd454fdd25895e553718ea59ef31647ee704b3a032fdc0ad398479196be11c73bac300f079adea876f3d1e4caee06111f50622fc05bfcf16f481bccc19ea4d79094a2db5714e462aac698ff9f35a6db8d707092a6975c63d7d6d681025f5a105112d88f7ff6b54486af0a58672e9738e07bdc51f9226b896773ab700f15d094c4aabe397190d1ef8a5e2a9f1c94fac307462860ccb98fe43682300eb241ad77868216e5795bd146897fa11187ac22841680d79020a4f93cbec64f9c48a4f6a9ca63d1946315df01b37a5703f4e4f1a107af60f1ceb2835613c648425a4e67ba780bf4fe2e06a701"
+ "issued": "2026-12-19T13:27:01+05:00",
+ "sig": "1da0a8c69c16409cb20113d0637d885ec9d4115905aca1974b07bfc4da19314465e7527ab4b25b926a44b88dc4d5c47a2feb6ecd5473ec11316b8401087b869fb3e437de2f1d9bb8fc8afe9a1ce31e5eaebafb7ed5c7a84cbcc7611897503a88e4fa5f298ec3abebd5e98052f38ccdfa7ab06d94ccc9e1dcc74cd6caa85c2815dd27712a0d79712744f0c15c84edbbb9c9e0490a097a8777cb38958b56a28d12ae05420624beabd572ddcb48f75c805e8248f31d2fc766a12b60cf0556a80985561e0ddd1defa4f4c89c6deb78891432504c14f3cb465d4ea7e66c502090fdd8f595f91cf3dcd7ec6d1f13de1048bc5130ce39d517a1ce20a8e3d0cee56313e057b6c35e89754c7aca9f372e968e5a29b6ebaad1ea8014eff0c34ecb1bae76af358e3698f96c13ffc7077382ba0a2db6593943578b34ab1328cf8a88c8af633e50d161c0894ac1b40cf5221cae4beabca09a999f73eaa7de8f85af4922b91720cf928dd1646af8707b4139d61ade324a34319255499738f92eba31767beaf26c"
 }
