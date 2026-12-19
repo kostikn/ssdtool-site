@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 534,
+ "serial": 535,
  "modules": [
   {
    "family": "smi_nvme",
@@ -29034,6 +29034,43 @@
    "replaces": [
     "maxio"
    ]
+  },
+  {
+   "family": "ui_main",
+   "version": 3,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_main-3.ssdmod",
+   "size": 275783,
+   "sha256": "a3f4b9ae1b71f4dfe9f676cf3ed10f75d775e7979883be2036b42f780c807162",
+   "modules": [
+    "ssd_tool.gui.app",
+    "ssd_tool.gui.code_window",
+    "ssd_tool.gui.consent_dialog",
+    "ssd_tool.gui.device_watch",
+    "ssd_tool.gui.files_dvr_host",
+    "ssd_tool.gui.files_tab",
+    "ssd_tool.gui.nand_window",
+    "ssd_tool.gui.point_chart",
+    "ssd_tool.gui.point_window",
+    "ssd_tool.gui.restart_when_free",
+    "ssd_tool.gui.rollback_window",
+    "ssd_tool.gui.side_tabs",
+    "ssd_tool.gui.support_journal",
+    "ssd_tool.gui.support_panel",
+    "ssd_tool.gui.terminal_panel",
+    "ssd_tool.gui.usbdk_dialog"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-19T12:29:52+05:00",
+   "min_build": 251,
+   "note": "2.3.000: ядро — код диска, окно образа, работа без оператора",
+   "min_api": 2,
+   "requires": {
+    "ui_base": 1
+   }
   }
  ],
  "revoked": [
@@ -29122,6 +29159,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-19T03:19:10+05:00",
- "sig": "3b089a1724bd947a96630fbcdfed4006a3d296e9e3cf73805029bb761d283c077c43b28e36f4904619f05aa64e4b6f46e2c014a790a0819a29fbad4639ad837994a4e9df244c6b13424c821b919e6e5fa76afc403c0ff2013b3118ca6b16590dae0b402fb0d1152bc9e464a30be25ab73260d9ee948ec4a68f579ed521e2ee819a379b60f9b4009d052f3f91e35080ba8b9be95be91e9c0df3b876a122039ebbddef8c79504a27601655474547968457fc9bb2bb3ab28500cf163eae557801d103c2b3db493785680f79cf530cbe3e8f683fc7e7e187439df3a030d72b4f2c8cf67a384849ace1c51daa06f7539830255b089cc8b999862cd57567d6e504de4383f4488610e5415e3b1a17071be06ebbad27db89faf932513b1f064de5e60d718a31e6b0d4a4b011cc8347d3af847587c940c133ed63c11f0d2115795b19af77c2f67294ed5a21e84e777aea0dfa60260390a5b8ea8a73bba0cbcebf89c8b12587eda3ee182b4d2b682632297d08fcaa7d4cdbec127fa4d02f0381aacff274ba"
+ "issued": "2026-12-19T12:30:07+05:00",
+ "sig": "92d9de04098dede41f2967936bec736b7e3f76b330241f20a85a9ae32c075fc14707ca12103486572e80577bb640ea2c526252c546bdbeaf85597debb61d1d5496098beabede486066b6d17f325d7ae8273691b4cae194895ee4f5bed56ee444e836ac7893d0e7ba51e677f452e82ca1eceb7dae18ed977eb89e208ac32444b73921abb335960e605ea4e05c61e644116000e491fc8118e18d2a5ffed0325b5347429f21d77077866e755e82ec7ff99539c4fb8f4bfc84c11abb1bfebe5492508a8d47c5d367678279b0750dd2adb00f2987fd95b3e13b6facc6b4b1ea54a6a9afab82dbfb0098dea873bf3216a644a525b306de6a464c0ed58c5c8d563a599ac823cd5ca8f8fa389337bfc56092710dd14e31e2b12af91b9c799328a579d0b04076e6e49ded5167f1ff371d006bc8d6f53f8e0dbebe11c006fb1d36511fb6ecf62f20c6363b07f8403c0656022f49821c8c25d9da1320015895bb350513bcbdcdf57701661bdb8e0935f2a7735f194d54a5eb557f7c1277ac03e290004d3d80"
 }
