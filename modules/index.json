@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 569,
+ "serial": 570,
  "modules": [
   {
    "family": "smi_nvme",
@@ -31477,6 +31477,37 @@
    "min_version": "2.3.004",
    "note": "первый выпуск единицы модулем: состав = EXE 2.3.004",
    "min_api": 2
+  },
+  {
+   "family": "uart",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/uart-1.ssdmod",
+   "size": 76575,
+   "sha256": "b982b5e2065260cac6816e87b11f60b2850a4a6e5cdcebe770e536f2e07c7509",
+   "modules": [
+    "ssd_tool.uart.access",
+    "ssd_tool.uart.baud_detect",
+    "ssd_tool.uart.die_errors",
+    "ssd_tool.uart.fold",
+    "ssd_tool.uart.lines",
+    "ssd_tool.uart.logfile",
+    "ssd_tool.uart.loops",
+    "ssd_tool.uart.ports",
+    "ssd_tool.uart.report",
+    "ssd_tool.uart.service",
+    "ssd_tool.uart.spec",
+    "ssd_tool.uart.to_profile"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-20T16:39:29+05:00",
+   "min_build": 254,
+   "min_version": "2.3.004",
+   "note": "первый выпуск единицы модулем: состав = EXE 2.3.004",
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -31565,6 +31596,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-20T16:38:18+05:00",
- "sig": "2c0b45ed4c3222df376d184e40a779352f8a1d9851b7126ee01fa5d1b714e5c1b86079c6965b14c43a6e8ea51782a29658d56d0d4949430617d13c3f5505c1261e06ea6aee35fbd92d5c1341b56c3f369b9eaa97948d23250fe10a3a903deada473ed9ecebd5c53ad685c14adce2d5ac614d6bdca5950206ade3b4991bdd05ff6970b6d3bc1cc569faac33feddd23d50e48c7711a78c790b8dbd33b5ad3205dfe338b4334860ad3c2b23830a7e778d81a9c00bcae499d1acc65ae71938c00d43a4eb534873869f2cecc45e4ff041b34dc321afc33bda0b771832148ba05e5e561c6a73661bf55ea2ba618aeb549d71ffcdc5d4e6d044742ec2116dd5ee738d972734f81179f70156bf98e1a851c733f495dd5c59a3f663475d94e1062e6d8fc6485f718ebd1bd7f06c07b58d3c9db18041bc30d7fb8aecce13acd47b9fc3c49804793a8a50070faa83ac1a17501be545a5df7f15e2c7cb01bc53656405cb6e6873d914d7daefe2659188c52a5588829de533b3058cf8fb795520873eaf8e52fa"
+ "issued": "2026-12-20T16:40:44+05:00",
+ "sig": "95f50d8f7e6f16931f5dc52aa166800a098567d6601785dd706863ba7b675b8c1a08c72c42a858d30885148883dc613d7b644799c46265a93331015dbcc584100895d5689a4bd7a5d5267c09c2471829787de40a12f80adeec1d9ae171cda98ada6d0e8b3cc7fcc08973f842d12a0cd4695c9b438c4310246e736fe5f2d6e61fa9cabab74378972088832d6b85bb6e11c47c291646b51fb92ab80b684ad7d92fa4dc3412c3703f4a1fae8e9340511816eedb3f3ef68563d8e024762e3636816b7a5b5274873caca2a97e8253ad2a8ef889330049af612e189861facd1111454e1ab766fbffce57b5c301d0c359d30405ab207ea7899824386d3669aa98ebc668671e12e51002d84ebe0878189acd15f858e1e42cb2f1bd57dd02088bafbb74d3f3f6888b521cdb5530775582f85f39681217ef15444020fbc08632f8aebb166e61810345fe57575984906c41d734d58b892edd6f301983ef62461f8a678b838cc91d7d294c8f8510c7d744064ab0df52cef59b3f43709d50da7bf1e91f15b9a1"
 }
