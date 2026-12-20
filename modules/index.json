@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 556,
+ "serial": 557,
  "modules": [
   {
    "family": "smi_nvme",
@@ -30845,6 +30845,91 @@
    "replaces": [
     "maxio"
    ]
+  },
+  {
+   "family": "realtek_nvme",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/realtek_nvme-1.ssdmod",
+   "size": 4791852,
+   "sha256": "1d77a90b27bbb12781e82d5e140282528016d5325fb124822a3616e9cc954d77",
+   "modules": [
+    "controllers.realtek._shared.mips32",
+    "controllers.realtek._shared.nand_support_list",
+    "controllers.realtek._shared.ram_patches",
+    "controllers.realtek.rts5732dl",
+    "controllers.realtek.rts5732dl.bars",
+    "controllers.realtek.rts5732dl.before_reinstall",
+    "controllers.realtek.rts5732dl.flash_id",
+    "controllers.realtek.rts5732dl.gui_actions",
+    "controllers.realtek.rts5732dl.launch",
+    "controllers.realtek.rts5732dl.mapbuild",
+    "controllers.realtek.rts5732dl.moment",
+    "controllers.realtek.rts5732dl.old_data",
+    "controllers.realtek.rts5732dl.passport",
+    "controllers.realtek.rts5732dl.plugin",
+    "controllers.realtek.rts5732dl.prepare",
+    "controllers.realtek.rts5732dl.ram_start",
+    "controllers.realtek.rts5732dl.refine",
+    "controllers.realtek.rts5732dl.rom_reader",
+    "controllers.realtek.rts5732dl.samsung_rr",
+    "controllers.realtek.rts5732dl.service",
+    "controllers.realtek.rts5732dl.source",
+    "controllers.realtek.rts5732dl.translator",
+    "controllers.realtek.rts5766dl",
+    "controllers.realtek.rts5766dl.cloud_patches",
+    "controllers.realtek.rts5766dl.detect",
+    "controllers.realtek.rts5766dl.double_read",
+    "controllers.realtek.rts5766dl.flash_id",
+    "controllers.realtek.rts5766dl.gui_actions",
+    "controllers.realtek.rts5766dl.jmicron",
+    "controllers.realtek.rts5766dl.nvme_identity",
+    "controllers.realtek.rts5766dl.operations",
+    "controllers.realtek.rts5766dl.own_fill",
+    "controllers.realtek.rts5766dl.passport",
+    "controllers.realtek.rts5766dl.plugin",
+    "controllers.realtek.rts5766dl.protocol",
+    "controllers.realtek.rts5766dl.ram_button",
+    "controllers.realtek.rts5766dl.ram_start",
+    "controllers.realtek.rts5766dl.rom_nand",
+    "controllers.realtek.rts5766dl.session",
+    "controllers.realtek.rts5766dl.translation",
+    "controllers.realtek.rts5766dl.translation.catalog",
+    "controllers.realtek.rts5766dl.translation.format",
+    "controllers.realtek.rts5766dl.translation.gather",
+    "controllers.realtek.rts5766dl.translation.h3v7_levels",
+    "controllers.realtek.rts5766dl.translation.image_prepare",
+    "controllers.realtek.rts5766dl.translation.image_rom",
+    "controllers.realtek.rts5766dl.translation.image_source",
+    "controllers.realtek.rts5766dl.translation.leafstore",
+    "controllers.realtek.rts5766dl.translation.profile",
+    "controllers.realtek.rts5766dl.translation.proof",
+    "controllers.realtek.rts5766dl.translation.reasons",
+    "controllers.realtek.rts5766dl.translation.rom_link",
+    "controllers.realtek.rts5766dl.translation.rom_reader",
+    "controllers.realtek.rts5766dl.translation.rom_reasons",
+    "controllers.realtek.rts5766dl.translation.rom_source",
+    "controllers.realtek.rts5766dl.translation.snapshot",
+    "controllers.realtek.rts5766dl.translation.translator",
+    "controllers.realtek.rts5766dl.wtr_bypass"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-20T07:04:07+05:00",
+   "min_build": 254,
+   "min_version": "2.3.002",
+   "python_tag": "cp313-win_amd64",
+   "note": "RTS5766DL: шаги и проценты подготовки образа без запуска; опрос итога чтения без паузы 30 мс; неполная карта — предупреждением; запасной поиск — шагом с ходом, предел прежний",
+   "to": "74f25fe70f1b4922afb1724135c6a272",
+   "min_api": 2,
+   "requires": {
+    "realtek_base": 1
+   },
+   "replaces": [
+    "realtek"
+   ]
   }
  ],
  "revoked": [
@@ -30933,6 +31018,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-20T01:59:08+05:00",
- "sig": "35995597abb95f744c517a8d5db0c5a8f91b9f446f337659dc6aeaab255210d8c37e4a399b453b85ff754d999f21510fd209e6587a965c015ca392285affa3962e10b8c7fae94c5607fdfa9dd192aa4e8c3eb8475704aac24f2c7e9ab54113daa4ba4109182d7e8283ddc39100a6c3792a7ec25e9ad3003b886cc04e37b2e31efe8cc670e6169609b3bd1a374f857d758db15a512891c8caa4256b37c5a0e871fbaf1b9cb083ae7ce3206c8390662399d22a4edfa8f45025759947c1ff03493a2e36592df9f9cb40721b1cd3c6cd5c4a6fc71bc96bc260ef560d85b9c0c4958c00f174d03f0fb6aae49074a1f42139dc1006c1809b89e77960a082c637dac190a9564c088d0e21ef2f95994c4b7cb8c57a0a9e3042950884903fb763c998a69a300cf75df33f93156195e6a8fac200672ab74700c2b3ea138e0c224ce67b5d69650d572483aae7f1c2f7950505d8adaf40b896f796c77aac093fc6e36e1d83be27956c85d3c82a2fde7adbbb99cc23c23119c84ef68f9bcfe2c917e6cd25f623"
+ "issued": "2026-12-20T07:04:37+05:00",
+ "sig": "3f0e42309c67eff9300c6ee852d36833eaaa165ee1c24ec0c9dd70eb4392df29ef6ce35ce1d422417b9a9771c27e8d6538d9175d8a10643c3fc25eff732771d67bf10b66bac3497a77b415fd2d703677edb13c0606a088a1a7adc78703284249040d5ac62f6d00de5cb456846dac4c0825bda91e713d9246507d56457a9eb7ff7f734d3425d7260ed15a4db408b5a8c79d62485f98c37183ae97c8411599c53ed083c6d011776e026508abca1059974fd57e08d345514ee0ee1baf7a8c6b20b03dc11b88ad16be5cc7d8fad0922fd463b9daac9c6d90b34bb449e735e747fe379604e54e864bebebe0fb93a0f5b8802f937d8ce05686ec61b72271d592513768e1de22896836fe8a4a11fb2badbc9ad33150db82c5111ab0fdb3fe3fd3bf1c213d4bea0ad578fe446b9ee479ae794c82c6c8351db45966dc2ac041da867b7f20abaddf4b9b0af54f90abd9d52277a2c30b51d974de523f1ef6bdc17bf802e57ff5f86dbad3e29b65852b8fb6a268b911519c81f21614074bdd0fe331d3c6da72"
 }
