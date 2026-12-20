@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 562,
+ "serial": 563,
  "modules": [
   {
    "family": "smi_nvme",
@@ -31146,6 +31146,55 @@
    "python_tag": "cp313-win_amd64",
    "note": "первый выпуск единицы модулем: состав = EXE 2.3.004",
    "min_api": 2
+  },
+  {
+   "family": "chipsbank",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/chipsbank-1.ssdmod",
+   "size": 1608941,
+   "sha256": "eb4aa5a24610b8894987379f28f51181afee3b3ad2cc2ece7fe38fcf778496f7",
+   "modules": [
+    "controllers.chipsbank",
+    "controllers.chipsbank.cbm",
+    "controllers.chipsbank.cbm.binding",
+    "controllers.chipsbank.cbm.ftl",
+    "controllers.chipsbank.cbm.ftl2199a",
+    "controllers.chipsbank.cbm.gui_actions",
+    "controllers.chipsbank.cbm.image",
+    "controllers.chipsbank.cbm.keys",
+    "controllers.chipsbank.cbm.link",
+    "controllers.chipsbank.cbm.nand2199a",
+    "controllers.chipsbank.cbm.passport_reader",
+    "controllers.chipsbank.cbm.plugin",
+    "controllers.chipsbank.cbm.power_restart",
+    "controllers.chipsbank.cbm.prepare",
+    "controllers.chipsbank.cbm.prepare2199a",
+    "controllers.chipsbank.cbm.protocol",
+    "controllers.chipsbank.cbm.qlc_bch",
+    "controllers.chipsbank.cbm.qlc_ecc",
+    "controllers.chipsbank.cbm.qlc_geometry",
+    "controllers.chipsbank.cbm.qlc_lfsr",
+    "controllers.chipsbank.cbm.qlc_np",
+    "controllers.chipsbank.cbm.qlc_page_source",
+    "controllers.chipsbank.cbm.qlc_raw_e4",
+    "controllers.chipsbank.cbm.qlc_translator",
+    "controllers.chipsbank.cbm.reader",
+    "controllers.chipsbank.cbm.reader2199a",
+    "controllers.chipsbank.cbm.sd_raw",
+    "controllers.chipsbank.cbm.source",
+    "controllers.chipsbank.cbm.steps"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-20T16:18:54+05:00",
+   "min_build": 254,
+   "min_version": "2.3.004",
+   "python_tag": "cp313-win_amd64",
+   "note": "первый выпуск единицы модулем: состав = EXE 2.3.004",
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -31234,6 +31283,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-20T16:16:44+05:00",
- "sig": "639aeaed19eba21784665e5a50011f033b63e8e1631da632f1a4dadd58281007e1878fd8b5cd266aa4506a19f350da6c4080db46f18e8e8eac138994376326b35ccd9d1349a36a06284fd4ffc9981097b52c194599fb7a3c69232935efee244a0a2ac430dba969cb8908b3f15b962451ffb398e28abd6ee68591352b729679f5d8ba6ab08c9d64860ab718fe3d870d685456e876fafed616808ecdb748c2809826f3cbbb7f9dc1ef3553b156ff7c4fbf7d521547a6b0fb507ae5c07db28505232344c2f0c720977bd47a2d1f53ec1a5d5baa93580c00ec8b84d5d679174e21821db0e2209d5e21339b67ba56e60a0638528a159cb5c8a5e781fa2b44a335dd855a63226def4d4e16aa038419dfdb6d3035f7c46dcb8d98d7dddd181799a3dab275e53d90544d10e48a3b6b9591e52f6311728fc80538aeb8a3b291210a7e727172f80f9a20890c14e47fb0d66a428505e394d8b17efea6f7960c3e34e8e0722675c019be8811c1ea254e19f8fba507296e7b921d541c131282c5419837e950ee"
+ "issued": "2026-12-20T16:19:25+05:00",
+ "sig": "067a1821883851ccb6c8d8c04247c4adb1dd6fe9c1c86c105dc65b863a9b641a99482161a598fac6d457b108d9da27691bc2d3fb4e8980742165d37d4c4a8d500a84d09fe5040e3cc9a3db50fbf23f7ef6252983b907fcc2b97811f01da5d18ab5d25f4e4cd46b7d663fb8fda85ec13a0f1ffa6327fe9648c241b4e9bbdcffab47c684135671cdef11494721b08d6c1ddc19afa46ece9869e00c06538fbe5e23802a91e8dd7ab0e749b9173d8f58de0860b87747d5fb8dab7491d4e08b5bbc8041b6598c942fd88b92e03b1a549489e96299c9551bc3e2f8dae60d00c102142fd2614e7310e04a81420a72bf621c0648c06164a996fca8148e49a55b8383a793033972f6b6e4d387b36fd33158427665afd9cf7eff793a2a47e608b3e0dae2e38f211f6e2b3dca4c7cf988a63eb51767ab01ddca0dd46c7c47e2cf9634d6504c130231d49975ad9f660f1b8ec493bad10bc9ff1d3b748bd468528b5f29052db9384c44af309a8cf3153a1f4ce840f6db6396de1e24c4a4e9e7e2d9c5282d4080"
 }
