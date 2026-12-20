@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 564,
+ "serial": 565,
  "modules": [
   {
    "family": "smi_nvme",
@@ -31269,6 +31269,43 @@
    "replaces": [
     "phison"
    ]
+  },
+  {
+   "family": "phison_nvme",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/phison_nvme-1.ssdmod",
+   "size": 659369,
+   "sha256": "7cb89b761d67df9a7cf755b1bd2b8f66e287e7f2c15b719d85ed7b8c5eb54fa5",
+   "modules": [
+    "controllers.phison.ps5013",
+    "controllers.phison.ps5013.aes",
+    "controllers.phison.ps5013.flash_id",
+    "controllers.phison.ps5013.nand",
+    "controllers.phison.ps5013.passport",
+    "controllers.phison.ps5013.protocol",
+    "controllers.phison.ps5013.service",
+    "controllers.phison.ps5013.source",
+    "controllers.phison.ps5013.translator",
+    "controllers.phison.ps5013.unpack",
+    "controllers.phison.ps5018",
+    "controllers.phison.ps5018.flash_id",
+    "controllers.phison.ps5018.passport",
+    "controllers.phison.ps5018.protocol"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-20T16:23:28+05:00",
+   "min_build": 254,
+   "min_version": "2.3.004",
+   "python_tag": "cp313-win_amd64",
+   "note": "первый выпуск единицы модулем: состав = EXE 2.3.004",
+   "min_api": 2,
+   "replaces": [
+    "phison"
+   ]
   }
  ],
  "revoked": [
@@ -31357,6 +31394,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-20T16:22:35+05:00",
- "sig": "0bce945705fc7741cc1f40089e5e37ba25c68f9ef0c8d6b7b3fc0d325ab4eb54d81d54b61af536fc49d701ee913d1ffa1d072d2777801b75a4fdea29dff5a0bcdeef1568bb98c8829ce21e4331d26c35ad57e13b1b521d05bf94c91cd8555a200423fe0c2ebe3ce3c5c32faaa9e89883f2f91bfdc9f7fb9d4979f4acae9cfec917bc599d1adc949f79e675dc0cfe77c4f4bc3aebfb2d50e72ca206d7a8292c98670534f9fa6b0d1c45a6817948189d55c5b0cbf66f5283b76defb1d692b718adafd4636a7804206cbe1fa62fd8dcd51425ba5964fd669f2e06d43eff9d53c474486ebcad6f9a676ffcf3b0813d309632dce636f6eeb14d9063c5708706db3673e4fb09917f2329c5f4c8fc0c62a85199b6b4ea9ed10e445d42a197ea4ea9bfd17f77560a58780b50fdc2b4e8f5b89d6ab1be052054af512aca398ed48ad3fdd8efcdff459ade45aa729c54a161ee9928b90956fea048bf88cd7268261bb6d473e20e9c8cae39a6ff8a00b670486fe30dba3eae252949f536ac06a30acd39abe0"
+ "issued": "2026-12-20T16:24:13+05:00",
+ "sig": "83eaea1cf254d0f6a9cf3d9129ee5852f8466ca56fab71b60213fd958bbaaf29f3a2abf0134c741de120be0b2bd3ff1a58635e396d1d59ccb4433a7cf30d6d6cec258a4394b495b6e47303c7eb047fa91351708d8aebf7e520a7ea32a4a8c4464906187df837f26b3c9bc966335d44e94f30da9adf6542815724d237b8813b9434dd3fc494362f8cee9fa5fd1036355482f5f1bfe4e5c6095b7c87770cd13e6924c68b700b8226e3401ff1203121b180d3a662a275fbb6816f907818db6913659639ae71f6a20dabd84ed71dd2bf32e14421209c12c915a0aa5ebfb0d083d6a8d8545affd3b1cada8161b376c4ee298b5147a1df1e5334dd836fb2039d4b910c9fb339b27bac6f09a3c2dfd44e1ddfd9248215f05d0408d1f62cc010f1f2ff8895eb076377bc964a824a0285ef7638be45890da3a5faf547c93466794335a901a5746fd2d86f5b46fe274f3c8fde8eaa56649a60147746691c8e35629fdfed943b67f37e9f71ce1111cc6fb0c00369d7ad8ae4c808f12cb846e9306adc3a53e4"
 }
