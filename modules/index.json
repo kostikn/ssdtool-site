@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 568,
+ "serial": 569,
  "modules": [
   {
    "family": "smi_nvme",
@@ -31455,6 +31455,28 @@
    "min_version": "2.3.004",
    "note": "первый выпуск единицы модулем: состав = EXE 2.3.004",
    "min_api": 2
+  },
+  {
+   "family": "flashid",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/flashid-1.ssdmod",
+   "size": 35517,
+   "sha256": "63621713633912a559de9718f918bf5cb718c689482fbaafd8f05ddf4e34951c",
+   "modules": [
+    "ssd_tool.flashid.auto",
+    "ssd_tool.flashid.guarded",
+    "ssd_tool.flashid.id_mismatch"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-20T16:37:01+05:00",
+   "min_build": 254,
+   "min_version": "2.3.004",
+   "note": "первый выпуск единицы модулем: состав = EXE 2.3.004",
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -31543,6 +31565,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-20T16:36:06+05:00",
- "sig": "5d27e3d26014dc26e9bb0627cc91e3cb6185fb1bb2b425b0ff3bd49f17df6d0029dfba604fe0d191daa80f40ddaad282cbd6a9baba8d2775f24765d2cb5190c0acd9d8112aa5c4ad25b37f9f068ed519a51c22f38f33249e848388f04d4b9e00d2e2a0cc19e0b2bfb5c9c8c4f5c7d6209ac5beea92ac65f8ed30508775f8c7a91daaf3c9c395a053776b7579863ac46d5858609563e47a06692796e96837391ca96b7ff60a9abb96d20f989caddb9315b5264d968d3b0c93db0de0ea2de52bf5ef3b9c589e8d214b0e8639a5c05a24ab55f00e939da19ed326d14e5f7b74c0303691888f55e4b26a454620b04f03e2cf5d79be2572df9e04b3c20b17de3c71e9ae9889afaee6e5324ae69ac4f4d283360119bd68353a79cc1ed82f40c8d3a3e2d982a7f85de6986f194e26657c3c2f5122ddad7795c95a7ff1c03cd1e7d4ecd5b7a6d65cd8d10dfa60669af15f47a35e7852c26b87ea9cab34c681e608fd9d57fe53df1e1016668cbc7d1433ce5b87d025bf9cfc361d20175783ecd393864c10"
+ "issued": "2026-12-20T16:38:18+05:00",
+ "sig": "2c0b45ed4c3222df376d184e40a779352f8a1d9851b7126ee01fa5d1b714e5c1b86079c6965b14c43a6e8ea51782a29658d56d0d4949430617d13c3f5505c1261e06ea6aee35fbd92d5c1341b56c3f369b9eaa97948d23250fe10a3a903deada473ed9ecebd5c53ad685c14adce2d5ac614d6bdca5950206ade3b4991bdd05ff6970b6d3bc1cc569faac33feddd23d50e48c7711a78c790b8dbd33b5ad3205dfe338b4334860ad3c2b23830a7e778d81a9c00bcae499d1acc65ae71938c00d43a4eb534873869f2cecc45e4ff041b34dc321afc33bda0b771832148ba05e5e561c6a73661bf55ea2ba618aeb549d71ffcdc5d4e6d044742ec2116dd5ee738d972734f81179f70156bf98e1a851c733f495dd5c59a3f663475d94e1062e6d8fc6485f718ebd1bd7f06c07b58d3c9db18041bc30d7fb8aecce13acd47b9fc3c49804793a8a50070faa83ac1a17501be545a5df7f15e2c7cb01bc53656405cb6e6873d914d7daefe2659188c52a5588829de533b3058cf8fb795520873eaf8e52fa"
 }
