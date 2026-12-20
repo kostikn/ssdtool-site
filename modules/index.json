@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 560,
+ "serial": 561,
  "modules": [
   {
    "family": "smi_nvme",
@@ -31091,6 +31091,29 @@
    "python_tag": "cp313-win_amd64",
    "note": "первый выпуск единицы модулем: состав = EXE 2.3.004",
    "min_api": 2
+  },
+  {
+   "family": "innogrit",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/innogrit-1.ssdmod",
+   "size": 55597,
+   "sha256": "5ab122d541cb0c563737cd090f4153dab8e2308bb6ce8df110817964c629d3a8",
+   "modules": [
+    "controllers.innogrit",
+    "controllers.innogrit.ig5236",
+    "controllers.innogrit.ig5236.protocol"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-20T16:14:44+05:00",
+   "min_build": 254,
+   "min_version": "2.3.004",
+   "python_tag": "cp313-win_amd64",
+   "note": "первый выпуск единицы модулем: состав = EXE 2.3.004",
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -31179,6 +31202,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-20T16:13:56+05:00",
- "sig": "8b21dd8308d9975c8d36e1fd372ade07535c672fd7f85c9dcf5204d2c7e4effd9a3447f0d0dba63b1f67eb94c76f1fd23045e58e3786bc7fa1a2be074e6113d7caa8e3f6879cbe7e103f06b20cdfb03e5c7a5d35095a34c26212f1ff944200d8ebe5f07dcdc8f086ec34a733006cefdffb78f52c69ca786721efa8a4e4ea01afda22e779b0dda9859138533e6d742b00b97bd27111f34cbd94066393b1b334d821e783814f26d2216bf104aa4b76510f1405f66c1eedbb5f35ac4a57f349b9b5e091c2e6e749a1eb564b713f2c1b57a60bf90c868184048d5331028b9aa9dcc4e9fb25d8350586a88318610d4bee62d1a3a7ea41bb9dcdaccaa3cf836600960c6cafe2e62dd7725bb42e60770ddd8b4212e0334a92545466c0283328fcf6d4ebe8dc78f84d9a7182d70d700261544f8c4680a5a3e8f61e9c45aec248fcd8b419ea41e2a432d27fe8bca78acc0193bbc84dbc02cb7b02317953dbf3f2b5bc1334aff5fe53b7c195f1fd4a5a77086e553d8e4fef8788faced6c18b561f024a70dd"
+ "issued": "2026-12-20T16:15:10+05:00",
+ "sig": "4b050723c83c0af7184762ca787ea88c4317ab4f4edbe5e035fcb7e11fa61d72a51aff6a5e005dd1b159203bbbe2ae3088e4664f2b74ac6cd0998b917dbf68fc4163a702cb6c5eb57f0337185a58a6070ed4dbd47dc7da5fa210e7c04fcb8ce724b28b82cc14aea96ad3905fb6399a2616f20e6647dad1bbe239fb518a6a51d762cb27e3116acc90a45650ad4c687d03777594cb9df645134538a0e63379b89495ec98eb7549076de73bf44414caab0c98ad6c3f172796f66661d207db67188853b611b985299ac7a5ac8837edf997380763f0dce83d34d351ac7d1a6f176426f13e966628e7f5be613dfd2a43f268a0cb32e7954dcb6814d1a53a057bfb24d090c05b703cd3f4b48a8cd56f3c94aedb85cb875754a70d1640c60537b4651acac53f7f3a5ae1ad95002fd75f26ab19f2a51c548b33478aef4bf90d21f23b3c0a847679c3db20939159f3b7078ec5824d81815e98da05f9fab1ab19f96699f9892a3a7710a066d6b5119c9a85842b042726679cd2efac774af6942a238cc8c5aa"
 }
