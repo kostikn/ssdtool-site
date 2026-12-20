@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 566,
+ "serial": 567,
  "modules": [
   {
    "family": "smi_nvme",
@@ -31360,6 +31360,59 @@
    "replaces": [
     "phison"
    ]
+  },
+  {
+   "family": "maxio_nvme",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/maxio_nvme-1.ssdmod",
+   "size": 2397485,
+   "sha256": "757c0067546511f7a2b4920f25485c1e7a4b5141365fb336d6e771beb43b3100",
+   "modules": [
+    "controllers.maxio._shared.start_stops",
+    "controllers.maxio.map1202",
+    "controllers.maxio.map1202.bridge_wake",
+    "controllers.maxio.map1202.catalogue",
+    "controllers.maxio.map1202.codeblock",
+    "controllers.maxio.map1202.firmware",
+    "controllers.maxio.map1202.flash_id",
+    "controllers.maxio.map1202.fw_probe",
+    "controllers.maxio.map1202.gui_actions",
+    "controllers.maxio.map1202.modes",
+    "controllers.maxio.map1202.nandcfg",
+    "controllers.maxio.map1202.passport",
+    "controllers.maxio.map1202.power_restart",
+    "controllers.maxio.map1202.protocol",
+    "controllers.maxio.map1202.ram_patches",
+    "controllers.maxio.map1202.ram_start",
+    "controllers.maxio.map1202.repair_resources",
+    "controllers.maxio.map1202.save_fw",
+    "controllers.maxio.map1202.sealed_start",
+    "controllers.maxio.map1202.self_repair",
+    "controllers.maxio.map1202.service",
+    "controllers.maxio.map1202.spl1_konst",
+    "controllers.maxio.map1202.spl1_stub",
+    "controllers.maxio.map1202.start_heads",
+    "controllers.maxio.map1202.trial_gdp",
+    "controllers.maxio.map1202.uart_signs",
+    "controllers.maxio.map1202.write_guard"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-20T16:32:30+05:00",
+   "min_build": 254,
+   "min_version": "2.3.004",
+   "python_tag": "cp313-win_amd64",
+   "note": "первый выпуск единицы модулем: состав = EXE 2.3.004",
+   "min_api": 2,
+   "requires": {
+    "maxio_sata": 24
+   },
+   "replaces": [
+    "maxio"
+   ]
   }
  ],
  "revoked": [
@@ -31448,6 +31501,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-20T16:26:45+05:00",
- "sig": "79a163bdc0bbff40bbcc7b0142e18498b990dce9fa7de40ddb1e0fe2178e265242806dac6fffde651a0ced5d5246cc81e1e5526bd784d145c82fc75f7ec4454bba824a3321526b02b7b26471b8437d662b888c6ae7619f79604fd3cce40a26b620e1410336c3deab783a1e15103522a8713684731d97137e05345318c6ddf1af8c74c640f7ae7e6322c0d9e63afaf448473bb2eb45429f9c986f0e6839b7647cae5876d04141be949589c5f8ecb110b956cf908ae3aabd810afb3485fdbdc75d956bd9120dceae40fe8bc9c43b46aded4d4c8830d909a5062eb669a62c274ebdca4963a25c5c17c0dfaa9ae3e5d088e198b770ed286d5441f548af452077c11c3e8c307f43c82ea6e6755a4328c35f55589b86dd6f124da1ba23de8e44bb24584bc09cbca927432c3a7605943956e53ae7b2d40a19542de65fd271e43fddfee0988d30fba28164c0d6baffd2d6017446b0617aeb1d8a61576665d2c6e4b70cec1aa093bf88f76f18568595c189a50b65163fcf6af1d06183fca682165d750a5a"
+ "issued": "2026-12-20T16:33:36+05:00",
+ "sig": "1c178d3a4d8f5b6a7e89b5d99e0b458d7a0bbecdba1c546a28baab6f59f5eeb08093763a89f18d31d20b6274d40183d3fed41d24c91be245e9880b97b3c18bced229a5df71e821cb7ee2e1de3b86fff5880a82df83fd4f53b7590e3a2af7c6de51a72ed6c3a2425df0987085446bb0e0f7088d15a3724f4fbe7b5ba4720fa84ff8c7c6eb4cccadf16ee23adf1edf5baf659e5d7fd354872dd5ce44cfd0428a45c0459301d5646ca3660f3c09205697d76231610fa34b97f9311320a36f6c470ca2029ab540bfa412070f7cbb4231ac25188321826b9748a6d02b65662233050f9fcdf49a9ecfbf824348ff989b43052f3a26b8ad2db00757ea4d9a109409fd77f94932a92fd4f7556c45cf28a82c2258f7caf666b1d39d73a7cfb6afd275ba56176ae642152a25102a7e86aee1d299f0bd8afffe7b98a3c9af945ba5d9766b5b7c9cbf7ea257d29e01fcba9ef9738cebfe6d4ebe6bdb953f3200f86731675622406085b20d38ef8f9f4295dd7a7bd507d7c8e7578bde4e0712b9ebcb47554e3a"
 }
