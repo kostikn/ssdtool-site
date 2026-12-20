@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 567,
+ "serial": 568,
  "modules": [
   {
    "family": "smi_nvme",
@@ -31413,6 +31413,48 @@
    "replaces": [
     "maxio"
    ]
+  },
+  {
+   "family": "nand",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/nand-1.ssdmod",
+   "size": 192465,
+   "sha256": "734b4dabbfd9aba34f9d4a953feb40ce24bac06315413611c815bd93e5ae2b9e",
+   "modules": [
+    "ssd_tool.nand.bad_columns",
+    "ssd_tool.nand.bch_batch",
+    "ssd_tool.nand.bch_soft",
+    "ssd_tool.nand.blank_page",
+    "ssd_tool.nand.findings",
+    "ssd_tool.nand.flash_types",
+    "ssd_tool.nand.flashmaster",
+    "ssd_tool.nand.gf2",
+    "ssd_tool.nand.id_check",
+    "ssd_tool.nand.id_search",
+    "ssd_tool.nand.identity",
+    "ssd_tool.nand.layout_check",
+    "ssd_tool.nand.passport",
+    "ssd_tool.nand.read_thresholds",
+    "ssd_tool.nand.retry_base",
+    "ssd_tool.nand.retry_fw",
+    "ssd_tool.nand.retry_history",
+    "ssd_tool.nand.retry_innostor",
+    "ssd_tool.nand.retry_ladder",
+    "ssd_tool.nand.retry_nandset",
+    "ssd_tool.nand.retry_smi",
+    "ssd_tool.nand.slot_map",
+    "ssd_tool.nand.vote"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-20T16:34:49+05:00",
+   "min_build": 254,
+   "min_version": "2.3.004",
+   "note": "первый выпуск единицы модулем: состав = EXE 2.3.004",
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -31501,6 +31543,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-20T16:33:36+05:00",
- "sig": "1c178d3a4d8f5b6a7e89b5d99e0b458d7a0bbecdba1c546a28baab6f59f5eeb08093763a89f18d31d20b6274d40183d3fed41d24c91be245e9880b97b3c18bced229a5df71e821cb7ee2e1de3b86fff5880a82df83fd4f53b7590e3a2af7c6de51a72ed6c3a2425df0987085446bb0e0f7088d15a3724f4fbe7b5ba4720fa84ff8c7c6eb4cccadf16ee23adf1edf5baf659e5d7fd354872dd5ce44cfd0428a45c0459301d5646ca3660f3c09205697d76231610fa34b97f9311320a36f6c470ca2029ab540bfa412070f7cbb4231ac25188321826b9748a6d02b65662233050f9fcdf49a9ecfbf824348ff989b43052f3a26b8ad2db00757ea4d9a109409fd77f94932a92fd4f7556c45cf28a82c2258f7caf666b1d39d73a7cfb6afd275ba56176ae642152a25102a7e86aee1d299f0bd8afffe7b98a3c9af945ba5d9766b5b7c9cbf7ea257d29e01fcba9ef9738cebfe6d4ebe6bdb953f3200f86731675622406085b20d38ef8f9f4295dd7a7bd507d7c8e7578bde4e0712b9ebcb47554e3a"
+ "issued": "2026-12-20T16:36:06+05:00",
+ "sig": "5d27e3d26014dc26e9bb0627cc91e3cb6185fb1bb2b425b0ff3bd49f17df6d0029dfba604fe0d191daa80f40ddaad282cbd6a9baba8d2775f24765d2cb5190c0acd9d8112aa5c4ad25b37f9f068ed519a51c22f38f33249e848388f04d4b9e00d2e2a0cc19e0b2bfb5c9c8c4f5c7d6209ac5beea92ac65f8ed30508775f8c7a91daaf3c9c395a053776b7579863ac46d5858609563e47a06692796e96837391ca96b7ff60a9abb96d20f989caddb9315b5264d968d3b0c93db0de0ea2de52bf5ef3b9c589e8d214b0e8639a5c05a24ab55f00e939da19ed326d14e5f7b74c0303691888f55e4b26a454620b04f03e2cf5d79be2572df9e04b3c20b17de3c71e9ae9889afaee6e5324ae69ac4f4d283360119bd68353a79cc1ed82f40c8d3a3e2d982a7f85de6986f194e26657c3c2f5122ddad7795c95a7ff1c03cd1e7d4ecd5b7a6d65cd8d10dfa60669af15f47a35e7852c26b87ea9cab34c681e608fd9d57fe53df1e1016668cbc7d1433ce5b87d025bf9cfc361d20175783ecd393864c10"
 }
