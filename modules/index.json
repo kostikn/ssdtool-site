@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 565,
+ "serial": 566,
  "modules": [
   {
    "family": "smi_nvme",
@@ -31306,6 +31306,60 @@
    "replaces": [
     "phison"
    ]
+  },
+  {
+   "family": "phison_usb",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/phison_usb-1.ssdmod",
+   "size": 2902559,
+   "sha256": "39b248a72e63105bc8338535e2cdad672b1528790e3da218ccfdf920248e9f4a",
+   "modules": [
+    "controllers.phison.ps2251",
+    "controllers.phison.ps2251.bank",
+    "controllers.phison.ps2251.bch",
+    "controllers.phison.ps2251.binding",
+    "controllers.phison.ps2251.catalog",
+    "controllers.phison.ps2251.fa9e80",
+    "controllers.phison.ps2251.feature_live",
+    "controllers.phison.ps2251.feature_prep",
+    "controllers.phison.ps2251.gui_actions",
+    "controllers.phison.ps2251.layout",
+    "controllers.phison.ps2251.link",
+    "controllers.phison.ps2251.live",
+    "controllers.phison.ps2251.nand_image",
+    "controllers.phison.ps2251.nand_profile",
+    "controllers.phison.ps2251.nand_vendor",
+    "controllers.phison.ps2251.native_usb",
+    "controllers.phison.ps2251.onfi",
+    "controllers.phison.ps2251.page_lookup",
+    "controllers.phison.ps2251.passport_reader",
+    "controllers.phison.ps2251.plugin",
+    "controllers.phison.ps2251.pram",
+    "controllers.phison.ps2251.protocol",
+    "controllers.phison.ps2251.scramble",
+    "controllers.phison.ps2251.service_geometry",
+    "controllers.phison.ps2251.session",
+    "controllers.phison.ps2251.slc_pages",
+    "controllers.phison.ps2251.source",
+    "controllers.phison.ps2251.tlc",
+    "controllers.phison.ps2251.tlc_image",
+    "controllers.phison.ps2251.tlc_plan",
+    "controllers.phison.ps2251.translator"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-20T16:25:52+05:00",
+   "min_build": 254,
+   "min_version": "2.3.004",
+   "python_tag": "cp313-win_amd64",
+   "note": "первый выпуск единицы модулем: состав = EXE 2.3.004",
+   "min_api": 2,
+   "replaces": [
+    "phison"
+   ]
   }
  ],
  "revoked": [
@@ -31394,6 +31448,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-20T16:24:13+05:00",
- "sig": "83eaea1cf254d0f6a9cf3d9129ee5852f8466ca56fab71b60213fd958bbaaf29f3a2abf0134c741de120be0b2bd3ff1a58635e396d1d59ccb4433a7cf30d6d6cec258a4394b495b6e47303c7eb047fa91351708d8aebf7e520a7ea32a4a8c4464906187df837f26b3c9bc966335d44e94f30da9adf6542815724d237b8813b9434dd3fc494362f8cee9fa5fd1036355482f5f1bfe4e5c6095b7c87770cd13e6924c68b700b8226e3401ff1203121b180d3a662a275fbb6816f907818db6913659639ae71f6a20dabd84ed71dd2bf32e14421209c12c915a0aa5ebfb0d083d6a8d8545affd3b1cada8161b376c4ee298b5147a1df1e5334dd836fb2039d4b910c9fb339b27bac6f09a3c2dfd44e1ddfd9248215f05d0408d1f62cc010f1f2ff8895eb076377bc964a824a0285ef7638be45890da3a5faf547c93466794335a901a5746fd2d86f5b46fe274f3c8fde8eaa56649a60147746691c8e35629fdfed943b67f37e9f71ce1111cc6fb0c00369d7ad8ae4c808f12cb846e9306adc3a53e4"
+ "issued": "2026-12-20T16:26:45+05:00",
+ "sig": "79a163bdc0bbff40bbcc7b0142e18498b990dce9fa7de40ddb1e0fe2178e265242806dac6fffde651a0ced5d5246cc81e1e5526bd784d145c82fc75f7ec4454bba824a3321526b02b7b26471b8437d662b888c6ae7619f79604fd3cce40a26b620e1410336c3deab783a1e15103522a8713684731d97137e05345318c6ddf1af8c74c640f7ae7e6322c0d9e63afaf448473bb2eb45429f9c986f0e6839b7647cae5876d04141be949589c5f8ecb110b956cf908ae3aabd810afb3485fdbdc75d956bd9120dceae40fe8bc9c43b46aded4d4c8830d909a5062eb669a62c274ebdca4963a25c5c17c0dfaa9ae3e5d088e198b770ed286d5441f548af452077c11c3e8c307f43c82ea6e6755a4328c35f55589b86dd6f124da1ba23de8e44bb24584bc09cbca927432c3a7605943956e53ae7b2d40a19542de65fd271e43fddfee0988d30fba28164c0d6baffd2d6017446b0617aeb1d8a61576665d2c6e4b70cec1aa093bf88f76f18568595c189a50b65163fcf6af1d06183fca682165d750a5a"
 }
