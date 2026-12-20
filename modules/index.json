@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 571,
+ "serial": 572,
  "modules": [
   {
    "family": "smi_nvme",
@@ -31529,6 +31529,37 @@
    "python_tag": "cp313-win_amd64",
    "note": "первый выпуск единицы модулем: состав = EXE 2.3.004",
    "min_api": 2
+  },
+  {
+   "family": "block_device",
+   "version": 1,
+   "core_api": 1,
+   "feature": "block_device",
+   "period": "2026Q4",
+   "file": "modules/block_device-1.ssdmod",
+   "size": 565982,
+   "sha256": "86c4492760e65232c5d7aa4e83c7459db794b70f292ea22cf094def3f1dae5f4",
+   "modules": [
+    "modules.block_device",
+    "modules.block_device.gui",
+    "modules.block_device.initiator",
+    "modules.block_device.iscsi",
+    "modules.block_device.passport",
+    "modules.block_device.policy",
+    "modules.block_device.protocol",
+    "modules.block_device.reader",
+    "modules.block_device.scsi",
+    "modules.block_device.service",
+    "modules.block_device.session"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-20T16:43:45+05:00",
+   "min_build": 254,
+   "min_version": "2.3.004",
+   "python_tag": "cp313-win_amd64",
+   "note": "первый выпуск единицы модулем: состав = EXE 2.3.004",
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -31617,6 +31648,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-20T16:42:51+05:00",
- "sig": "7d669b7a46abf654943471ee7bb4522ad8dc3a503f5f1087a9102ec44565d3a61594e91fbf7fa5b1504bc451401a75c280176c00bf8db053d8b671687a8e982374267272a3af3ced331bf9a9190163de553cdba62cd3a56f16a4f6cba32b8b2b4e7caceba2dcdb4db810ce5e0f5a17fc092df3501c8dcb45b7739a76b47fa11c94c0f8c37f29d27c35f2b8f0c948a5348b1449ada68aa6cd8874a624d563a18457a8016c1727e824f5c3b5010bc07a684888614c972059886263f42508e0d0aaf91a1a04222ea01caf93f633c026115bb8cd1ca3a7fef9a4e6024b6a9d2093467d1da15577ab8cbda827e10ab9dd71f61a621efe19b3f24ac12ba20039216631ff6c2f70165da3b59fa152216339bb5dd2c66d65ac41735ee8959e8d79eba620b0efee90510cfe8f75760e0efef90995b86af5bda5549730006a73ccc6b5e5374951bfc8ef3fc241d1fbfc710a4c42df0c9508eaba44b15155556fe401f7024f82593a6d4ee10bfe3a40f79439af0ee8ce2199edb4aba228c6f4ef90f3273e37"
+ "issued": "2026-12-20T16:45:14+05:00",
+ "sig": "552f48f3c7a5e2a07eaec15727c18651f00f41cd5fee8580abbf2b483d92662925728cd8c7a48ad7a693d19b4d26d585b61e2911d4c3727db5a0e662585a9185485e58cd89293788a0c0cb5758a430fa14b3f302532aacb15515d6a8181f2985c6f325d9eddff3e131af1c51c3c4167cd7c00db0100e8d98772b1aedb85f9060c2d29a404a21d3aa45ce466aaf3aa3fc589680d40f01999775f8476051e5462f0e12aa9e117493c7bf8dbe0c236b6b9ac661c8c4d26ea2dd9362f0208b8eb4ed691367f8bccc05dfb450d94757a71a3c3262705b0880ab6c12ed78f13b27ac865661c292ea8cab7d6a090b353dcdee9287d666cb19433008d24accc762437b8e806aab9faaa57a6d00be46a56427d35943aeddc77f7bd7cd8e7c9a3b5cf28701876cd0ba2c3e30a4f007b30674dc8a45b4dd48f0caf4f294651eac53032cab5f2e7a9511a9f1f72e9f5d9db0c85415f066bd98a8e78a924b9e9b98e4f89aab0ba0fb4db9f1fe19ed62c7f6cc98c348e31d414f4ebf0bfd6a6fdd035d4703818b"
 }
