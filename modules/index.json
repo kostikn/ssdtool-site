@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 585,
+ "serial": 586,
  "modules": [
   {
    "family": "smi_nvme",
@@ -32641,6 +32641,94 @@
    "python_tag": "cp313-win_amd64",
    "note": "Переходник JMS583: при включённом таймере сна программа спрашивает, отключить ли его (повторный выпуск: модуль 1 вышел раньше сборки 2.3.005 и в ней не работал)",
    "min_api": 2
+  },
+  {
+   "family": "realtek_nvme",
+   "version": 8,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/realtek_nvme-8.ssdmod",
+   "size": 5669346,
+   "sha256": "9c08241f854998593d2753179acb6e84da7f43e60dcc36f34995e7ae55fd2467",
+   "modules": [
+    "controllers.realtek._shared.mips32",
+    "controllers.realtek._shared.nand_support_list",
+    "controllers.realtek._shared.ram_patches",
+    "controllers.realtek.rts5732dl",
+    "controllers.realtek.rts5732dl.bars",
+    "controllers.realtek.rts5732dl.before_reinstall",
+    "controllers.realtek.rts5732dl.flash_id",
+    "controllers.realtek.rts5732dl.gui_actions",
+    "controllers.realtek.rts5732dl.launch",
+    "controllers.realtek.rts5732dl.mapbuild",
+    "controllers.realtek.rts5732dl.moment",
+    "controllers.realtek.rts5732dl.old_data",
+    "controllers.realtek.rts5732dl.passport",
+    "controllers.realtek.rts5732dl.plugin",
+    "controllers.realtek.rts5732dl.prepare",
+    "controllers.realtek.rts5732dl.ram_start",
+    "controllers.realtek.rts5732dl.refine",
+    "controllers.realtek.rts5732dl.rom_reader",
+    "controllers.realtek.rts5732dl.samsung_rr",
+    "controllers.realtek.rts5732dl.service",
+    "controllers.realtek.rts5732dl.source",
+    "controllers.realtek.rts5732dl.translator",
+    "controllers.realtek.rts5766dl",
+    "controllers.realtek.rts5766dl.cloud_patches",
+    "controllers.realtek.rts5766dl.detect",
+    "controllers.realtek.rts5766dl.double_read",
+    "controllers.realtek.rts5766dl.flash_id",
+    "controllers.realtek.rts5766dl.gui_actions",
+    "controllers.realtek.rts5766dl.jmicron",
+    "controllers.realtek.rts5766dl.nvme_identity",
+    "controllers.realtek.rts5766dl.operations",
+    "controllers.realtek.rts5766dl.own_fill",
+    "controllers.realtek.rts5766dl.passport",
+    "controllers.realtek.rts5766dl.plugin",
+    "controllers.realtek.rts5766dl.protocol",
+    "controllers.realtek.rts5766dl.ram_button",
+    "controllers.realtek.rts5766dl.ram_start",
+    "controllers.realtek.rts5766dl.rom_nand",
+    "controllers.realtek.rts5766dl.session",
+    "controllers.realtek.rts5766dl.translation",
+    "controllers.realtek.rts5766dl.translation.catalog",
+    "controllers.realtek.rts5766dl.translation.format",
+    "controllers.realtek.rts5766dl.translation.gather",
+    "controllers.realtek.rts5766dl.translation.h3v7_levels",
+    "controllers.realtek.rts5766dl.translation.hold",
+    "controllers.realtek.rts5766dl.translation.image_prepare",
+    "controllers.realtek.rts5766dl.translation.image_rom",
+    "controllers.realtek.rts5766dl.translation.image_source",
+    "controllers.realtek.rts5766dl.translation.leafstore",
+    "controllers.realtek.rts5766dl.translation.named",
+    "controllers.realtek.rts5766dl.translation.present",
+    "controllers.realtek.rts5766dl.translation.profile",
+    "controllers.realtek.rts5766dl.translation.proof",
+    "controllers.realtek.rts5766dl.translation.reasons",
+    "controllers.realtek.rts5766dl.translation.rom_link",
+    "controllers.realtek.rts5766dl.translation.rom_queues",
+    "controllers.realtek.rts5766dl.translation.rom_reader",
+    "controllers.realtek.rts5766dl.translation.rom_reasons",
+    "controllers.realtek.rts5766dl.translation.rom_source",
+    "controllers.realtek.rts5766dl.translation.snapshot",
+    "controllers.realtek.rts5766dl.translation.tails",
+    "controllers.realtek.rts5766dl.translation.translator",
+    "controllers.realtek.rts5766dl.wtr_bypass"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-21T18:30:59+05:00",
+   "min_build": 253,
+   "python_tag": "cp313-win_amd64",
+   "note": "RTS5766DL: служебная запись ищется один раз за включение (повторный заход больше не теряет её); снимок таблиц принимается по первой служебной записи с тем же адресом",
+   "min_api": 2,
+   "requires": {
+    "realtek_base": 1
+   },
+   "replaces": [
+    "realtek"
+   ]
   }
  ],
  "revoked": [
@@ -32729,6 +32817,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-21T18:26:42+05:00",
- "sig": "97ffca1d1d1aa160b44d5acf20b9ce59b7dd7997a5d27350d190d0d2c3b58e51694f66902d02b754b93fe732526586521936069252ae4c6464ba9028c428f3ce7ac97242f8a08a622cf7d0f889a00b7ec945b3a163b71fbbc4b2da7b7a7f1f5642c2970e286faaf6ea884425232c35c60504b2e45b49d5b7ff5745bb37ffcb8a0dd56f70ba85a276c24be66a9a00a78d219037cddcfa1dae5046c408b38c77c069570e3e40cafc2cf8d0689eb439614e55d36bd54c69dd87c3087107b14572f8febf9d0c5838bd38b82140559df3d0a9a987397f722f66d3e897ca8fff98b7a812f2f2120ccfb97017862ca870f5edcbd382d9e8a46d5828d14432ac33426ee2a4e7baface724b9afc364d3a7309ddac8a1367679cc8130a9f0cca57d06902d120518e15681123388d8a5d9e897918e5c221636ab13cf6c298b3e81386c7aed47f551b88386332259c26a54bc34526faf3a458d64a4e4e05791365cc75a325e56e845abd5f484e2b4cb4e52213b8c25bff6111adc1e3afd072b23b2062140f87"
+ "issued": "2026-12-21T18:32:11+05:00",
+ "sig": "00013a443167fcfc88eb657f123567b86baa60bd21fbe8a70b104457460e54c95d5a5758b23b5cd33b8f823906ef924861c6c7f12f7c507c0c606748f771fe6a0dc2a1f33df0256700f6e7289df6c7fcf612df7d6256d5ea36a33c8787e0507bb9c3b0ed521d36c7e2adda857c7b2ed74a1e8c88d4330634cfe16135853f33ca9747851f9cf6be66df47ab5939882035a62dd27b0a91a16a92691b6eb71283142e07258fb26b780c01069d6578f47e3d73853473f40ba881022c81f5e42177936b3c099ba29cd7d259ae9870ec24ac5143b9cdefb8621c6be2314c0373dcb8d6482b66af833ddc22db6f868a77b52223d844c268a115223d9a4c7cd17aea68fe6492fb9374fbbf776da79fe5821f863eff8b44365fc64845c5378c2a8589ee15f1be160ca9b571843c7f9e6151cea62998c0dcd5e7611af10c281740e9d169c9be16cf96785b29a504727e9e99a6368082888855c40e1858dacbfcd911dc4e324020b7ed21f9e0b1efd530f9954eacee7cdbb2e2e81969c73ec2dc1517cfb102"
 }
