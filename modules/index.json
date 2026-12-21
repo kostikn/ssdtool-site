@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 579,
+ "serial": 580,
  "modules": [
   {
    "family": "smi_nvme",
@@ -32292,6 +32292,49 @@
    "requires": {
     "fs": 6
    }
+  },
+  {
+   "family": "ui_base",
+   "version": 4,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_base-4.ssdmod",
+   "size": 303470,
+   "sha256": "aa4d4de662fc6035c38517b6a2f474f3c5564193157d9d97bad39cba0ffe1636",
+   "modules": [
+    "ssd_tool.gui.build_progress",
+    "ssd_tool.gui.client_text",
+    "ssd_tool.gui.date_picker",
+    "ssd_tool.gui.dock",
+    "ssd_tool.gui.dot_line",
+    "ssd_tool.gui.file_icons",
+    "ssd_tool.gui.file_tree",
+    "ssd_tool.gui.health_rows",
+    "ssd_tool.gui.i18n",
+    "ssd_tool.gui.i18n_data_phrases",
+    "ssd_tool.gui.i18n_phrases",
+    "ssd_tool.gui.i18n_ui",
+    "ssd_tool.gui.instance_color",
+    "ssd_tool.gui.lazy_fetch",
+    "ssd_tool.gui.map_palette",
+    "ssd_tool.gui.screens",
+    "ssd_tool.gui.scroll_box",
+    "ssd_tool.gui.stage_line",
+    "ssd_tool.gui.tab_order",
+    "ssd_tool.gui.theme",
+    "ssd_tool.gui.theme_images",
+    "ssd_tool.gui.tooltip",
+    "ssd_tool.gui.widgets",
+    "ssd_tool.gui.window_state"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-21T14:28:44+05:00",
+   "min_build": 254,
+   "min_version": "2.3.001",
+   "note": "Секторы из другого образа этого диска — в «Прочитано» в статистике и зелёные в карте (владелец 21.12)",
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -32380,6 +32423,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-21T14:27:42+05:00",
- "sig": "3bdbd065b1923a9779842b9f3edb37783f56a05e6382ce9dd5b696f1cb0d980f7ce3ccc3f62dffe4e67b8112ffa9d42ede5fe677bde194ff8517e1f6f70f79d286ae6bdf7f21d4c85c6625df7b42d44bc56fd5ddf9817c612cf50efb6d66b3071ce77d9b7c2dab17007998ef26aed1d4281ddfa55669dc02725e296cb0085e3fddc3daa170e1d5823e7e6008773512b19d84059432884403efda15812978c7540da10c4e25f60968009b2a6c668d0d7290dfb098d3e9b4172298300125b783dc0c9eb0647eb8b975ed27298c930f5f737384d898e0070c7ffb0dadd4679b9f9211d1827e7e262aab6dac80b4821cbc2b078fc16a1480622c3a85bdc91a223e3562a3f79329203790f90eafe680584d7662cda7274b6d80f7833f8d140fe4e8ea12bf5bedde8b8e6054fb9139693e2ab42d2c3bf29ce67e852a7cf900e785eb8a66cb559fd77b162ebab89261173dd74dd3667dfbf9e47ad8ebf9e9d8ae072b1d5445a30dad0e6d654a4a91fd8d4972bf10994728ae6bab887eebb1ed951efca6"
+ "issued": "2026-12-21T14:29:38+05:00",
+ "sig": "38e9129849b518e96f4a87b3e0a76a07731f02690318c3b48c64f78b8d29fd8f0932b0f7760221bb92c290617b156b64a804b21d2be2118b84774768802c4540e23a2878db133cbf80da2177e57edec19a0f9c80e662ac16a9bb9636684901e78605c5a7f5557c70fdcdd771cf6ec671668f1ae90491686f9e565d71a3c6e7aed92cc028d6bdb556c3d404c5a854f41136b40a0b987a9431b5eb9de4c2218682bc77c005214f2d1f6d74e95b9a5b3fa86f516f96c0a7578cf87f79f67e57f7a2a184b46470834910c6a25a34304043bde0823a2db70c782e34f9c8558fcba237e65504f7c0ad6454ca4a36371ee148cc62faf989ae414f8422e4dfcf8b414ebaca84b2ed796f1bb819881a6254f9bda159771d5c562c88fc406e4060e19c95360d1ac002ca11d46d1f07fb73ea574cb63000f3fb2ef17a038c3059361c8f2130d1efab94d8e4c6e0bea6b67753d93dd6744a9ff2722f12feac11a3ec13121fb289f0a18ac2ba24b237e062499ba408be20264b76c27c57356affbc334fd00a90"
 }
