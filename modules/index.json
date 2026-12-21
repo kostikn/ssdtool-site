@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 580,
+ "serial": 581,
  "modules": [
   {
    "family": "smi_nvme",
@@ -32335,6 +32335,33 @@
    "min_version": "2.3.001",
    "note": "Секторы из другого образа этого диска — в «Прочитано» в статистике и зелёные в карте (владелец 21.12)",
    "min_api": 2
+  },
+  {
+   "family": "ui_imaging",
+   "version": 12,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_imaging-12.ssdmod",
+   "size": 273269,
+   "sha256": "235a74407eac1ca1eddfbcf6acb006443b95908d854fe2a4b0871ecfbec46240",
+   "modules": [
+    "ssd_tool.gui.identify_partition",
+    "ssd_tool.gui.image_map",
+    "ssd_tool.gui.imaging_window",
+    "ssd_tool.gui.metadata_map_window",
+    "ssd_tool.gui.range_editor"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-21T14:30:39+05:00",
+   "min_build": 254,
+   "min_version": "2.3.001",
+   "note": "Секторы из другого образа этого диска — в «Прочитано» в статистике и зелёные в карте (владелец 21.12)",
+   "min_api": 2,
+   "requires": {
+    "imaging": 20
+   }
   }
  ],
  "revoked": [
@@ -32423,6 +32450,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-21T14:29:38+05:00",
- "sig": "38e9129849b518e96f4a87b3e0a76a07731f02690318c3b48c64f78b8d29fd8f0932b0f7760221bb92c290617b156b64a804b21d2be2118b84774768802c4540e23a2878db133cbf80da2177e57edec19a0f9c80e662ac16a9bb9636684901e78605c5a7f5557c70fdcdd771cf6ec671668f1ae90491686f9e565d71a3c6e7aed92cc028d6bdb556c3d404c5a854f41136b40a0b987a9431b5eb9de4c2218682bc77c005214f2d1f6d74e95b9a5b3fa86f516f96c0a7578cf87f79f67e57f7a2a184b46470834910c6a25a34304043bde0823a2db70c782e34f9c8558fcba237e65504f7c0ad6454ca4a36371ee148cc62faf989ae414f8422e4dfcf8b414ebaca84b2ed796f1bb819881a6254f9bda159771d5c562c88fc406e4060e19c95360d1ac002ca11d46d1f07fb73ea574cb63000f3fb2ef17a038c3059361c8f2130d1efab94d8e4c6e0bea6b67753d93dd6744a9ff2722f12feac11a3ec13121fb289f0a18ac2ba24b237e062499ba408be20264b76c27c57356affbc334fd00a90"
+ "issued": "2026-12-21T14:31:33+05:00",
+ "sig": "09c238af60cf2701c1e06a142b44ea938e7b085305b8dc5c7a7a19f07c67db3544e9cf160d8bf9a136ef9d00d6a53fddc336679c97127693b6e2f02c952959f5ab48fb608f06b73b7330d9233e7a570e260f32a37cc7134a834cc48c8c9a4ca47ead4f6356e0d4664a2b4050b6d1f76aef74c01ce764ce3fa9286170c3cd829677cec0d5c28dc6f93aba03778662acba7e697a81f2b163d5b85dd8661a1e8acaf10716b91985021ca11c7ce4dd3c35e0e887ebb5fa96318fe1b5a5a76b6ec62a832ec8c60121b88140987491d7ddfd834badc6c097a9cef33089213970724ec6b5e6c32486175f9e05456929923fe2da33a98a7a09fa67829d070d95fbc8f2f58c7b52ed08efdf2cf7ac4fe57e90c57f945ce0345318bd983c59b88c02453a869ee7a4dbd70d7d5392580472aa16f9e88e424ce1eb4dd31d0ebe339fcbf17a5a4e8ac5e894481b7e2c6916f86408d96cce1c0c7430e2f57a33d5a5a2fb1819d62d8b582aa9fa328ab8465c0f9f2fdfdba959e0da3139d9f3f084fe5c8a53f650"
 }
