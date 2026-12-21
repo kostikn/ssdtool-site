@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 584,
+ "serial": 585,
  "modules": [
   {
    "family": "smi_nvme",
@@ -32620,6 +32620,27 @@
    "replaces": [
     "realtek"
    ]
+  },
+  {
+   "family": "jms583_timer",
+   "version": 2,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/jms583_timer-2.ssdmod",
+   "size": 6692,
+   "sha256": "bb12b3e1b9847f297d954cafdd0b2b26246d115443d9b0980f85ade99a337650",
+   "modules": [
+    "modules.jms583_timer"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-21T18:25:27+05:00",
+   "min_build": 254,
+   "min_version": "2.3.001",
+   "python_tag": "cp313-win_amd64",
+   "note": "Переходник JMS583: при включённом таймере сна программа спрашивает, отключить ли его (повторный выпуск: модуль 1 вышел раньше сборки 2.3.005 и в ней не работал)",
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -32708,6 +32729,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-21T18:02:24+05:00",
- "sig": "6c7042c062fa3a91b77302bcf383ac431925de57f10d09727f37872c4c0f577c0e2bd324ac0311b28b5984b0a1975afb3d5477b353190d626e8ccec47b05ff857b77d3ae265da63d7ab178dcf29c1132029a01d025069bc49e75553056d0ab5b28a8d5faae1f53563d34afd4839121c729993a6c77a1ac6fbca909395b7225055bf05dae884e1e8e784e6443e00d7871a4344e539e74117ca27c9535798d6eee6b0053db2f6084cc9eb50ae3bc2ab64008fa42863fba682f04d3eeb7d162bca1b814b788612ba18392956bc18ab279eb92a5b7788f13dfdb97ef032506b745b785e20b83be6e805ac2b436bfa2793cb0836ce97ed640464a85be3eac7d266e69571e2968b2cc227308db97ffbdab493685b20399e3fbbfca559d09478e61617fff1b9ca707668805af1a559973c6c175496c599c74b5a74a83e0ec7c94995534f45bcb28df5b06d1bc31f513cd3cbd882b312a873740d2df9122af1ff9596625c3a992dea1d002186e6b9a411bca7201acd8beaf7f954129de61930bf3655a2c"
+ "issued": "2026-12-21T18:26:42+05:00",
+ "sig": "97ffca1d1d1aa160b44d5acf20b9ce59b7dd7997a5d27350d190d0d2c3b58e51694f66902d02b754b93fe732526586521936069252ae4c6464ba9028c428f3ce7ac97242f8a08a622cf7d0f889a00b7ec945b3a163b71fbbc4b2da7b7a7f1f5642c2970e286faaf6ea884425232c35c60504b2e45b49d5b7ff5745bb37ffcb8a0dd56f70ba85a276c24be66a9a00a78d219037cddcfa1dae5046c408b38c77c069570e3e40cafc2cf8d0689eb439614e55d36bd54c69dd87c3087107b14572f8febf9d0c5838bd38b82140559df3d0a9a987397f722f66d3e897ca8fff98b7a812f2f2120ccfb97017862ca870f5edcbd382d9e8a46d5828d14432ac33426ee2a4e7baface724b9afc364d3a7309ddac8a1367679cc8130a9f0cca57d06902d120518e15681123388d8a5d9e897918e5c221636ab13cf6c298b3e81386c7aed47f551b88386332259c26a54bc34526faf3a458d64a4e4e05791365cc75a325e56e845abd5f484e2b4cb4e52213b8c25bff6111adc1e3afd072b23b2062140f87"
 }
