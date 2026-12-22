@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 618,
+ "serial": 619,
  "modules": [
   {
    "family": "smi_nvme",
@@ -35592,6 +35592,96 @@
    "requires": {
     "imaging": 21
    }
+  },
+  {
+   "family": "realtek_nvme",
+   "version": 29,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/realtek_nvme-29.ssdmod",
+   "size": 6371240,
+   "sha256": "e166491fe57999c161fbc5962a1d7adf47a1c68524eaf267a9411909df1da341",
+   "modules": [
+    "controllers.realtek._shared.mips32",
+    "controllers.realtek._shared.nand_support_list",
+    "controllers.realtek._shared.ram_patches",
+    "controllers.realtek.rts5732dl",
+    "controllers.realtek.rts5732dl.bars",
+    "controllers.realtek.rts5732dl.before_reinstall",
+    "controllers.realtek.rts5732dl.flash_id",
+    "controllers.realtek.rts5732dl.gui_actions",
+    "controllers.realtek.rts5732dl.launch",
+    "controllers.realtek.rts5732dl.mapbuild",
+    "controllers.realtek.rts5732dl.moment",
+    "controllers.realtek.rts5732dl.old_data",
+    "controllers.realtek.rts5732dl.passport",
+    "controllers.realtek.rts5732dl.plugin",
+    "controllers.realtek.rts5732dl.prepare",
+    "controllers.realtek.rts5732dl.ram_start",
+    "controllers.realtek.rts5732dl.refine",
+    "controllers.realtek.rts5732dl.rom_reader",
+    "controllers.realtek.rts5732dl.samsung_rr",
+    "controllers.realtek.rts5732dl.service",
+    "controllers.realtek.rts5732dl.source",
+    "controllers.realtek.rts5732dl.translator",
+    "controllers.realtek.rts5766dl",
+    "controllers.realtek.rts5766dl.cloud_patches",
+    "controllers.realtek.rts5766dl.detect",
+    "controllers.realtek.rts5766dl.double_read",
+    "controllers.realtek.rts5766dl.flash_id",
+    "controllers.realtek.rts5766dl.gui_actions",
+    "controllers.realtek.rts5766dl.jmicron",
+    "controllers.realtek.rts5766dl.nvme_identity",
+    "controllers.realtek.rts5766dl.operations",
+    "controllers.realtek.rts5766dl.own_fill",
+    "controllers.realtek.rts5766dl.passport",
+    "controllers.realtek.rts5766dl.plugin",
+    "controllers.realtek.rts5766dl.protocol",
+    "controllers.realtek.rts5766dl.ram_button",
+    "controllers.realtek.rts5766dl.ram_start",
+    "controllers.realtek.rts5766dl.rom_nand",
+    "controllers.realtek.rts5766dl.session",
+    "controllers.realtek.rts5766dl.translation",
+    "controllers.realtek.rts5766dl.translation.catalog",
+    "controllers.realtek.rts5766dl.translation.format",
+    "controllers.realtek.rts5766dl.translation.gather",
+    "controllers.realtek.rts5766dl.translation.h3v7_levels",
+    "controllers.realtek.rts5766dl.translation.hold",
+    "controllers.realtek.rts5766dl.translation.image_prepare",
+    "controllers.realtek.rts5766dl.translation.image_rom",
+    "controllers.realtek.rts5766dl.translation.image_source",
+    "controllers.realtek.rts5766dl.translation.leafstore",
+    "controllers.realtek.rts5766dl.translation.level_layer",
+    "controllers.realtek.rts5766dl.translation.named",
+    "controllers.realtek.rts5766dl.translation.present",
+    "controllers.realtek.rts5766dl.translation.profile",
+    "controllers.realtek.rts5766dl.translation.proof",
+    "controllers.realtek.rts5766dl.translation.reasons",
+    "controllers.realtek.rts5766dl.translation.rom_link",
+    "controllers.realtek.rts5766dl.translation.rom_queues",
+    "controllers.realtek.rts5766dl.translation.rom_reader",
+    "controllers.realtek.rts5766dl.translation.rom_reasons",
+    "controllers.realtek.rts5766dl.translation.rom_source",
+    "controllers.realtek.rts5766dl.translation.samsung_levels",
+    "controllers.realtek.rts5766dl.translation.snapshot",
+    "controllers.realtek.rts5766dl.translation.tails",
+    "controllers.realtek.rts5766dl.translation.translator",
+    "controllers.realtek.rts5766dl.wtr_bypass"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-22T23:09:19+05:00",
+   "min_build": 253,
+   "python_tag": "cp313-win_amd64",
+   "note": "RTS5766DL: разбор служебных таблиц для дисков с памятью Samsung SSV5 (раньше «Создание образа» на них не доходило до карты адресов); память диска берётся из его паспорта, а не из запомненного на порту от прошлого диска; служебная область снимается и по нашей просьбе, без нажатий.",
+   "min_api": 2,
+   "requires": {
+    "realtek_base": 1
+   },
+   "replaces": [
+    "realtek"
+   ]
   }
  ],
  "revoked": [
@@ -35680,6 +35770,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-22T23:03:24+05:00",
- "sig": "9db9539582f9cf93a2e84c23c4e4ce7284c28636c969a994a38b255bbdc9aa1c8656a7b8b61e57c837733a25eabcac8e95df06ce3534c4f208067c2f8933ae71b531fdace800db99934918c332a41927e364b533ad60c402f8deeb0b80f333b0d6c3eb29febd7add2221c800df85ce9be5e03615978fd6fee2971469cd97dce011dbf6b7caa334d0237cf44faaa1a5323b9d6a044d2548d9e4d44cf2c86b6012432ded6320f198b214ae9a0d4a6fc5b480d052e9e36a15f9c0a4a8a10911700397028d35dedb391edf72a6a066d7750dea2b26aac37fadebbacb5a3eb351440fb7681bf0402a15ff0b16dad3672076d467a69e999ea9a6ef08af59270a5f19430b064db8359e3bd1b975eedbe99af8e929329da205245a14f851c95d89689ae0ff9f38be8edfc2b95511ed2678b211fb487023b5be4ebf85110464eb5dd98a47707ca251fc83148b14383b552d4bc64bd947b29ecf077d665fad5a0f13ff01eab1c5bfedef7ec5aab8ab06ba7937aa24efcf8d37f6022bdd292dcbf9d21c1205"
+ "issued": "2026-12-22T23:12:13+05:00",
+ "sig": "78ec0bf987ae79f187e149c5593591b3389261edd827f321e2d8f223a01c85cf42b1128d1cc84c3fbc5e23c77c2182f3b03175a4d43842bbffdad8bec6bc3dec6c55ba48e1c954b949a78b3d6c3db8bdc49a9d071c7254ca36331eb889bee56baf5b431915be41281090ece8770742844c95847cdaca15c3efee525e5acbbf1957bff5ea717b5aa85baaa27cc0223707cc796de408f30d31e2f249b012e1c1ab0b305adb18151ba36f8a4433041995fea3851f6fd7a3d381d4cb3f100b9821ff14c5dca290077003761057a86c4068a62aee2c6016e4ea657c249379e1053cd0ead43af3f78a0e76e6e43bc7365331edff5f238a4b5f2bfdd38f7dfdba32dbab856fd193edc1d0e9f07e324c4384d2f63a93de4145f4bd2bdaf8b64aca49f0b98c1ad06a507f1c57a5cd3df5dd6582045df527d7321c97e08d1931bd7498a7fc14d4d157d6851c9dd3b1418fe996fd773cab0f6b269bcda2d906a494c1db0fcca2dd4191c7182a734e6e77f85f217436445fe9c3b398642a24f51deba08015f6"
 }
