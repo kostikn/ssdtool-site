@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 603,
+ "serial": 604,
  "modules": [
   {
    "family": "smi_nvme",
@@ -34249,6 +34249,95 @@
    "replaces": [
     "realtek"
    ]
+  },
+  {
+   "family": "realtek_nvme",
+   "version": 21,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/realtek_nvme-21.ssdmod",
+   "size": 6067258,
+   "sha256": "41f03eb52040c8ad9680a0fc9f9823d3199b4a97e48cc6772172f2b40215fae5",
+   "modules": [
+    "controllers.realtek._shared.mips32",
+    "controllers.realtek._shared.nand_support_list",
+    "controllers.realtek._shared.ram_patches",
+    "controllers.realtek.rts5732dl",
+    "controllers.realtek.rts5732dl.bars",
+    "controllers.realtek.rts5732dl.before_reinstall",
+    "controllers.realtek.rts5732dl.flash_id",
+    "controllers.realtek.rts5732dl.gui_actions",
+    "controllers.realtek.rts5732dl.launch",
+    "controllers.realtek.rts5732dl.mapbuild",
+    "controllers.realtek.rts5732dl.moment",
+    "controllers.realtek.rts5732dl.old_data",
+    "controllers.realtek.rts5732dl.passport",
+    "controllers.realtek.rts5732dl.plugin",
+    "controllers.realtek.rts5732dl.prepare",
+    "controllers.realtek.rts5732dl.ram_start",
+    "controllers.realtek.rts5732dl.refine",
+    "controllers.realtek.rts5732dl.rom_reader",
+    "controllers.realtek.rts5732dl.samsung_rr",
+    "controllers.realtek.rts5732dl.service",
+    "controllers.realtek.rts5732dl.source",
+    "controllers.realtek.rts5732dl.translator",
+    "controllers.realtek.rts5766dl",
+    "controllers.realtek.rts5766dl.cloud_patches",
+    "controllers.realtek.rts5766dl.detect",
+    "controllers.realtek.rts5766dl.double_read",
+    "controllers.realtek.rts5766dl.flash_id",
+    "controllers.realtek.rts5766dl.gui_actions",
+    "controllers.realtek.rts5766dl.jmicron",
+    "controllers.realtek.rts5766dl.nvme_identity",
+    "controllers.realtek.rts5766dl.operations",
+    "controllers.realtek.rts5766dl.own_fill",
+    "controllers.realtek.rts5766dl.passport",
+    "controllers.realtek.rts5766dl.plugin",
+    "controllers.realtek.rts5766dl.protocol",
+    "controllers.realtek.rts5766dl.ram_button",
+    "controllers.realtek.rts5766dl.ram_start",
+    "controllers.realtek.rts5766dl.rom_nand",
+    "controllers.realtek.rts5766dl.session",
+    "controllers.realtek.rts5766dl.translation",
+    "controllers.realtek.rts5766dl.translation.catalog",
+    "controllers.realtek.rts5766dl.translation.format",
+    "controllers.realtek.rts5766dl.translation.gather",
+    "controllers.realtek.rts5766dl.translation.h3v7_levels",
+    "controllers.realtek.rts5766dl.translation.hold",
+    "controllers.realtek.rts5766dl.translation.image_prepare",
+    "controllers.realtek.rts5766dl.translation.image_rom",
+    "controllers.realtek.rts5766dl.translation.image_source",
+    "controllers.realtek.rts5766dl.translation.leafstore",
+    "controllers.realtek.rts5766dl.translation.named",
+    "controllers.realtek.rts5766dl.translation.present",
+    "controllers.realtek.rts5766dl.translation.profile",
+    "controllers.realtek.rts5766dl.translation.proof",
+    "controllers.realtek.rts5766dl.translation.reasons",
+    "controllers.realtek.rts5766dl.translation.rom_link",
+    "controllers.realtek.rts5766dl.translation.rom_queues",
+    "controllers.realtek.rts5766dl.translation.rom_reader",
+    "controllers.realtek.rts5766dl.translation.rom_reasons",
+    "controllers.realtek.rts5766dl.translation.rom_source",
+    "controllers.realtek.rts5766dl.translation.samsung_levels",
+    "controllers.realtek.rts5766dl.translation.snapshot",
+    "controllers.realtek.rts5766dl.translation.tails",
+    "controllers.realtek.rts5766dl.translation.translator",
+    "controllers.realtek.rts5766dl.wtr_bypass"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-22T11:52:46+05:00",
+   "min_build": 253,
+   "python_tag": "cp313-win_amd64",
+   "note": "RTS5766DL + Samsung: если пороги из таблицы прошивки не берут тип страниц — пробуются более далёкие значения; проверка порогов короче",
+   "min_api": 2,
+   "requires": {
+    "realtek_base": 1
+   },
+   "replaces": [
+    "realtek"
+   ]
   }
  ],
  "revoked": [
@@ -34337,6 +34426,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-22T11:33:43+05:00",
- "sig": "74110650958fb2401ff683bfb80e7a57d2a6b362ef509774aaa82049cb04faf7357994e21eac735e2b4be5ff4ec32e8de6192daf3c822e0e3dd84c76077597a3c7a218f860dc5e3ba2e6ef4bcc1db17e18cd4f32b08ada837af3bfe5d8f60cd59bc82bfb237c1e0ab254600104c8e1e8300215c1cc49a874278a6d3e94300c56ea25444527a0af7a4137d2a4d0510e009c8f073052f237a548879f7c91d8279db9d4f49452fe106cae180bf4f454f39348497a534c2f09a4e159961f49e8a92f95fc3ac21a516fac098b1add59847856d116ea324986773c25c7990df771ce9158657fc613532fac739d176bab877027123dfb6174dfda6b97ae7d10dcd78e4bb2174900633bf522fa042ad207d2363b0f4642c7b3e232d7aac7381c06002ec7901832219f2375c4849532f025e253fab6a46dc073636bea285fedb9db1f96d61d429b59d27513a805f5868f4c979371dc074bf39da5e1e6b6c0d323aab86b68593f82e792e970e0da8dfb340d6433745dfc3b17c56da2cda873a2602e1576de"
+ "issued": "2026-12-22T11:55:01+05:00",
+ "sig": "903a758a0b6eb2cb937aea86293e33b7e435e1b87938d8e17e8a427f16ff0099c2f57e2e7283265e7d5c937bd248e1b429bb4aa05b8a0f0804617836b9e7d2da109940aaca373a9d199261df671862826fd899e71c67ecbe932c64d68e13762829972a148898979982d2aab0e79f5e2164c6bd778f1b605a71485aad31ae1bd5b656ec5e6630971db475a2dbc45b8c36f33f8aec75e69e56e2233b4c4d5c30789be034bc26fbfb2eed75d3ab964d4d6150b76b92a2f03fb67df1b54c1317df658de1c1f862ebe20f5bb4281d6a60be22372777c86395573fa6e642290c93dd9c0c369001226951822983a64376aa3ff85d9f95715726fb40c959040eeb5a811a2fce60a9d442737c675fa34dff2ef91b669b108adcc6793f7c7dd6182921286ff6b987b3c1d66dd3c97316d406a829697308e56741c551cc3bdd5a00e7d5f3f2c5dda70102da3758f4cdf10076b79ce912c33cec6abf92d81b3020282ad42c02b53364aa736e2a42f5a1ca464fa642cf50f1848b7491c07ff1fa52a7ca20fb88"
 }
