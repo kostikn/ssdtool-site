@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 617,
+ "serial": 618,
  "modules": [
   {
    "family": "smi_nvme",
@@ -35566,6 +35566,32 @@
    "requires": {
     "fs": 6
    }
+  },
+  {
+   "family": "ui_imaging",
+   "version": 13,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_imaging-13.ssdmod",
+   "size": 280162,
+   "sha256": "1a17728ea2c2826a05c005b49faf2612d22e9c6eefb8f237f6d2a1bf6965ecbc",
+   "modules": [
+    "ssd_tool.gui.identify_partition",
+    "ssd_tool.gui.image_map",
+    "ssd_tool.gui.imaging_window",
+    "ssd_tool.gui.metadata_map_window",
+    "ssd_tool.gui.range_editor"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-22T22:56:03+05:00",
+   "min_build": 251,
+   "note": "Окно образа: карта чтения сжимается сама после перевода мест в «ещё не читалось».",
+   "min_api": 2,
+   "requires": {
+    "imaging": 21
+   }
   }
  ],
  "revoked": [
@@ -35654,6 +35680,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-22T22:54:35+05:00",
- "sig": "13a87fed33314cad62d1325017c0878928b4f0b39be52792a9c9a4776632aa05134ec056c6268b32464f21880b75016a29c0c08bfed022b7aab465428f93c9d19d94c97a4bf170acaf50a614ef30ebd0b287441d6ca5e108c8cc1c9b3e5bedac90ba1f9638ba8bcc8f0ed2ebf3da93d81a593b01ca22e4d4cc58a1ab789f6415f7b1ad70ad047a81bf0487744cbc0cba3db7a7b28d1655d6d2d8c80cb014c844f3e551cc072b9aebda12e6b28ba848414902e8aee8c59690657d964049d4c5fcc2f0726b816990c768f073df2cd6c6ecf9edaacc18d57c91a3e0fa3e98208dae7d52a56380441350ca8b1fd4e09066462c211ba10b8ef11a33966568bba188b0e0bd545116608b0942986ee93f9a227f27c066fe6a0c8693fce720369c8c61fd5154c86fc0847fb59f016cb5517ddcf4a202f8dd82c9ac1ca9c0ab2e9c1f3432ef5ab0e7e2866d3783a31db70b641c69c5718167dfc5c4bc0e68e84623e56d73ff2d6d3a58e81c6f3b4bbb4e4fe3d0ad7355a43af314bf31ae85cec83fb682ed"
+ "issued": "2026-12-22T23:03:24+05:00",
+ "sig": "9db9539582f9cf93a2e84c23c4e4ce7284c28636c969a994a38b255bbdc9aa1c8656a7b8b61e57c837733a25eabcac8e95df06ce3534c4f208067c2f8933ae71b531fdace800db99934918c332a41927e364b533ad60c402f8deeb0b80f333b0d6c3eb29febd7add2221c800df85ce9be5e03615978fd6fee2971469cd97dce011dbf6b7caa334d0237cf44faaa1a5323b9d6a044d2548d9e4d44cf2c86b6012432ded6320f198b214ae9a0d4a6fc5b480d052e9e36a15f9c0a4a8a10911700397028d35dedb391edf72a6a066d7750dea2b26aac37fadebbacb5a3eb351440fb7681bf0402a15ff0b16dad3672076d467a69e999ea9a6ef08af59270a5f19430b064db8359e3bd1b975eedbe99af8e929329da205245a14f851c95d89689ae0ff9f38be8edfc2b95511ed2678b211fb487023b5be4ebf85110464eb5dd98a47707ca251fc83148b14383b552d4bc64bd947b29ecf077d665fad5a0f13ff01eab1c5bfedef7ec5aab8ab06ba7937aa24efcf8d37f6022bdd292dcbf9d21c1205"
 }
