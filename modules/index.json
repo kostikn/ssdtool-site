@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 612,
+ "serial": 613,
  "modules": [
   {
    "family": "smi_nvme",
@@ -35123,6 +35123,94 @@
    "replaces": [
     "realtek"
    ]
+  },
+  {
+   "family": "yeestor",
+   "version": 42,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/yeestor-42.ssdmod",
+   "size": 4724579,
+   "sha256": "c845a6f030d8259f5b71335ee4886af6f0469a9beb14803cce502bdeb1059d83",
+   "modules": [
+    "controllers.yeestor",
+    "controllers.yeestor._shared",
+    "controllers.yeestor._shared.assets",
+    "controllers.yeestor._shared.bindmap",
+    "controllers.yeestor._shared.boot_area",
+    "controllers.yeestor._shared.boot_header",
+    "controllers.yeestor._shared.boot_search",
+    "controllers.yeestor._shared.cache_index",
+    "controllers.yeestor._shared.catalogue",
+    "controllers.yeestor._shared.chip_params",
+    "controllers.yeestor._shared.client_log",
+    "controllers.yeestor._shared.config_blocks",
+    "controllers.yeestor._shared.container_gen",
+    "controllers.yeestor._shared.dialect",
+    "controllers.yeestor._shared.family_select",
+    "controllers.yeestor._shared.fast_pass",
+    "controllers.yeestor._shared.flash_id",
+    "controllers.yeestor._shared.freshness",
+    "controllers.yeestor._shared.generation_branch",
+    "controllers.yeestor._shared.gui_actions",
+    "controllers.yeestor._shared.index_checkpoint",
+    "controllers.yeestor._shared.index_discovery",
+    "controllers.yeestor._shared.leaf_store",
+    "controllers.yeestor._shared.mailbox",
+    "controllers.yeestor._shared.nand_pages",
+    "controllers.yeestor._shared.nand_passport",
+    "controllers.yeestor._shared.open_streams",
+    "controllers.yeestor._shared.p2l",
+    "controllers.yeestor._shared.p2l_report",
+    "controllers.yeestor._shared.parallel_streams",
+    "controllers.yeestor._shared.param_probe",
+    "controllers.yeestor._shared.passport",
+    "controllers.yeestor._shared.passport_reader",
+    "controllers.yeestor._shared.passport_search",
+    "controllers.yeestor._shared.plugin",
+    "controllers.yeestor._shared.por_journal",
+    "controllers.yeestor._shared.power_restart",
+    "controllers.yeestor._shared.profiles",
+    "controllers.yeestor._shared.progress",
+    "controllers.yeestor._shared.raw_nand",
+    "controllers.yeestor._shared.rdt_loader",
+    "controllers.yeestor._shared.read_paths",
+    "controllers.yeestor._shared.read_retry",
+    "controllers.yeestor._shared.registration",
+    "controllers.yeestor._shared.retry_table",
+    "controllers.yeestor._shared.rollback_backend",
+    "controllers.yeestor._shared.samsung_ssv5",
+    "controllers.yeestor._shared.sector",
+    "controllers.yeestor._shared.seed_period",
+    "controllers.yeestor._shared.service_bringup",
+    "controllers.yeestor._shared.service_layout",
+    "controllers.yeestor._shared.slc_stream",
+    "controllers.yeestor._shared.state",
+    "controllers.yeestor._shared.table_address",
+    "controllers.yeestor._shared.table_cache",
+    "controllers.yeestor._shared.tail_scan",
+    "controllers.yeestor._shared.threshold_probe",
+    "controllers.yeestor._shared.trace",
+    "controllers.yeestor._shared.translator",
+    "controllers.yeestor._shared.translator_codecs",
+    "controllers.yeestor._shared.translator_ecc_reader",
+    "controllers.yeestor._shared.wire",
+    "controllers.yeestor._shared.ys_state",
+    "controllers.yeestor.ys9082hc",
+    "controllers.yeestor.ys9082hp",
+    "controllers.yeestor.ys9085n"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-22T19:37:39+05:00",
+   "min_build": 253,
+   "python_tag": "cp313-win_amd64",
+   "note": "Yeestor: непрочитанные таблицы и страницы помечаются спорными, старая версия за актуальную не выдаётся; если служба диска вместо ответа возвращает сам запрос, программа больше ничего не шлёт по этому запросу и считает это отказом связи; в блоке с нечитаемыми колонками быстрый проход их не запрашивает.",
+   "min_api": 2,
+   "requires": {
+    "realtek_sata": 1
+   }
   }
  ],
  "revoked": [
@@ -35211,6 +35299,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-22T19:24:39+05:00",
- "sig": "9262e4f23c2c766cf129ab35bb5afbe18afc1b9759a77fe124385b54caaf7fc62129cea3ad6bc180633fff8c8f1f2dc96e71e860f42759a78e22f95494c94dc43c21ebb485037947cdac72933d3925f58841b92ecaf2db67b3593a7be1f750c44ebf22305df7579c017ff359a8c0d76821d16935dc2f8373786ab6bcabeb03e8dca69d733841cc869ce9fbd29b5f18945100115d99b06b24ff9a88f8a905c552ec3ba03e7f0bab311ac5daa2e78d8faaaa56ac8478414ed58bf5d969da194c6175aead6b3e8717a3fb301189294249832f273adf3a71aee406abf2e5147897f14ef93e810437b2a2f285eed7e597522d9480267aacbda4011ba43388830432c15c3472923f6fcc6538f2fe0396d803206d5bd60608658012e4c24eca0f9a6fdddf3623a403fa57158f716f81d855a2d1f76539c158b976814e97e2731d046adf0603d0b965f62a91cc5c2bed54d23199010222a20135a31cbf4865c91ee290c98530e018e3d1d4c44505b222e202c21da62d12d8343a1f7b6e0d0c38ffa0f7a0"
+ "issued": "2026-12-22T19:39:49+05:00",
+ "sig": "230f0e19ddacafd61fba462bcc811e8d0f2e8bd54fc161e0a7336923078ec68d5a09c71d8354e0778be7701fc5dcb639b3560999fff6bbd9619d30e5ad79eedef40d1d88052ba26269e9187a4670dbc97e21da18f1d8ed6506f6c2f4e4b3d08b4216dd535e3d833e61eef9d7f82ae3fb7a95a501a7276d2d0f95411207a913ecd50ba1fd5c7a2a281e4c2721e32dfc3865adcd215b2102cab61f65877ef061dee5febe0fbd20db18f3b339a3bb11c3217fd58af497ded8a23be7952ee5a3a1b13fc1afda3722bcd398a5ff29b15187f22717551ffc4a25e681879407f451a462f6b94b2656f1a518d91baee899bcbaadb8c2e27ec071f48f256e33e5eb5adad6ac4227126eafb512fb2c3b3abe7af4dfe8e9a9f3c2bb330477b43d4330b388a1793aebc503b9e8973d35224644c495f59255402b21a504910dce430167f5d82f3810b38cec0f9cba013d345d5e3f886bfaafb3b317f4b001d2a9a241261fd8fbcd5cebb2424532c07c4a9d6566fc7c171ae6c1f42f8e84a1fcf7156bcfba62e1"
 }
