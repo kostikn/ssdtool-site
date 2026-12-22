@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 614,
+ "serial": 615,
  "modules": [
   {
    "family": "smi_nvme",
@@ -35333,6 +35333,35 @@
    "python_tag": "cp313-win_amd64",
    "note": "SM2258/SM2259: поиск адресов свежих записей продолжается с места, где остановился, и сначала идёт быстрым обходом; адреса незаконченного поиска помечаются «не подтверждено» и перечитываются после полного; места без адреса больше не называются ошибкой ввода-вывода, если карта адресов там прочитана и пуста.",
    "min_api": 2
+  },
+  {
+   "family": "ui_settings",
+   "version": 2,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_settings-2.ssdmod",
+   "size": 121606,
+   "sha256": "a97a85bed271d3b998735ee868413c873ee53f7d3557da225f89103dd9ec2209",
+   "modules": [
+    "ssd_tool.gui.hardware_choice",
+    "ssd_tool.gui.hardware_tab",
+    "ssd_tool.gui.locations_panel",
+    "ssd_tool.gui.power_panel",
+    "ssd_tool.gui.settings_stories",
+    "ssd_tool.gui.settings_window",
+    "ssd_tool.gui.story_fields"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-22T20:59:49+05:00",
+   "min_build": 251,
+   "note": "Окно «Оборудование»: вопрос о переключении питания диска снова показывается — из-за ошибки он не появлялся, и копия не запускалась.",
+   "min_api": 2,
+   "requires": {
+    "hardware": 1,
+    "state": 1
+   }
   }
  ],
  "revoked": [
@@ -35421,6 +35450,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-22T20:58:25+05:00",
- "sig": "7413d9960756730575bf470ef2b59b003a852c40ac5ff0e035b8f56f6ce0baf26c23962cca7ab4d4f4e1d8d4af9c9ac111aee1b37e8f6ac594870ed0fe733f366168bce988f39bbb39c788378e139633163be38a231fbd17c8b3723dab48c63aa19ff246137a1059cce2a7fd9b7320e6e83354d21910cc714af69a07c96f24c340b7efaa1a64d1e6241a8645f69d35970f1da6ad392123f49ab2e75f0fb987ab790bd97a3dbfab01c5395b72265003c447192947164640c17dcb8bf30dcd820d8c20b29cbe8d3bf0f6404f85aa9d1ce6c34e24fb7c311378ecca91d23b2e5ec08ac0506be6daea84a4e9e1f0ba54361cd823d755bacf620711420987bd9ac93bdc3f1f7661b42887ea3470eb16f715437577c3907687250f40c44b6f069878cc330f7fb817d476496b9435e87ebf3a6aafae06c03cf7c891557e8815d48b0dd2a719877abc42ef111b4ef5ba2fd1b380ff775a2d7b47dbead1da5f087d572abc568a203c18358aab93c9e6a53ce72bccefd9f85e3618a047ab244595071903f6"
+ "issued": "2026-12-22T21:01:46+05:00",
+ "sig": "105c8a1fecf419579961e5ed6173625c7d60a2e9cbff34b337e6099ee707733883c67ef13b3d3c54c642959d7de10b9d5233f9ea955a6a8c1370fa0735bac1a792e8bbf3fba15657d8d4e8de4fdc7fa27932e4842c2fb9bd417ef5384e6a62ceefc754d02fb8015f4c6c29b9c5395efb26faf0c9ea77396ec676c1c5f4f89ef6ba23495ee57e67dde41cc8f3a120dd6acb0d572b8be8eeebd50473d901b616380a52ccc037e13ec0548fa04a591d6db60bcaf96e76cf826937935691a4a25e01b3941dc1f11de1b252fe9a3da1e8011a445ece2ce818ab666eb18eb9fdbe4826cb38f9b6732d6e084ebb4b8fdbddb32e06da4d7d0e9019b10add7559b670ca185eb2d435024c4fbeae2ec63723c96b18f622a7ca1c58dd0b69a9f7fb2d605a4b630e0f81fa1a37b1cacf21b46c82bc78265eb317a30e2b1f696ea38ffdce525e692dc397f2d46fc77ff8001d54dc96319da9005ff905f19e4c34dffcdfc5539cf1820083d49df6d99e82036c6ba7aefb52692547b49f07e51ebf0bb26cb56aba"
 }
