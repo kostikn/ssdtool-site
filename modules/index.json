@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 645,
+ "serial": 646,
  "modules": [
   {
    "family": "smi_nvme",
@@ -37814,6 +37814,41 @@
    "min_build": 251,
    "note": "Готовый транслятор: одно общее окно для всех контроллеров — список построенных трансляторов с датой, ёмкостью и заполнением (даже если он один); кнопки «Открыть выбранный», «Построить заново», «Другой файл…», «Отмена». Транслятор, построенный прежней версией, открывается с предупреждением.",
    "min_api": 2
+  },
+  {
+   "family": "hardware",
+   "version": 2,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/hardware-2.ssdmod",
+   "size": 155545,
+   "sha256": "1b1c7ed41fd02328ed93813cb3c00bb3eeb13b13a73839dbc08d3380bc777aac",
+   "modules": [
+    "ssd_tool.power.base",
+    "ssd_tool.power.bench",
+    "ssd_tool.power.controls",
+    "ssd_tool.power.cycle",
+    "ssd_tool.power.disk_mode",
+    "ssd_tool.power.hardware",
+    "ssd_tool.power.pc3000",
+    "ssd_tool.power.presence",
+    "ssd_tool.power.relays",
+    "ssd_tool.power.serial_cmd",
+    "ssd_tool.power.session",
+    "ssd_tool.power.window_keys",
+    "ssd_tool.switchbox.backends",
+    "ssd_tool.switchbox.liveness",
+    "ssd_tool.switchbox.model",
+    "ssd_tool.switchbox.serial_box",
+    "ssd_tool.switchbox.um25c"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-23T15:10:49+05:00",
+   "min_build": 253,
+   "note": "Оборудование: один и тот же порт PC-3000 больше не копится в списке «Питание» несколькими пунктами; повторное «Добавить» говорит «уже в списке». Если прошлый выбор питания сейчас не отвечает, предлагается отвечающий пункт того же порта — со словами об этом.",
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -37902,6 +37937,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-23T14:56:26+05:00",
- "sig": "10f1206d4c0131402454e38c64889cda53560d40a9e54ebf7761de52cf6ddaa8d94749f0119490018c8f054b81ee77a0fbdfb855a35bba9175bcf535f0b954894d80897a7b002dbd062c899d4045f6e99065680462ec8263ab15dcfe396b9beb9fa71f82fe1c04a9084f98828144d0b295664ea949b92d33abfda877a6587a11795d742a6364f35b4d9dd853337cf2b39bb67793ee218e7ef7ff89f631bba9ea61744461d23fe00c575361a83e424cfd6c48d63239d8d3a093aee3051d9468a4ec69e8f186e65c801c03bc44372b9fdba4d6aaa550ce0ff35f987caa6bb668ee77cadc57f3d08870f3824037e34d87b8d0f3c8fc80b0fe258226f2fbbca1bf83000787c09e11c547ab585ff19d2828b82a3cdadb648bfd13034326b979865bfaf9189713f7032cf794cd1cae30899e80c65c49a73ca7d2ad6e49ef52b22063d2d19e043f713fa817ccab64380bd8c43888724b87c588b9909f308eb399be2f20e51dfd495a185157f6c65a000a0082c47c76d3016f9c5764cb19726c7a21a38b"
+ "issued": "2026-12-23T15:11:14+05:00",
+ "sig": "41ca560eb19cf8bec59237a65715964d9c901cbca308a2ef85b5065e793f58d90642b535053e65f20ca0edec3fdc9d1993fd8a36010b8cb1da8e07e68bc0462e16db9ad10c95a7a04b809651f7c334afa6aef510f009c419c1bd71832e11805c74788c39e0c117b481f63ad9387adb739046514cef0db499117a5ff3032af63edc0540ac52730f01ba07475f0c01a907036252898a65ee305fb0628b0c06ef45b7170c8af3169c79bf17b94dc5e36b18ddca5e368da0515f8fe30c8303c00980762264deac7aa3d3ad68fe90265454a5575b6f5977a1e1ac0c84f5b3d98894abae97c35528e26b20920afd921dc7b18bdabea404713921a824211616a5db13a34bb13267abbdcf755553f0db217027dcedc345be21ef458e04bbb01b5d6087c7db6258effb7c079fb7b822e2fb235cdae175304e85ba85cc26f813be0f3f494e4a0140b323a7947ad8d2f7966a718b3ff20f7b3095d55929493ea4ddd05276745a92a947941978b793f0565ab96696435a69110427ce53988902a54561a76160"
 }
