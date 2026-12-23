@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 669,
+ "serial": 670,
  "modules": [
   {
    "family": "smi_nvme",
@@ -39773,6 +39773,69 @@
    "replaces": [
     "maxio"
    ]
+  },
+  {
+   "family": "firstchip",
+   "version": 6,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/firstchip-6.ssdmod",
+   "size": 3346165,
+   "sha256": "792858869b43e3cdfffa58c8570cf97d2c7580b0b93e25bf1e5eb031056203c3",
+   "modules": [
+    "controllers.firstchip",
+    "controllers.firstchip.fc",
+    "controllers.firstchip.fc.addressing",
+    "controllers.firstchip.fc.anchor",
+    "controllers.firstchip.fc.bch",
+    "controllers.firstchip.fc.binding",
+    "controllers.firstchip.fc.constants",
+    "controllers.firstchip.fc.disk_facts",
+    "controllers.firstchip.fc.dump_source",
+    "controllers.firstchip.fc.fc3379_ftl",
+    "controllers.firstchip.fc.ftl",
+    "controllers.firstchip.fc.gui_actions",
+    "controllers.firstchip.fc.layout",
+    "controllers.firstchip.fc.layout_search",
+    "controllers.firstchip.fc.lazy_numpy",
+    "controllers.firstchip.fc.lfsr",
+    "controllers.firstchip.fc.lines",
+    "controllers.firstchip.fc.mapbuild",
+    "controllers.firstchip.fc.nandshape",
+    "controllers.firstchip.fc.pagefmt",
+    "controllers.firstchip.fc.passport_reader",
+    "controllers.firstchip.fc.plugin",
+    "controllers.firstchip.fc.power_restart",
+    "controllers.firstchip.fc.prep_cache",
+    "controllers.firstchip.fc.prepare",
+    "controllers.firstchip.fc.protocol",
+    "controllers.firstchip.fc.rawio",
+    "controllers.firstchip.fc.reader",
+    "controllers.firstchip.fc.scan_cache",
+    "controllers.firstchip.fc.scrambler_search",
+    "controllers.firstchip.fc.scrambler_tables_learn",
+    "controllers.firstchip.fc.service",
+    "controllers.firstchip.fc.source",
+    "controllers.firstchip.fc.u3_cache4k",
+    "controllers.firstchip.fc.u3_classpass",
+    "controllers.firstchip.fc.u3_ladder",
+    "controllers.firstchip.fc.u3_levels",
+    "controllers.firstchip.fc.u3_prepare",
+    "controllers.firstchip.fc.u3_reader",
+    "controllers.firstchip.fc.u3_scan",
+    "controllers.firstchip.fc.u3_service",
+    "controllers.firstchip.fc.u3_source",
+    "controllers.firstchip.fc.u3_transport",
+    "controllers.firstchip.fc.word_cache"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-24T00:39:16+05:00",
+   "min_build": 253,
+   "python_tag": "cp313-win_amd64",
+   "note": "Флешки FirstChip: флешка, которая сразу встала в служебный режим (не определяется как диск), теперь опознаётся и проходит подготовку; имя папки берётся из самой флешки. Исправлена ошибка транслятора FC2279: часть страниц (в том числе в таблице FAT) читалась со сдвигом. Транслятор после обновления построится заново (со снимком из профиля — около минуты). Образ FC2279, начатый на прежнем модуле, лучше снять заново в новую папку.",
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -39861,6 +39924,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-23T23:05:02+05:00",
- "sig": "2ffbd95c76f603f2e79ff076be11d7e860cdbe4f63cd8f9e5dfc66e4f03e1f5180789dd8330fbc15b00aa09e41501708d88655f690c9ffc8949444ce52207e3f7a6fd9190a10a2a393b49ed0e214d66cdda640a37680371dbd07ff476c51b1624875f7845f10dc22c3f60a90e8173800fafad7c9221d68b23c44f6efefd32847552a38c7a6cf013729b704682d97dd493153732bce55df5a56e19a6e4646a475622cb73182880705093a7b48654dcaa890ea70f29d4d2e49a49ba76adb241af735c5b0940b2d2bbfcc18c19788920f0900854dae04c3e2515f17226d4eac49a7077b6b2d687da54cba031ea2f40a234cb02531d0936c50bf5e31b73e17df296af2ab2454edd5f88454aaca3176aee8d0eb1cc86cd0db7006e2bef36de51cffd68c936eb1ac81f590210ca4a74d49120ef83c3f4428383f4c97d70c2a9390bdb57e9b3c335728f8ca65cc734cc9dbfde61b1debd15996b242d13092e17cec817762e3aa1df7b5a3e44efe2565434ac222f7123f97c94f62046944e7e305990f69"
+ "issued": "2026-12-24T00:39:53+05:00",
+ "sig": "055aeea78f0318091b5417b009d3d41aaf471249a1e92135c21127b689fe340e23ea4764de3ea9f6ddfacc8d80b415e1f49ae3902232b92b5118853dcf95f6326cbc20643f6f1bf7120d5a7a1c060ebdb6c0430803bfe8de153d81ba11c54c1b37a21642c32332b284f58759d9ddfc25372a4d7657b60c5e469140a1ab227ae8c4dcaed2144bb923de48873089769fc1dafdb47a3057a5faeda0d5fe4c51a902dd929cfc2b7b2d274de0f238afdd3e0b22daa2aca9c73b877ef4cc11f71e2b737c2f30ee1adb5366b11d199f6ebc5d9514c1e076c7b7b0387925848f2d5d75a819ee06d5a9b44ed8657a2e505ff14cf62bf67d6b3620d742867eb3d984bce7c2434278f05d18ca745b78b418f4935e16819c8c57b2914d57c5f31d51dd8811770a4a91478a8c415de085118529b3b3eadce459a1e12afde544842a0bce475e509cc133e46c8a88792d538ef1a994675a09958d3f619f5917a5ec81b0996a207f6523ec490572b3d046d2ecc943921e87c388330a3d1590896c96448e2a5cf998"
 }
