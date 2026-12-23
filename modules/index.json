@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 671,
+ "serial": 672,
  "modules": [
   {
    "family": "smi_nvme",
@@ -39863,6 +39863,41 @@
    "min_version": "2.3.003",
    "note": "Флешка FirstChip, которая сразу встала в служебный режим и не видна как диск, теперь опознаётся в списке устройств.",
    "min_api": 2
+  },
+  {
+   "family": "hardware",
+   "version": 3,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/hardware-3.ssdmod",
+   "size": 158524,
+   "sha256": "92d4f203943c1401e84f87eb5cd29355d690fea2cc7f7bec5fbd4d5aa53a2d59",
+   "modules": [
+    "ssd_tool.power.base",
+    "ssd_tool.power.bench",
+    "ssd_tool.power.controls",
+    "ssd_tool.power.cycle",
+    "ssd_tool.power.disk_mode",
+    "ssd_tool.power.hardware",
+    "ssd_tool.power.pc3000",
+    "ssd_tool.power.presence",
+    "ssd_tool.power.relays",
+    "ssd_tool.power.serial_cmd",
+    "ssd_tool.power.session",
+    "ssd_tool.power.window_keys",
+    "ssd_tool.switchbox.backends",
+    "ssd_tool.switchbox.liveness",
+    "ssd_tool.switchbox.model",
+    "ssd_tool.switchbox.serial_box",
+    "ssd_tool.switchbox.um25c"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-24T00:44:25+05:00",
+   "min_build": 253,
+   "note": "Питание: если подключено несколько розеток RODOS, каждая показывается своей строкой с именем из «Оборудования» и переключается только по своей записи; розетка без указанного разъёма не переключается.",
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -39951,6 +39986,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-24T00:42:36+05:00",
- "sig": "7ef325c67506e289da91f743f7bca98050bc396819696fad304e3f80b221c92e337fbcc733bf5f9ab3cf1f25f745df43b63ae2cf28220ec2d0d7c0e2e75bf715a119ddce11746edd3bd33dce8a332323d0f8e2f872752b82ce68d81740a2988c88a41765bb1a83784b82c673d9826587c686a8c5bd6423780b2a5b8d55088651b668187b46cab4ee8f1b98e0adea68cc446be59dfc24c11f40e122e095b49c1fc1c5f1f8d6cabc02344a39c1aab8b89ad051a562498c0e46ff5ac2d9786aff127589cdd335b43501670d4355046148e1014906e4dddf73f59e29508dc9b9d9e26a6a1c3a26c09933aecb9fa3ce12459d12a613858fba30d7759b04f61b6de3967562472b3cd6b989284bdaa7e642ec0bfc18fd3a64e1adc1875da932f57c7b2c531176610c7f22809aed04577f04b2cabda0fa10651c3a7b3853311c531add7c68405eacd1c2861d2ca585b66dd01627959c359b12d4a8c6fd6761cc027f9923f75ed087aa43c9fb4edebc2cb4ffe4cdbd19d1d09b3793dc970867a29ecfb85d"
+ "issued": "2026-12-24T00:44:55+05:00",
+ "sig": "189d27be3f4750849f8bcd8dadc8bc2846aab3839162dda56768271967f83cb54faf7f67cdab4bd3200541ba63d691dc0855b8e3a5022ac370e91c59c3dbef0370e900358149ee5851e9eedf52e2a685188c71dc26116fa838d89527138f12e4c9d8882784072a16c8884bc2fd02d264fa5ed7eff25e1cee06291ec11fe7434a0be0d49604e500d45e96626e4b6669a398aaa71cbf4fd9e92a87c19f0408677404d36f004a4e2db7ae9134345c8a7cb6b52e2485e74a245750af4338bd97b912c091345058c5755869f90b9dc00f1431bba8e721167148a07fe292950906902295c58923320d94fe88f7be31df98037a7779484b0163f4d9e9c2ce27c43ab32939a45a5c068ec0c9e58c3dc8e94c15ebabda9c034d0c795c4f732da9b268025653540f6f594f493b4ed4cb89113f2c8b3cdc82dbb842fe2a8875897348cd03fb365fcec81900ef6dc8c9d5c859104ce059d4b4835b25987e9adc10d4e410115e31c5623a11d7dfc440ffbdd3212676f9300be28e591efd2875d6ed3ef6e9be95"
 }
