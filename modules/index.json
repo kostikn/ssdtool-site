@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 659,
+ "serial": 660,
  "modules": [
   {
    "family": "smi_nvme",
@@ -38815,6 +38815,40 @@
    "min_build": 253,
    "note": "Перечитывание: секторы с ошибкой ECC читаются с диска на каждом повторном проходе, сколько проходов задано. Секторы с чужой меткой (ошибка транслятора) повторно не читаются — их вернёт новый транслятор; в итоге и в сводке они считаются отдельно от ошибок ECC. Разбор файловых систем: пункт «Открыть» в меню файла и двойной щелчок — файл открывается программой Windows (та же лицензия, что у сохранения); исполняемые файлы и ярлыки не запускаются, а показываются в проводнике.",
    "min_api": 2
+  },
+  {
+   "family": "ui_fs",
+   "version": 7,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_fs-7.ssdmod",
+   "size": 318363,
+   "sha256": "6d6ab65fac65a5a1ea2210813a61e86f0eeaa59d786b43c84e5b6aa724229571",
+   "modules": [
+    "ssd_tool.gui.client_view_dialog",
+    "ssd_tool.gui.fat_tables_dialog",
+    "ssd_tool.gui.filesystem_browser",
+    "ssd_tool.gui.filesystem_source",
+    "ssd_tool.gui.fs_panel",
+    "ssd_tool.gui.open_file",
+    "ssd_tool.gui.paged_catalogue",
+    "ssd_tool.gui.save_queue",
+    "ssd_tool.gui.zip_preview"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-23T20:00:46+05:00",
+   "min_build": 254,
+   "min_version": "2.3.001",
+   "note": "Перечитывание: секторы с ошибкой ECC читаются с диска на каждом повторном проходе, сколько проходов задано. Секторы с чужой меткой (ошибка транслятора) повторно не читаются — их вернёт новый транслятор; в итоге и в сводке они считаются отдельно от ошибок ECC. Разбор файловых систем: пункт «Открыть» в меню файла и двойной щелчок — файл открывается программой Windows (та же лицензия, что у сохранения); исполняемые файлы и ярлыки не запускаются, а показываются в проводнике.",
+   "min_api": 2,
+   "requires": {
+    "client_view": 1,
+    "fs": 9,
+    "imaging": 27,
+    "ui_base": 6
+   }
   }
  ],
  "revoked": [
@@ -38903,6 +38937,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-23T19:59:47+05:00",
- "sig": "0ddc39fb2656e134274a318bcd423691e08165bfc79613c6e9f685628e998127b7c06ccaf6cd44ce70e1b3d34ed70d9a8ba6287bea127adf457169a70c6fe4d9ebae6463d02a05cf901c3c4568e64d711553c8dc3b95fe21399293388bf759e01dd829fbd1ba415f1e81fac7d1b2e580a2d1df656a9c963a14d45beaad24b247e1824f12b3bccb58c02cce5e33d21fc738063a2d2a348ea6494e0c81cab8a595157ae50181cd0132b08dbadf088518aa0e9ead453b4c9f27da0d485e54086593dcc3df5c39b7a858bb453623339e6b847be414dceaf8e566712d0097fd6806de324362def22fd80b2165c63c3030115813124a6df7a0b7beff22b5021d281fa4a4894fa3798b5a66794876c706f91ef81a9cf70d2597311a57ff947e3a32da5d5ee11d32102898dada6509c1edc9d9bea1ff478c0801ebe667ca31907db49bd930be8a1a19a2c6a23aeceb92d1ad79a0e76efd6d995ef71083912986584275461b058060621e276384590326dd688766de58daf8003b248f155844401b4c8b1d"
+ "issued": "2026-12-23T20:01:31+05:00",
+ "sig": "75dda46957a330e0df8fee459a8ddd05a29ed6cf6ebec5fda86a83cfb4597d00045b9fe4add644a3d8fac34d4b3cabdccd19966739c938d460b2bcb5af4725787f62eb56a790892fb59d677686c5b288ac5f39cf117b8b49e2106e3c1b34445aa22544b0f6723d7b9b37e12c1b4ac7ef5d8c3eac4b0d33666b2a36b84478feb9ba5847e5101101c421816dfbc9920a41eb722134233f5db38a18eb2b604c5dfa0ef4e73fbe9b565188e6c5de3150c511526b6fff1044fc6d507621764c487d98ff10be5a515b382c1280bfea1cba4d94d853467bc0ca2ba4b663cb1a4a5e8178c90e0637567c23681590d960d7aa1ce471db17d9002049cdafb868357aef306038c01e4244c4100b5d412c1c4acaa3d3baf9f1af800ca752c5aee34a600cd12014dad01598b1daedf6ec85c882263e865de83add891695c51ed0f46e2e4ff7ea77e1f9488a8d618933c98860591bc457bcb282a0b5a2e55b397036fe5d47f53ff40772b8484d2b4ed168ad0a3beedaeed004a7bab6b7f04e7c7a6678912474ed"
 }
