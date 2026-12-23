@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 622,
+ "serial": 623,
  "modules": [
   {
    "family": "smi_nvme",
@@ -36023,6 +36023,97 @@
    "replaces": [
     "maxio"
    ]
+  },
+  {
+   "family": "realtek_nvme",
+   "version": 31,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/realtek_nvme-31.ssdmod",
+   "size": 6437009,
+   "sha256": "896e22db6e9473fb05a2c44c940a34c6288d67521ebdb8f1b90e986d41a161d7",
+   "modules": [
+    "controllers.realtek._shared.mips32",
+    "controllers.realtek._shared.nand_support_list",
+    "controllers.realtek._shared.ram_patches",
+    "controllers.realtek.rts5732dl",
+    "controllers.realtek.rts5732dl.bars",
+    "controllers.realtek.rts5732dl.before_reinstall",
+    "controllers.realtek.rts5732dl.flash_id",
+    "controllers.realtek.rts5732dl.gui_actions",
+    "controllers.realtek.rts5732dl.launch",
+    "controllers.realtek.rts5732dl.mapbuild",
+    "controllers.realtek.rts5732dl.moment",
+    "controllers.realtek.rts5732dl.old_data",
+    "controllers.realtek.rts5732dl.passport",
+    "controllers.realtek.rts5732dl.plugin",
+    "controllers.realtek.rts5732dl.prepare",
+    "controllers.realtek.rts5732dl.ram_start",
+    "controllers.realtek.rts5732dl.refine",
+    "controllers.realtek.rts5732dl.rom_reader",
+    "controllers.realtek.rts5732dl.samsung_rr",
+    "controllers.realtek.rts5732dl.service",
+    "controllers.realtek.rts5732dl.source",
+    "controllers.realtek.rts5732dl.translator",
+    "controllers.realtek.rts5766dl",
+    "controllers.realtek.rts5766dl.cloud_patches",
+    "controllers.realtek.rts5766dl.detect",
+    "controllers.realtek.rts5766dl.double_read",
+    "controllers.realtek.rts5766dl.flash_id",
+    "controllers.realtek.rts5766dl.gui_actions",
+    "controllers.realtek.rts5766dl.jmicron",
+    "controllers.realtek.rts5766dl.nvme_identity",
+    "controllers.realtek.rts5766dl.operations",
+    "controllers.realtek.rts5766dl.own_fill",
+    "controllers.realtek.rts5766dl.passport",
+    "controllers.realtek.rts5766dl.plugin",
+    "controllers.realtek.rts5766dl.protocol",
+    "controllers.realtek.rts5766dl.ram_button",
+    "controllers.realtek.rts5766dl.ram_start",
+    "controllers.realtek.rts5766dl.rom_nand",
+    "controllers.realtek.rts5766dl.session",
+    "controllers.realtek.rts5766dl.translation",
+    "controllers.realtek.rts5766dl.translation.catalog",
+    "controllers.realtek.rts5766dl.translation.format",
+    "controllers.realtek.rts5766dl.translation.gather",
+    "controllers.realtek.rts5766dl.translation.h3v7_levels",
+    "controllers.realtek.rts5766dl.translation.hold",
+    "controllers.realtek.rts5766dl.translation.image_prepare",
+    "controllers.realtek.rts5766dl.translation.image_rom",
+    "controllers.realtek.rts5766dl.translation.image_source",
+    "controllers.realtek.rts5766dl.translation.leafstore",
+    "controllers.realtek.rts5766dl.translation.level_layer",
+    "controllers.realtek.rts5766dl.translation.named",
+    "controllers.realtek.rts5766dl.translation.present",
+    "controllers.realtek.rts5766dl.translation.profile",
+    "controllers.realtek.rts5766dl.translation.proof",
+    "controllers.realtek.rts5766dl.translation.reasons",
+    "controllers.realtek.rts5766dl.translation.rom_link",
+    "controllers.realtek.rts5766dl.translation.rom_queues",
+    "controllers.realtek.rts5766dl.translation.rom_reader",
+    "controllers.realtek.rts5766dl.translation.rom_reasons",
+    "controllers.realtek.rts5766dl.translation.rom_source",
+    "controllers.realtek.rts5766dl.translation.samsung_levels",
+    "controllers.realtek.rts5766dl.translation.shared",
+    "controllers.realtek.rts5766dl.translation.snapshot",
+    "controllers.realtek.rts5766dl.translation.tails",
+    "controllers.realtek.rts5766dl.translation.translator",
+    "controllers.realtek.rts5766dl.wtr_bypass"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-23T09:50:44+05:00",
+   "min_build": 253,
+   "python_tag": "cp313-win_amd64",
+   "note": "RTS5766DL: места карты, на которые ссылаются два адреса, определяются заранее; страница читается один раз, чужому адресу — отказ сразу, без перестановки порогов. Копия быстрее уходит с таких участков; прочитанное не меняется.",
+   "min_api": 2,
+   "requires": {
+    "realtek_base": 1
+   },
+   "replaces": [
+    "realtek"
+   ]
   }
  ],
  "revoked": [
@@ -36111,6 +36202,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-23T09:46:24+05:00",
- "sig": "7cd5112484f3a6005bd506131df40674c1346f5ebeb009662b63fc281707a4d1966f26358a94a90d2f2f9105f162f5ce58200accb6f9f493c4b167fcfd7f12fb681bbed5904765b82f3764e8b561931eb17822005c7f393f2b0139179aeacfcafce84fe9956d6c1ad234b019f66cb3346c6c5c64db0a2d8c660ffdedfb0f36302d7d9643f4066a13a1cff936dfc397e1e02f5b2a05947d79c5777deaa2045576474070f43e0d8c17fcb3a3e3380bed1f7499b285e2b78ab95987eb14cc8bf7e29d1ee89808f14c7b3f91d551f5edd3e249124de1c053cbc598a57d5d05db3fe5b4b9bb4a315a935c61540f4b94863edcc18bf29d25313b0c591ba694959a0e8cbec7ac5a29e1154fb2c1c8f8a92bc6e6c568689835c7c7b171ec981ccbd280128209dfcb276c5992f3214efe20b1ff40cd9aaa7f27bf8046c4b8231748c8b19760c57e1cec67bd92be0a01c14de35c86b62832ef94b18464d7c3bd92254c598134a30b46a9aef4c15a1589d39f4078007cd7f2082e07ae908527a76eb0e87dbe"
+ "issued": "2026-12-23T09:51:53+05:00",
+ "sig": "3ecc191df91f11a10856e3fbdf1f0f99eaabe1d4d4713824aa68a84098d702047b0440b50450a0faab389a2cf4d3bdd56e87f6345adc3237486d2314d4f75902a721ec5dfa95d77a2e07bb5850cfdd7d5b0017fef77700aa499e6652d255b9454b8e25dcb4cc985f6e6180bb2ad5c888ea3bfd89c1f6134cd5c7feacd089f557c7beb3949ad70bde4b4ab0c2d13ff623f6bf84a988ba2adbc13af10a896727bf4d1ef59377ba58e452a31210bcb96a80d2743475bc9364f631c18f7744b6b81082c819eae7edbdce9c9a9d20d96911490c38bd1085e3cb69a614e0166ec5f09246e04a8ef12d8ccfd9218160737c6ede2845c32db5494eb919d98e7051f5122e6d3dd073d765f682c224629fccb16692f41b6fb1046644a2132989a893caa4fdc099d89edda9a28202892c0f95d60d751b3c02d1eb51707f6ba419cdd0332cdc39798fb0f4c66d72c979da7ff35a7878b9eacef72160cac1bc1e27024742de98e7d967ad1f012ab4dcb6bea40b0e4390a816ea6e1a48fbab7e66dccd62f74163"
 }
