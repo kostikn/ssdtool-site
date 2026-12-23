@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 634,
+ "serial": 635,
  "modules": [
   {
    "family": "smi_nvme",
@@ -36952,6 +36952,97 @@
    "requires": {
     "realtek_sata": 1
    }
+  },
+  {
+   "family": "realtek_nvme",
+   "version": 32,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/realtek_nvme-32.ssdmod",
+   "size": 6454760,
+   "sha256": "a0c12167d6de297f83885c1ab491aacfc08b2122bb39b64ab2e7284887b89213",
+   "modules": [
+    "controllers.realtek._shared.mips32",
+    "controllers.realtek._shared.nand_support_list",
+    "controllers.realtek._shared.ram_patches",
+    "controllers.realtek.rts5732dl",
+    "controllers.realtek.rts5732dl.bars",
+    "controllers.realtek.rts5732dl.before_reinstall",
+    "controllers.realtek.rts5732dl.flash_id",
+    "controllers.realtek.rts5732dl.gui_actions",
+    "controllers.realtek.rts5732dl.launch",
+    "controllers.realtek.rts5732dl.mapbuild",
+    "controllers.realtek.rts5732dl.moment",
+    "controllers.realtek.rts5732dl.old_data",
+    "controllers.realtek.rts5732dl.passport",
+    "controllers.realtek.rts5732dl.plugin",
+    "controllers.realtek.rts5732dl.prepare",
+    "controllers.realtek.rts5732dl.ram_start",
+    "controllers.realtek.rts5732dl.refine",
+    "controllers.realtek.rts5732dl.rom_reader",
+    "controllers.realtek.rts5732dl.samsung_rr",
+    "controllers.realtek.rts5732dl.service",
+    "controllers.realtek.rts5732dl.source",
+    "controllers.realtek.rts5732dl.translator",
+    "controllers.realtek.rts5766dl",
+    "controllers.realtek.rts5766dl.cloud_patches",
+    "controllers.realtek.rts5766dl.detect",
+    "controllers.realtek.rts5766dl.double_read",
+    "controllers.realtek.rts5766dl.flash_id",
+    "controllers.realtek.rts5766dl.gui_actions",
+    "controllers.realtek.rts5766dl.jmicron",
+    "controllers.realtek.rts5766dl.nvme_identity",
+    "controllers.realtek.rts5766dl.operations",
+    "controllers.realtek.rts5766dl.own_fill",
+    "controllers.realtek.rts5766dl.passport",
+    "controllers.realtek.rts5766dl.plugin",
+    "controllers.realtek.rts5766dl.protocol",
+    "controllers.realtek.rts5766dl.ram_button",
+    "controllers.realtek.rts5766dl.ram_start",
+    "controllers.realtek.rts5766dl.rom_nand",
+    "controllers.realtek.rts5766dl.session",
+    "controllers.realtek.rts5766dl.translation",
+    "controllers.realtek.rts5766dl.translation.catalog",
+    "controllers.realtek.rts5766dl.translation.format",
+    "controllers.realtek.rts5766dl.translation.gather",
+    "controllers.realtek.rts5766dl.translation.h3v7_levels",
+    "controllers.realtek.rts5766dl.translation.hold",
+    "controllers.realtek.rts5766dl.translation.image_prepare",
+    "controllers.realtek.rts5766dl.translation.image_rom",
+    "controllers.realtek.rts5766dl.translation.image_source",
+    "controllers.realtek.rts5766dl.translation.leafstore",
+    "controllers.realtek.rts5766dl.translation.level_layer",
+    "controllers.realtek.rts5766dl.translation.named",
+    "controllers.realtek.rts5766dl.translation.present",
+    "controllers.realtek.rts5766dl.translation.profile",
+    "controllers.realtek.rts5766dl.translation.proof",
+    "controllers.realtek.rts5766dl.translation.reasons",
+    "controllers.realtek.rts5766dl.translation.rom_link",
+    "controllers.realtek.rts5766dl.translation.rom_queues",
+    "controllers.realtek.rts5766dl.translation.rom_reader",
+    "controllers.realtek.rts5766dl.translation.rom_reasons",
+    "controllers.realtek.rts5766dl.translation.rom_source",
+    "controllers.realtek.rts5766dl.translation.samsung_levels",
+    "controllers.realtek.rts5766dl.translation.shared",
+    "controllers.realtek.rts5766dl.translation.snapshot",
+    "controllers.realtek.rts5766dl.translation.tails",
+    "controllers.realtek.rts5766dl.translation.translator",
+    "controllers.realtek.rts5766dl.wtr_bypass"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-23T11:39:54+05:00",
+   "min_build": 253,
+   "python_tag": "cp313-win_amd64",
+   "note": "RTS5766DL: «Взять готовый транслятор» открывает окно образа сразу — подсчёт общих мест карты идёт в фоне, код прошивки читается только до таблицы порогов. Раньше до окна проходило несколько минут.",
+   "min_api": 2,
+   "requires": {
+    "realtek_base": 1
+   },
+   "replaces": [
+    "realtek"
+   ]
   }
  ],
  "revoked": [
@@ -37040,6 +37131,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-23T11:28:53+05:00",
- "sig": "98f9f3cf97a7d16b67d847777f07eb4a9726cb1462f06a59ad28af91e013708381bf09fdfd7ed5496ac7e5be9baab0661b2f6ab57771cbbe9a8c791328c7bb8a69adefc58f4ca656641a0adbaf4800e362b078f3f07019ac1c6dc248f5612d9ea5a0ef8f7728682373e9795d53bf97e65778d2fbb05a6f9edfceed9519a9a30b15ddfdbf133e22c61bd80fd9aba8a2349b595a7bcc0fc63cc1ba8db18d705d162b97f695a3de6a6fa693709a96cb10b71db669038c08dad84812d6e56cbb5a6b7ccd1baa306a247ad6dde5e32bcd1ad8dc196310de8c566eaf7f6c380d90f9f70b5f636543a87183af1eac5fb5487745dbeb26900083737572e392e9e515a285da859f9abdc7e13566ceae1f6d40e2ef030d9b8c25774eed4fbfda4b7317b801bce8e8a1ec2f6d3407b58ebcabb873f39b51954f9b0a789778bdbbe621097804650e6615ea552fcc6c5c6e034c74503500cafa8c524f80a4d04a16626af3f4f23c49999e59167dd74cd772c180193eefbca457340003243e99b909410310f191"
+ "issued": "2026-12-23T11:40:49+05:00",
+ "sig": "1de248b4f33ba12849e5a996222a729bde58c05831385b78d66a516f86f89cea62de1b626324a995d881c613ea8cb091937ac117327bfa1017bcb7a54428e383a79ea2f78faf74619d2e79cfc80546f7984b60e3458398e1046a99698e8e05d885837a3278fa5b20040c7b3c5c7543b6940d6d6646306eb83fea8ee13e7d04357dca10b7e47af6d672e046090bb80e7dbbb5f958ab97643a6f8d2538cfff595740eb977f5c04636d5077d278281c047ae451d6c643cf53f4473b9daee0c8f9282bbe7f0bc5bc5c7b4b0a0b4d5f7c0dc42c47c115147a04a3ee246bd25deb8e6f88558b1a087ac1c052b67987fc1c6bd44849e54594b3c58b3d90c76c3b3878e5375bcd677f273bd6ac8142f6de0aaf61b42d4508a1abeb8060b9bf54389738f2a9aad0884efc3ba5abf744b9dcd7efafd89a4cb4df2d0e59aa8861717b72d4c1c48baba04e0c02dbf13a1670ae123fe495fb4423f161d4b4bf2be774047003f9b38f7610fd8b2d65892c419ae658afe09e5084c145543fdcdde535f5260171b5"
 }
