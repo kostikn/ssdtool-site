@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 662,
+ "serial": 663,
  "modules": [
   {
    "family": "smi_nvme",
@@ -39022,6 +39022,40 @@
    "min_build": 253,
    "note": "Разбор файловых систем, exFAT и FAT32 с большим кластером (диски от 1–2 ТБ): каталоги показываются, даже если часть секторов каталога или таблицы FAT не прочитана — теряются только непрочитанные куски, а не весь раздел; «Сканировать» работает при неполной таблице FAT; файлы с кластером больше 1 МиБ копируются. Предупреждение о неполном каталоге показывается целиком.",
    "min_api": 2
+  },
+  {
+   "family": "ui_fs",
+   "version": 8,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_fs-8.ssdmod",
+   "size": 319095,
+   "sha256": "2b2de1fd929e4540837d726e911d31e70e41d053608b4981ae7606280de7a497",
+   "modules": [
+    "ssd_tool.gui.client_view_dialog",
+    "ssd_tool.gui.fat_tables_dialog",
+    "ssd_tool.gui.filesystem_browser",
+    "ssd_tool.gui.filesystem_source",
+    "ssd_tool.gui.fs_panel",
+    "ssd_tool.gui.open_file",
+    "ssd_tool.gui.paged_catalogue",
+    "ssd_tool.gui.save_queue",
+    "ssd_tool.gui.zip_preview"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-23T20:46:34+05:00",
+   "min_build": 254,
+   "min_version": "2.3.001",
+   "note": "Разбор файловых систем, exFAT и FAT32 с большим кластером (диски от 1–2 ТБ): каталоги показываются, даже если часть секторов каталога или таблицы FAT не прочитана — теряются только непрочитанные куски, а не весь раздел; «Сканировать» работает при неполной таблице FAT; файлы с кластером больше 1 МиБ копируются. Предупреждение о неполном каталоге показывается целиком.",
+   "min_api": 2,
+   "requires": {
+    "client_view": 1,
+    "fs": 10,
+    "imaging": 27,
+    "ui_base": 6
+   }
   }
  ],
  "revoked": [
@@ -39110,6 +39144,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-23T20:45:17+05:00",
- "sig": "18b1fea26eed1f22b3ac41af261dcb4786d67b07fa8b04c6955daddd77362327e05b8419e4eae3a9af1319e384d2c7753a4438d452aef333ed64f323abc0a6a839242604185cab5f7e36b508829842f628200a3f926e6fa3ac2d530e73ef9a7da7313ccb31dfea8ea81877c08aafb5558038a94956a21421573e94c1d479477acbc0e4bb677abc198de178aaa736e81cf533d9dfda18985eca7c53f0866b1a29853106bfa47ebf05b79fdc03405e0329a88dfb0aea458f2cf036b395d9ea0ce4abcd7590608c858f5adfc5e389e4d7242af00f258252c2bdaa40b05c4059e0e3255d3b4a6bf514e0dab234ecd4c5cfa812eda90763f7625aeadb3b3fbcb9b920ddd5e201041d3f780d64d6e925f8ff4f84041f9c4a3a89c5222572d4773a94fc19d136f72f7f4442b60b37ee0ce9dbef5b770cb627746737699e8efc9745f8ef465f222f2945e0946e59a81faed3818795b1fa782177438c3e6fcf98398cdfabe91d4749d6050b854e7735e27bab99ce6656eda274a3dfdecb45f961931eddcc"
+ "issued": "2026-12-23T20:47:08+05:00",
+ "sig": "7958b40198f4fa74e1c805b0cf1a29b6f61a63e9d3dbc6339f2efd5b573300db0ac062f38ac09c22540ab4895f19ba61000f9ab93ce47c6df6757b93cfa381259441e5e014cc2f412a3ffc9c6df432decb9c1bb89da045a0df7f944a3c3980ebd2ffa67889fefcad69655b8fb6667f91070eef6a45843f2f5b8faac92eafb22e34d37a74ab0f80d8f6c2c6c0438d9c923f1d2c951f537668a1abcca864ba54a04f9a529a748a2052887ec802276293eb3f208a7fbab585b2ef9747b876ce52fd59aa76123e1aa4d2e6bd8996debcffaa96a5f0dd2eed50e5370e0feac62a66d2b0e6a6bcd9207a0ca9bb17d5f75c09eea0f6df26467f297e25b96bb106be6ae21e3dcc4f2d78cece534e2829fa4940cfac3b327db6ccfbce77a720564d5f249f9d00efa59322d5d582fb89170278e83e4257cb560588a9940a75a883288e8fa3b81f44434e1167ff6f0726840c239c2186b3763a7355bb422bf55c5ad365734e048230b09c7d1fe083a18c555c2821b71bf2845e164ab0a5487950b15dfa016c"
 }
