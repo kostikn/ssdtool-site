@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 652,
+ "serial": 653,
  "modules": [
   {
    "family": "smi_nvme",
@@ -38190,6 +38190,45 @@
     "imaging": 26,
     "ui_base": 6
    }
+  },
+  {
+   "family": "ui_main",
+   "version": 5,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_main-5.ssdmod",
+   "size": 285418,
+   "sha256": "bfe56757376f156277526c3e636af737a1fef6527cb12f483f487dc292a6b5d7",
+   "modules": [
+    "ssd_tool.gui.app",
+    "ssd_tool.gui.code_window",
+    "ssd_tool.gui.consent_dialog",
+    "ssd_tool.gui.device_watch",
+    "ssd_tool.gui.files_dvr_host",
+    "ssd_tool.gui.files_tab",
+    "ssd_tool.gui.nand_window",
+    "ssd_tool.gui.point_chart",
+    "ssd_tool.gui.point_window",
+    "ssd_tool.gui.restart_when_free",
+    "ssd_tool.gui.rollback_window",
+    "ssd_tool.gui.side_tabs",
+    "ssd_tool.gui.support_journal",
+    "ssd_tool.gui.support_panel",
+    "ssd_tool.gui.terminal_panel",
+    "ssd_tool.gui.usbdk_dialog"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-23T16:32:59+05:00",
+   "min_build": 254,
+   "min_version": "2.3.008",
+   "note": "Сохранение файлов: второе сохранение встаёт в очередь, а не идёт параллельно; кнопка «Пауза»; показывается оставшееся время. При повторном сохранении в ту же папку уже сохранённые файлы не пишутся заново и не плодят копии «(2)»: файл сверяется с образом, совпал — пропускается, недописанный — перезаписывается. В отчёте видно, сколько файлов пропущено. При закрытии программы во время сохранения — вопрос.",
+   "min_api": 2,
+   "requires": {
+    "translators": 1,
+    "ui_base": 6
+   }
   }
  ],
  "revoked": [
@@ -38278,6 +38317,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-23T16:31:25+05:00",
- "sig": "8d17939e0b2e4d3d973475886029bf78512beb773951ca3a20ae9348348ad2c0ce441f03948f615050424daaa9eb108ef5116f4c6d4b1bd4e4d679f696b14179299476c24ea1e74192acb8438643730c853267062d4d7ca5d3884b537fe88e5851d9c554be646c1d996e46ec0fef772b7f4df61d10a180b6342b8df66323c68d4747e85e7cdb3fe37ef422f7f0bc2f37fc3d06809b81f9f74a238dad216635674e7b64680218d35b8e345aebd49c9fbb6e9f4c2f2b0ffca325d000884e76a7798c070358c36e2f5eee89ddf178f174e6a42a98ab4f345a61567cb2b622e2d02c599e78ff96decdb4aaf593e07573dd20810556e86c90cfdf8227ca55d7565938408ebe0e668d8de22efba50e4dca7aa09074a5cd592e90ec7bc0b3218c70faf97726d4fa1d5401054ad7364747ffce1c8857ec860f2486729a4491c0b33e7dad34b41345ee80f816ab01047d9ed4d4a1bcc0d6e7af34fae33b84afc2feea4d9475476d5ee55e5c7b27612a5713dbcaafbe324d3c626733a9d8f2376802a451be"
+ "issued": "2026-12-23T16:42:09+05:00",
+ "sig": "8d3b8dcb85256cac83283f2c1d4bf7c885af08d52b1d23f84a23f24c2e1f4612ee0a960fd7579d096c3de15c138e8a89d8ee3669d1652bba836a44329a3791cab232890042ced64fa3a0b3a3cb7890e0bc53cde412525e924e283dea1ce66051d367d7f0d28d72b5c086598ea3012657035f6b4463867d3be06cbd883dfe69776914a8d3cfa3c3c635a2e10c5a332b2f477169de7c63276baca53bac717067c26b1c52643ff8e0caf0384a67906fa9434647d517f764a378d4b52d5617182bbc50ed329b33deaa3af74a5d968ec37a3a783694b9f8180aecdb0e33bea3bb1200bf24842ba6fdd70d0bd47896daa9015d4c942a845554a7d362e7f5ad5c8a11c31497785dc671673428128aa6ad1806215944c102cc8eee1406de50d296cee4b620090249837d2050ebf7864d1a05f39f0a68fdbe20c3b356e94fb353ec63146dbdab4deb6f6031e6f74c60ceb7ba733ac39e67195b2ebb52d6cd48a28c9709f237030bfc21483d3ec166d34b1dc50d14726cc5e784eaeb3052ca4e35a3606414"
 }
