@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 657,
+ "serial": 658,
  "modules": [
   {
    "family": "smi_nvme",
@@ -38709,6 +38709,32 @@
    "requires": {
     "fs": 8
    }
+  },
+  {
+   "family": "ui_imaging",
+   "version": 18,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_imaging-18.ssdmod",
+   "size": 285333,
+   "sha256": "a3c282b963a02315f48ec75eafabdc66d30728ef6cf2b5ddc116c3bb23f0f0d1",
+   "modules": [
+    "ssd_tool.gui.identify_partition",
+    "ssd_tool.gui.image_map",
+    "ssd_tool.gui.imaging_window",
+    "ssd_tool.gui.metadata_map_window",
+    "ssd_tool.gui.range_editor"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-23T19:56:43+05:00",
+   "min_build": 251,
+   "note": "Перечитывание: секторы с ошибкой ECC читаются с диска на каждом повторном проходе, сколько проходов задано. Секторы с чужой меткой (ошибка транслятора) повторно не читаются — их вернёт новый транслятор; в итоге и в сводке они считаются отдельно от ошибок ECC. Разбор файловых систем: пункт «Открыть» в меню файла и двойной щелчок — файл открывается программой Windows (та же лицензия, что у сохранения); исполняемые файлы и ярлыки не запускаются, а показываются в проводнике.",
+   "min_api": 2,
+   "requires": {
+    "imaging": 27
+   }
   }
  ],
  "revoked": [
@@ -38797,6 +38823,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-23T19:55:39+05:00",
- "sig": "822600120ecb85fa790b8af063650d8f03a574bc813e626bab729a086e61522efcd31283f5f27c79547212567dba3c65361b099054ffbb186eb23198e7266a5414635730631cc578ff11a1c542f698d5af81c850ed11959a16b9d72256ec1836e22c72bf39e929f3cfe9f514d7599d0fb12255d8760802b22e0c7a1d7ef788121e37d1c95402f2d6d1126991c08dcc88974a321bad921422fb712aee648b984d429877d1c57ad5c5b7dfad2f3e4521c0b54259ac0f6c6318d0e5b315269e266c920bcc4ed21a1025e268451e44124754b93c318cdda4b2773c4a8ba77d5e909cf91929fa1f5dd01f2c8dda0e78267ad70438fb652f270d1b73bfb3c69316dc2a1909b5d152691c8b6408f3a916d012746920da55bdac199ef2465296b4148ab62d85f15584eb6f10dba651fd808c2c051ab9ad6992547f97955e6746f9a79db10c405279f080393b5fea6bbcf0d7327c74fd1b547c7cd33e8e9c719576eacd0a603e6aa8b1701a888eaf73af97bf7fe1fa255f42c9791643de378b4f8a1050e0"
+ "issued": "2026-12-23T19:57:24+05:00",
+ "sig": "29f1885e7406ff8597b11f87598defd91f57757a0e77137bca54b23d8dcfe6f4b9f7a7ed99cacf709a336244dcc8930002ee784a469012d138e6064b46880ece3134d26a33ab9b8e4ded9b2d28958fd1412c3db510af8365fa8a821d4ed4aff197788dbf166aac2984143b42ec45132db83452aadcc1611279e3a99ef811da059e726aa718909293775ff64d31d7c9394392118e4b7aade60ba8fd089668b85ade7c6901f717392525c66e46c5915ec5aa2ead5fb17a3cdb5356e1cb5f1a4e6e7734793b6397cf2cf3e0715b2815b1397e53b57a0faf659bdcb6c96fe45ff1eb7b6b7ef82bbe014b488e0661b85eb1d1579e6bc67056970c9d73d86e2cdd88f0fef8adfe93c3fe5be90c5d55d09b5a7394a6ed06e26c92f89c94baafd3d5b3a8cdbfeb3ba1cfe12fd61f27597ce04f894ee91855175f2f47f3fe319fe6f6e2622e346f647e3a264a648255b7f58cc7242e39275499cc88f7055992a02b719db9b15128a113e5711e053d8d4b2b7d15e8f48cc19acde614a7710c3cff28152ecd"
 }
