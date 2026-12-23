@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 646,
+ "serial": 647,
  "modules": [
   {
    "family": "smi_nvme",
@@ -37849,6 +37849,35 @@
    "min_build": 253,
    "note": "Оборудование: один и тот же порт PC-3000 больше не копится в списке «Питание» несколькими пунктами; повторное «Добавить» говорит «уже в списке». Если прошлый выбор питания сейчас не отвечает, предлагается отвечающий пункт того же порта — со словами об этом.",
    "min_api": 2
+  },
+  {
+   "family": "ui_settings",
+   "version": 3,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_settings-3.ssdmod",
+   "size": 122218,
+   "sha256": "e15dc8d0a666eb9d9bf1706825d63125a4fe95f674bb98be2e0ca53d23876398",
+   "modules": [
+    "ssd_tool.gui.hardware_choice",
+    "ssd_tool.gui.hardware_tab",
+    "ssd_tool.gui.locations_panel",
+    "ssd_tool.gui.power_panel",
+    "ssd_tool.gui.settings_stories",
+    "ssd_tool.gui.settings_window",
+    "ssd_tool.gui.story_fields"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-23T15:13:19+05:00",
+   "min_build": 251,
+   "note": "Оборудование: один и тот же порт PC-3000 больше не копится в списке «Питание» несколькими пунктами; повторное «Добавить» говорит «уже в списке». Если прошлый выбор питания сейчас не отвечает, предлагается отвечающий пункт того же порта — со словами об этом.",
+   "min_api": 2,
+   "requires": {
+    "hardware": 2,
+    "state": 1
+   }
   }
  ],
  "revoked": [
@@ -37937,6 +37966,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-23T15:11:14+05:00",
- "sig": "41ca560eb19cf8bec59237a65715964d9c901cbca308a2ef85b5065e793f58d90642b535053e65f20ca0edec3fdc9d1993fd8a36010b8cb1da8e07e68bc0462e16db9ad10c95a7a04b809651f7c334afa6aef510f009c419c1bd71832e11805c74788c39e0c117b481f63ad9387adb739046514cef0db499117a5ff3032af63edc0540ac52730f01ba07475f0c01a907036252898a65ee305fb0628b0c06ef45b7170c8af3169c79bf17b94dc5e36b18ddca5e368da0515f8fe30c8303c00980762264deac7aa3d3ad68fe90265454a5575b6f5977a1e1ac0c84f5b3d98894abae97c35528e26b20920afd921dc7b18bdabea404713921a824211616a5db13a34bb13267abbdcf755553f0db217027dcedc345be21ef458e04bbb01b5d6087c7db6258effb7c079fb7b822e2fb235cdae175304e85ba85cc26f813be0f3f494e4a0140b323a7947ad8d2f7966a718b3ff20f7b3095d55929493ea4ddd05276745a92a947941978b793f0565ab96696435a69110427ce53988902a54561a76160"
+ "issued": "2026-12-23T15:13:49+05:00",
+ "sig": "3136257cfffbeff1bc131f3aa31cf95242318e293dd004d2d80f72877e8e3c49d14d34dc86160120907af6675652bb70649507b0d6a325aae857147a8d845fd435c747e431c3dc6077dede3e172ba458d2f19a14853c25be2ba3091d7b673be598ffe60f4ab547aea480dae6a05642666b40da8caaefc3c25cef37289d316cc8af3533e7183867e62ead34c83c211b3bb7d787896e7cc671bfafc64e067a4614efd127b6524050b26d64187ea2c04a6992acd7eda59ae2d9b5db8af882ee61786bc4ed0e2bc7cda67948f11851bfb12b160e8e54f61321bb8729fa0fb77bf2a067e76d7fa2bf584e45a064561840f173208e19a5a544e3f74e39a691562702987442b8d6608272c73c38f31442da4c5a974f19349c85379d5ada96794f82ea96920cb24b25b7bd617a7ff5a80edc9351362e4cf9b802cc8b77300d05bdd947df0c83e77170bf210783fa50f15e1f3a3326c8d3a002b774d9b72fbc61b09d7769d83bbf24ec84acab4daa861ac3f3d0032271aba562d8eddc4fa1c732132aade3"
 }
