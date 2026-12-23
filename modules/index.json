@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 626,
+ "serial": 627,
  "modules": [
   {
    "family": "smi_nvme",
@@ -36333,6 +36333,36 @@
    "requires": {
     "imaging": 22
    }
+  },
+  {
+   "family": "ui_fs",
+   "version": 5,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_fs-5.ssdmod",
+   "size": 278857,
+   "sha256": "97eebe1c2326f4cad1904108db26950e978a3019c9a1ca9fe1aa8ca75e50c07a",
+   "modules": [
+    "ssd_tool.gui.client_view_dialog",
+    "ssd_tool.gui.fat_tables_dialog",
+    "ssd_tool.gui.filesystem_browser",
+    "ssd_tool.gui.filesystem_source",
+    "ssd_tool.gui.fs_panel",
+    "ssd_tool.gui.paged_catalogue",
+    "ssd_tool.gui.zip_preview"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-23T10:02:28+05:00",
+   "min_build": 251,
+   "note": "Окна образа, файловых систем и проверки: работают с планом на миллионы участков без задержек и лишней памяти; строка закрывающего прохода говорит, что основное уже снято и копию можно остановить.",
+   "min_api": 2,
+   "requires": {
+    "client_view": 1,
+    "fs": 7,
+    "ui_base": 4
+   }
   }
  ],
  "revoked": [
@@ -36421,6 +36451,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-23T10:01:37+05:00",
- "sig": "13912cfc9ad1ece9c5e13cdb00a74caa7cf5b8475aba0c1157873080cfe0907d954f1896c6c2e5562a5b448766c6e625ae76bf1449459d94ac30efbd730770dc240c41cc2b209a7aab4d0a3fe67303c6ea9e2670cba8bf33db35320f88932d4f5b4e6e0deb9fa381117aeec1a4b8477d458c065543044c43b1df3a92312aa885db5d5ee5e2da0af4d30895c3754a8edd48afdb3f25e5408df26ece44edf1f05ef2563acc2b29e194f5bb213e60f34574c23c8f08f2f9710ba7bb102b8e0f924ac6c0b3d49ab3d47449180011c068e31fa29a49812e525539a39479d8d92f412dd4d8f94f486e22a29846bdd67b1c7b6a1c79d61f7f87c3e4457b3fbac22421fb869dd4317ecfb0c081b9cb9e88e11b8cf77f4e75d4f76c04d9400dea224ed6c96ce4f569068cdd6ab14485f9aa32bd1958076dafc0b2c2c9bd6c5a70040130a73b45bbe2fa03da8cb3b26451edbbc463de3feff0dd3ae182557b5abb5adef3ab62d158d55d4f21d9c2b81df94d7fa2c58446bcc319776b85cefd9d88210f50ab"
+ "issued": "2026-12-23T10:02:59+05:00",
+ "sig": "7ac8d838449c9a4eb151fa8021ec90420400930ae7dca360e619942f7c5f8ed1c5bf495cc01314ccb80fe20c503de8efd6865953ba470664b2c97a11826adc20d6f916756c8d508a83ab84a96aa30cb180b65abf79df2d9be2c9806a1477fe1de91dc03cdad6aafc604166015c1b59193846ed51e23bfc97b624f3b402090dc081da8631bd34923f6c00092d22b74c52c7d33410ab55ac24b0771472b0ec0a43ee9d65d8cfcf44411ead8dce79115bc49ba0a98dea4b7d816eed2f1b6f4f1a324eeb1ac8739dc0ef60b7797c817510268c817abe13996be8785c78079739db2b751812b2f17f9a1ade867c7606a97db5b436042d5fcbd683da17048ded5c56023d447e3c87368dd787f195a4d7d61c52a898ab4706398ab804e38c3f9dd925bb4d94bcc6429de7356cf5945792aed4f641d38750d6dc315614b53a566aacab563cce925fa2ef1fd4c20dee5a3cb5dadaee8b83a52828fc029f031f7c3d9f28bdd41696acfd347637777797f8f8fa0eaad1e2c83095f92f0768e3db44279ab4df"
 }
