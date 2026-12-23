@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 670,
+ "serial": 671,
  "modules": [
   {
    "family": "smi_nvme",
@@ -39836,6 +39836,33 @@
    "python_tag": "cp313-win_amd64",
    "note": "Флешки FirstChip: флешка, которая сразу встала в служебный режим (не определяется как диск), теперь опознаётся и проходит подготовку; имя папки берётся из самой флешки. Исправлена ошибка транслятора FC2279: часть страниц (в том числе в таблице FAT) читалась со сдвигом. Транслятор после обновления построится заново (со снимком из профиля — около минуты). Образ FC2279, начатый на прежнем модуле, лучше снять заново в новую папку.",
    "min_api": 2
+  },
+  {
+   "family": "dispatcher",
+   "version": 3,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/dispatcher-3.ssdmod",
+   "size": 68107,
+   "sha256": "91775b920a5881bf6db4cf0d2e24bdf3e6eefe58bec47aa1db2903d73f3b1c17",
+   "modules": [
+    "ssd_tool.bus.jms583_watch",
+    "ssd_tool.core.action_probe",
+    "ssd_tool.detect.by_profile",
+    "ssd_tool.detect.identify",
+    "ssd_tool.detect.state",
+    "ssd_tool.detect.usb_probe",
+    "ssd_tool.dispatch.identify_flow",
+    "ssd_tool.dispatch.words"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-24T00:42:06+05:00",
+   "min_build": 254,
+   "min_version": "2.3.003",
+   "note": "Флешка FirstChip, которая сразу встала в служебный режим и не видна как диск, теперь опознаётся в списке устройств.",
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -39924,6 +39951,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-24T00:39:53+05:00",
- "sig": "055aeea78f0318091b5417b009d3d41aaf471249a1e92135c21127b689fe340e23ea4764de3ea9f6ddfacc8d80b415e1f49ae3902232b92b5118853dcf95f6326cbc20643f6f1bf7120d5a7a1c060ebdb6c0430803bfe8de153d81ba11c54c1b37a21642c32332b284f58759d9ddfc25372a4d7657b60c5e469140a1ab227ae8c4dcaed2144bb923de48873089769fc1dafdb47a3057a5faeda0d5fe4c51a902dd929cfc2b7b2d274de0f238afdd3e0b22daa2aca9c73b877ef4cc11f71e2b737c2f30ee1adb5366b11d199f6ebc5d9514c1e076c7b7b0387925848f2d5d75a819ee06d5a9b44ed8657a2e505ff14cf62bf67d6b3620d742867eb3d984bce7c2434278f05d18ca745b78b418f4935e16819c8c57b2914d57c5f31d51dd8811770a4a91478a8c415de085118529b3b3eadce459a1e12afde544842a0bce475e509cc133e46c8a88792d538ef1a994675a09958d3f619f5917a5ec81b0996a207f6523ec490572b3d046d2ecc943921e87c388330a3d1590896c96448e2a5cf998"
+ "issued": "2026-12-24T00:42:36+05:00",
+ "sig": "7ef325c67506e289da91f743f7bca98050bc396819696fad304e3f80b221c92e337fbcc733bf5f9ab3cf1f25f745df43b63ae2cf28220ec2d0d7c0e2e75bf715a119ddce11746edd3bd33dce8a332323d0f8e2f872752b82ce68d81740a2988c88a41765bb1a83784b82c673d9826587c686a8c5bd6423780b2a5b8d55088651b668187b46cab4ee8f1b98e0adea68cc446be59dfc24c11f40e122e095b49c1fc1c5f1f8d6cabc02344a39c1aab8b89ad051a562498c0e46ff5ac2d9786aff127589cdd335b43501670d4355046148e1014906e4dddf73f59e29508dc9b9d9e26a6a1c3a26c09933aecb9fa3ce12459d12a613858fba30d7759b04f61b6de3967562472b3cd6b989284bdaa7e642ec0bfc18fd3a64e1adc1875da932f57c7b2c531176610c7f22809aed04577f04b2cabda0fa10651c3a7b3853311c531add7c68405eacd1c2861d2ca585b66dd01627959c359b12d4a8c6fd6761cc027f9923f75ed087aa43c9fb4edebc2cb4ffe4cdbd19d1d09b3793dc970867a29ecfb85d"
 }
