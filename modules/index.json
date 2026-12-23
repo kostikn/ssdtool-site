@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 648,
+ "serial": 649,
  "modules": [
   {
    "family": "smi_nvme",
@@ -37902,6 +37902,45 @@
    "requires": {
     "imaging": 26
    }
+  },
+  {
+   "family": "ui_main",
+   "version": 4,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_main-4.ssdmod",
+   "size": 284937,
+   "sha256": "2d5be0470a2ad8cf1a7f1fd914c3e6fea5b386a965c28ede9c81cadffc185355",
+   "modules": [
+    "ssd_tool.gui.app",
+    "ssd_tool.gui.code_window",
+    "ssd_tool.gui.consent_dialog",
+    "ssd_tool.gui.device_watch",
+    "ssd_tool.gui.files_dvr_host",
+    "ssd_tool.gui.files_tab",
+    "ssd_tool.gui.nand_window",
+    "ssd_tool.gui.point_chart",
+    "ssd_tool.gui.point_window",
+    "ssd_tool.gui.restart_when_free",
+    "ssd_tool.gui.rollback_window",
+    "ssd_tool.gui.side_tabs",
+    "ssd_tool.gui.support_journal",
+    "ssd_tool.gui.support_panel",
+    "ssd_tool.gui.terminal_panel",
+    "ssd_tool.gui.usbdk_dialog"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-23T15:17:35+05:00",
+   "min_build": 254,
+   "min_version": "2.3.008",
+   "note": "Готовый транслятор: одно общее окно для всех контроллеров — список построенных трансляторов с датой, ёмкостью и заполнением (даже если он один); кнопки «Открыть выбранный», «Построить заново», «Другой файл…», «Отмена». Транслятор, построенный прежней версией, открывается с предупреждением.",
+   "min_api": 2,
+   "requires": {
+    "translators": 1,
+    "ui_base": 6
+   }
   }
  ],
  "revoked": [
@@ -37990,6 +38029,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-23T15:16:12+05:00",
- "sig": "96607161abc21d5c8ee9cf32e2b2a8d38b17b14ed3150f66e6ba1d8ef8e37fc44e4f00371a52d680ae7d8c0479bac5bae43f2057b98aa699f87495a1ab5cffd5725de4439d745ae097483467500ea9596effa1ee1718b98406fe1c362a63b03a97da39ed3d8efa2f5f6acdbc91d0c6f513b8cd8191e0be8a5dba3adbaea987d8419086d8fe8578ae5e488fbc574d69d05f08167aac2e1ba89e5c541bc4844dedf89aa97c02f8b8ca67b2d3360ec737c5c5406b7c549757b4abdd9cd05efb3168e63f35478eeaae502fa46b1607ceb036759e8a58a44f68445eac4e62f430f74f4db9d6e772d1365d56e68e5b301a1abdfed4bc3d9904db678f572f4a394676639fb3b181c833de9d9aaf353bbf5ba04713c6edb8414a1a9f7a6479c37e57c80febb0725b57bc9e4becc164bde73ef5977efd19213b6a780f45851fb8de6a08eab812a9f63c5e82b90404737705fea5bd3874d7e12e1a2eb5c16ae1ae1396678ce7bf2f01815a339915b5b02ad1bce9beb66d977baf0509525d963861a8e82601"
+ "issued": "2026-12-23T15:18:07+05:00",
+ "sig": "139b04e0630fbfcc7ac500c3e3103a713f275e87e0431623216b7c3e43aa5cf6607b6955af409e73186cce7404c366710445eaf158d9c2712359c8852ae1fc7268765e6c8accc759339fcf875646d9842a1f2222d7bcc2ea1cbb61f41facfc222b3f9d170f35656b00cc9656d37172ad65377322a3963486a3d90bb44af8fc02920fb488089bd13616d5935fbb8ad536f607a5cf6750c90cfc6ff9dc8b1a94f1940fb13920349547f2778e48f27d8e012e48f169bbb99487c61bb78210f5573bc4db29683bb5e390d181931a3e9cccda84780c63331fd76a29df3e1f31b9460a5b845ff04395f8122cd2f2ce747b5d13cdb6be01d80647a3784405983d5ac78ab87fc61d1a175bb56f79af31cc724c20bfb009e1b8146c299b206fdd135a7c8079e6c21c2f1589371604c404b5d3c851873197db3b35649329ed92e3dd2507783ae31647e9dd9a7c32fb4d492654934f189c1f34cc46c313dfffb85a9fcedb488af562defbc85110633f4f34da6756d027e578a4d393da2a180aed6b166448ed"
 }
