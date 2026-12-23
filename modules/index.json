@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 632,
+ "serial": 633,
  "modules": [
   {
    "family": "smi_nvme",
@@ -36837,6 +36837,32 @@
    "requires": {
     "fs": 7
    }
+  },
+  {
+   "family": "ui_imaging",
+   "version": 15,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_imaging-15.ssdmod",
+   "size": 281047,
+   "sha256": "13eaf86b5131006cbca0c0cf12ec818ccfde7825ade2a818c0d470dbaf4b72fe",
+   "modules": [
+    "ssd_tool.gui.identify_partition",
+    "ssd_tool.gui.image_map",
+    "ssd_tool.gui.imaging_window",
+    "ssd_tool.gui.metadata_map_window",
+    "ssd_tool.gui.range_editor"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-23T11:18:10+05:00",
+   "min_build": 251,
+   "note": "Создание образа: близкие цепочки читаются вместе, как раньше, но «Авто» после ошибок откладывает только тот файл, где ошибки, а не всю пачку соседних файлов. Быстрый проход больше не пропускает исправные файлы рядом с плохим местом.",
+   "min_api": 2,
+   "requires": {
+    "imaging": 24
+   }
   }
  ],
  "revoked": [
@@ -36925,6 +36951,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-23T11:16:55+05:00",
- "sig": "54679c635c2945ef2cde5b20f78677916203b6beff108ceb4e3df999be30c383742305a74847166c2d6635e2dcb0b825951c3f7c5fed47490353c7c3cdf1c3ba9eddfcb0f89f3d67ec8ff701a92ab86a8f40d5cf06b8471ce15e4193ddb5aa3176ccd115e3f73757f5f4932fa5839acdf51f839acb2bb75a26d4dbb5b81618d96f2a63bf30b7334fabf61695be7478455f48ff88b432ed299317c8817e14f84d3b76f7ee16fd5977fc66e85d02dc23be6a744dd126d6100e8042cf013fd4df689051751ed591f6b2528e5315ad031781f1fc214606018257c654c7aee9b73b2c9d649e1bc585dbc187a6eaf6b9185a465b5869df918a3eed92b567142d95f9d6ed385de09220a1edafd79b168d6c38bb2b40fca588e45849af7f53476660f1bc89b1c824f9a39c0be548959967fda096a8307ef0cbfbd4ab3aaadff3dfee6257a0c20e821fcb6f485190aa2876b0425f40804cbf54071a5a866d25d8161a0f8298fbd1faf9be7c0f4ee9c63f923667c7aec94ea7a10f1bcee229e923548842b6"
+ "issued": "2026-12-23T11:18:20+05:00",
+ "sig": "9c930a138965f5af3be08930ec5479a5635131f143c268c43556484b21e6b445090108df0f124ebead1996b16caae2a113a62ae22c340e6c51901a5a1a3e9096bcc811dca38e6f5ef61a9798808dc30f0194a93c64a3981a3089eb4bf2258686b59570ee0b703c93055bdbae7da67386a7410aeba1e3da5a3dc72878971bf511b299fc2e72c4836ceeb794a3e1cbf9fc33f36e07b6d6bfcf24f66eab8c2df1058706a3b6d9faafc40c14fbcfd268664d3efd3e1e1ad92235f9293d81d5841871143ae94b119d40005aa411a99af8b95354869b057f28fe97b1cc3825dbe3944743322a422a95d53d911fff8c82192588fe65cff133f1f0fe5c98dcf47dfba8ec8d7d6efa2d6eb38cc46eb6d78236788af86304262a4be40dfbb5f9ddbbf6e82c6233c676b16d0439bb24ad28c640bbfce211e59798f4d56f2e9bc4aa024072b0b5163f059a02efd66198169de56bf19549a763cab3f405848083b6a3ea256b050e5f03359463f338122287aa00b157d8b645229a3d6e4b3b88bac0e701af9379"
 }
