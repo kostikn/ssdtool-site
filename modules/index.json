@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 640,
+ "serial": 641,
  "modules": [
   {
    "family": "smi_nvme",
@@ -37489,6 +37489,32 @@
    "requires": {
     "fs": 7
    }
+  },
+  {
+   "family": "ui_imaging",
+   "version": 17,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_imaging-17.ssdmod",
+   "size": 284704,
+   "sha256": "739b41447f1f544dfbdabb6901d89390d9293e74f1523cc75056cc920f4236ef",
+   "modules": [
+    "ssd_tool.gui.identify_partition",
+    "ssd_tool.gui.image_map",
+    "ssd_tool.gui.imaging_window",
+    "ssd_tool.gui.metadata_map_window",
+    "ssd_tool.gui.range_editor"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-23T13:12:41+05:00",
+   "min_build": 251,
+   "note": "Создание образа: строка «Ошибок на кристаллах» стала короткой — «ровно по всем» или только выбивающиеся кристаллы, красным; полный расклад — в подсказке и «Статистике». Места, где диск зависал, названы «Висело» и не переводятся в «Ещё не читалось» без отдельной галочки. «Продолжить» сначала спрашивает о готовом трансляторе. Из строки этапа убраны шуточные фразы. Перечитка ошибок идёт кругами у дисков, которые это умеют.",
+   "min_api": 2,
+   "requires": {
+    "imaging": 26
+   }
   }
  ],
  "revoked": [
@@ -37577,6 +37603,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-23T13:11:00+05:00",
- "sig": "072a1f9fa5f2b3d31e1a675f74dbc39d5c493781e229fbfb9c2ec6cf01c27902f2ac32fdb945189bb50f016f66afcc34a6cf7a6f588c1fbe769fa8464c00bf15703e5dc23ae9f76d6607e91762421ba96ea4b1b2ae369ea372fd3eb4f08cf626d14e1bd5659ebaa021b0adf0807f80d4d2331651fb804d0b1f7bfd51c51fbc8cdc981183355a48de90310bc42821241c6ee739abff7734193dc21336e14255fcd03d06d98107e9c0b1b95a6bab0f9c755b9ac6e986c6651aa82ef53f8d986ac11f4622c89f525241ead03e430872841b5cbcf7eba32f49bd2d9294886134bc6a079469bf4a4d79b123c6044b7f3d76d3986bd274ba6d3ad77dee723f05c33e075a521f50f9bc5694988da95070b6d58f73cb9151fc17dc69cc8b74de56992dcebc6eb3d5c23477e7251aa0c7af7532ad7c2926591e47e8229554c88f2986a13dbdccf0fd3527360f21ae1e494ce6d4aff4e45a9e131416414091d4aca5c9e9efdc6619abfc62db38a33c95ae5e6286ca04764f21874f6980219ca9e0b303b062"
+ "issued": "2026-12-23T13:13:06+05:00",
+ "sig": "26c0cfc3fc0ad8372796c854efeb949c267630f4025e1c6b2139a2c04db25ff1b986f707104f1c59e3a9739cf2686d424a75311a8b8a8c605a0d7388835cfa121d70d00bca27f3b03d85040dc425d72d915e5468b874b1671913ec64feaff3ef74e3537237cef704a1c19549fb469e34ad7d21e051ce89dbd0cd9fc5a678f624f4bc576d9abee2f3fb0245c64b15fc16a6f7af8e85b782d7b973648647da13e642af1917cb6e4903ad8d3360750c881ff1bb610a55e97150a4853361f2a124970267f70fa20e3071a7ea28488f3c898cb3424cc1628bb373b85b057c47d5f7cbfaad93842a859618600807fca48f939cfc36cae9278343b35266f409a85f64579376473e4b433aaf29ed9a2e3ecdd13c31bb316c44ebcb5f231993f208a54d9f0e5282c98ed90a407da5c59a93c02263e3c624fe1af8e30efa1baac7e01b6329dbb00b49e432b0c0ffd9e0109d6139c1c6b147017421dd15d55cbcdf119a161d5fc29b8fc9c7c9d3cda9b88456b61d0cf016e85e6b28a203872a21ce60eac90a"
 }
