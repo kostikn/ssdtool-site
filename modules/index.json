@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 644,
+ "serial": 645,
  "modules": [
   {
    "family": "smi_nvme",
@@ -37772,6 +37772,48 @@
    "python_tag": "cp313-win_amd64",
    "note": "SM2258/2259: если режим чтения контроллера перестал отвечать, программа сразу входит в него заново и читает ту же страницу — без минутного ожидания и без пометки места «висело».",
    "min_api": 2
+  },
+  {
+   "family": "ui_base",
+   "version": 6,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_base-6.ssdmod",
+   "size": 304145,
+   "sha256": "e31c01a207bb5f5a7f9636ec91346babdd0a508265ccca76e73c7abd550aa2c7",
+   "modules": [
+    "ssd_tool.gui.build_progress",
+    "ssd_tool.gui.client_text",
+    "ssd_tool.gui.date_picker",
+    "ssd_tool.gui.dock",
+    "ssd_tool.gui.dot_line",
+    "ssd_tool.gui.file_icons",
+    "ssd_tool.gui.file_tree",
+    "ssd_tool.gui.health_rows",
+    "ssd_tool.gui.i18n",
+    "ssd_tool.gui.i18n_data_phrases",
+    "ssd_tool.gui.i18n_phrases",
+    "ssd_tool.gui.i18n_ui",
+    "ssd_tool.gui.instance_color",
+    "ssd_tool.gui.lazy_fetch",
+    "ssd_tool.gui.map_palette",
+    "ssd_tool.gui.screens",
+    "ssd_tool.gui.scroll_box",
+    "ssd_tool.gui.stage_line",
+    "ssd_tool.gui.tab_order",
+    "ssd_tool.gui.theme",
+    "ssd_tool.gui.theme_images",
+    "ssd_tool.gui.tooltip",
+    "ssd_tool.gui.widgets",
+    "ssd_tool.gui.window_state"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-23T14:56:01+05:00",
+   "min_build": 251,
+   "note": "Готовый транслятор: одно общее окно для всех контроллеров — список построенных трансляторов с датой, ёмкостью и заполнением (даже если он один); кнопки «Открыть выбранный», «Построить заново», «Другой файл…», «Отмена». Транслятор, построенный прежней версией, открывается с предупреждением.",
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -37860,6 +37902,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-23T14:45:22+05:00",
- "sig": "02f72c9a691a37b3c86bd78b4140596e865c7e6f06407a07a765fb9a50eb9bfdae80288aebd959e0f6af3534d18e4098bb434be67c5945580237211378febc7d7a44d20b9213326842119f32008a3d4243f4a5731a6afaf10791917717f34fcd8c7520ed0167db79fa767a0955eb89a8ad66a849c4e83633d21acfa201431086619b1f309987fcf6162f0cfe50a7a5aef9042b37316d59976d47bbb34c76cbd1e978b6b0f7efe3e737456befad276849e0c94d18eb8a663edb2deaf8bce3ec95564ca0d23dcfd71d8a2b140c79ff7e46eb4f8054d28c9a095ef6ecabad8eaaf7ff858921a34e6233fa3b1bae93f2fdcccfc6488b64412f15ccb26b07518577a4a2f9cff7e9f79463b86729d028fe1a098126ace3e341deb61e8500469683960b2d3281998a34fd740aea8bc52c9bdc3f859863eafee17fbd1effb74721d32d1c94c13ab779e0cbde0196d21f60f1096845c47a29446785c5384b911a334dea6fd6a3bfa9019e52761ee36d4eb91153c6315a0cfe9a12aec42134d9616ab5fc61"
+ "issued": "2026-12-23T14:56:26+05:00",
+ "sig": "10f1206d4c0131402454e38c64889cda53560d40a9e54ebf7761de52cf6ddaa8d94749f0119490018c8f054b81ee77a0fbdfb855a35bba9175bcf535f0b954894d80897a7b002dbd062c899d4045f6e99065680462ec8263ab15dcfe396b9beb9fa71f82fe1c04a9084f98828144d0b295664ea949b92d33abfda877a6587a11795d742a6364f35b4d9dd853337cf2b39bb67793ee218e7ef7ff89f631bba9ea61744461d23fe00c575361a83e424cfd6c48d63239d8d3a093aee3051d9468a4ec69e8f186e65c801c03bc44372b9fdba4d6aaa550ce0ff35f987caa6bb668ee77cadc57f3d08870f3824037e34d87b8d0f3c8fc80b0fe258226f2fbbca1bf83000787c09e11c547ab585ff19d2828b82a3cdadb648bfd13034326b979865bfaf9189713f7032cf794cd1cae30899e80c65c49a73ca7d2ad6e49ef52b22063d2d19e043f713fa817ccab64380bd8c43888724b87c588b9909f308eb399be2f20e51dfd495a185157f6c65a000a0082c47c76d3016f9c5764cb19726c7a21a38b"
 }
