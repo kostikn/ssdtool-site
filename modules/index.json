@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 676,
+ "serial": 677,
  "modules": [
   {
    "family": "smi_nvme",
@@ -40178,6 +40178,32 @@
    "python_tag": "cp313-win_amd64",
    "note": "Флешки FirstChip: флешка, которая сразу встала в служебный режим (не определяется как диск), теперь опознаётся и проходит подготовку; имя папки берётся из самой флешки. Исправлена ошибка транслятора FC2279: часть страниц (в том числе в таблице FAT) читалась со сдвигом. Транслятор после обновления построится заново (со снимком из профиля — около минуты). Образ FC2279, начатый на прежнем модуле, лучше снять заново в новую папку.",
    "min_api": 2
+  },
+  {
+   "family": "ui_imaging",
+   "version": 19,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_imaging-19.ssdmod",
+   "size": 285371,
+   "sha256": "8fdcfb7cb5ac145db765bf8a9dc45fae3bab3b02ecda9e407c9af2b15f617c9c",
+   "modules": [
+    "ssd_tool.gui.identify_partition",
+    "ssd_tool.gui.image_map",
+    "ssd_tool.gui.imaging_window",
+    "ssd_tool.gui.metadata_map_window",
+    "ssd_tool.gui.range_editor"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-24T13:01:17+05:00",
+   "min_build": 251,
+   "note": "Создание образа: если читатель диска сообщает, что нужно снять питание, а реле питания указано в «Оборудовании», программа сама переключает питание и продолжает копию с того же места; реле не указано — прежнее окно.",
+   "min_api": 2,
+   "requires": {
+    "imaging": 28
+   }
   }
  ],
  "revoked": [
@@ -40266,6 +40292,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-24T09:55:33+05:00",
- "sig": "2391a5537c4ed2c38c4544b4c02b23d5fa855e4c6ba0aaf1d63d10a1a92a73d8eb4d607ed17d600e500746538136e81c37ca1104769a43f7efc33b1ba6b7972311421e08ceaa7aea202439ffe98e8c0d02e8f16cff9a076ebb9e228f2fa301511b9407a5f0af131e34c0e66459295900005ad47ce24f60e5d311bd93c84c527d9a2e1c9d1e9b331b8a5b6d0c92baa6ff2d2643831e118719be09b500ead75a4f208604c0c516e80630c238c052411d998b1194c11685910a8ccdac82fdf3a23313582ca4d1eb6005c6514ff1d51e547112d9739eb56beb64014f2cf83de09a6be94cb57bbce24066344749df44ae23a85fd02b15374b185a5e6465d649fcc8f1a3d8a8ffda33610a540407a9b6c77dfdc921b15be94ae0ad1cdf8cee1391c2422dffd728289aa917c05d571a604a2b1e42c2b226db1b8dc29ce024e9132771cc6e291dee5d86efd356dc258a9418cdf5fd6805bb3da6103788114e644476ba3ee3158cbe5f68346917fb9cfee662a850d0b03911a388f81c2c1479067be1068e"
+ "issued": "2026-12-24T13:01:49+05:00",
+ "sig": "7681ef93e65c11bf268e7813b6a582440a8a7b058a045fb0abbbd448d5af154a362f83dcfdb4a37a22d00082e529099f43d9dab12a1d83bf8806fabbe3ea7f3874a713f6d8972dbf1b66fca8c731bbb5cd1e966531b907e0f88545c99b0d3e2af294570d1bb5db0f581ffaa6fada58da22de8d3fc83a8a0a013691805eddc018a2d49e85ffe2a6c5251bcc7d4ccc14581704b28893ba892fb26e23b494384eb901a94f1c0aa1b348bd0341de705f0b9c9cb3c9792538968c7107c4ef67d9b5e0b4bf366c1d2b34ebd0f187a75ba904b4d0d551c0f22cd3d7602893b975c230ba56d1e43f6f98b9a7da2784e8a55e0126d6b122b463d454b89942d6b2fa7e66caf41318a1c74c62c0019f981e1a9fbfe543738e150f8e1de979c90446c4750bb8e6243d1b46ee59438e0cac645355584f4dd78abdb67f26703b3fb263721bec923c26106ddda2b43d693c82057892659217e0aced1cc6ff14659c5f640adf43b6dca267dcbd0243a8a526d8dad38a5664c292020a449ce740e5c7a4ab03d20f4b"
 }
