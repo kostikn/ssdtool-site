@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 690,
+ "serial": 691,
  "modules": [
   {
    "family": "smi_nvme",
@@ -41320,6 +41320,74 @@
    "requires": {
     "imaging": 30
    }
+  },
+  {
+   "family": "smi_nvme",
+   "version": 73,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/smi_nvme-73.ssdmod",
+   "size": 5030000,
+   "sha256": "bbd0edf4c3eeb2c2614bdc89d09a570d6fa0f0dbc06db710ba623ba5d8fbd893",
+   "modules": [
+    "controllers.smi.sm2262en",
+    "controllers.smi.sm2263xt",
+    "controllers.smi.sm2263xt.binding",
+    "controllers.smi.sm2263xt.bringup",
+    "controllers.smi.sm2263xt.channel_probe",
+    "controllers.smi.sm2263xt.cp_snapshot",
+    "controllers.smi.sm2263xt.defects",
+    "controllers.smi.sm2263xt.fresh_tags",
+    "controllers.smi.sm2263xt.freshness",
+    "controllers.smi.sm2263xt.ftl",
+    "controllers.smi.sm2263xt.fw_flash_id",
+    "controllers.smi.sm2263xt.fw_replay",
+    "controllers.smi.sm2263xt.gui_actions",
+    "controllers.smi.sm2263xt.history",
+    "controllers.smi.sm2263xt.isp_check",
+    "controllers.smi.sm2263xt.keep",
+    "controllers.smi.sm2263xt.loader",
+    "controllers.smi.sm2263xt.mode",
+    "controllers.smi.sm2263xt.passport",
+    "controllers.smi.sm2263xt.passport_reader",
+    "controllers.smi.sm2263xt.pc3000",
+    "controllers.smi.sm2263xt.probe",
+    "controllers.smi.sm2263xt.progress",
+    "controllers.smi.sm2263xt.ram_forecast",
+    "controllers.smi.sm2263xt.ram_keep",
+    "controllers.smi.sm2263xt.ram_map",
+    "controllers.smi.sm2263xt.ram_profiles",
+    "controllers.smi.sm2263xt.ram_start",
+    "controllers.smi.sm2263xt.read_stops",
+    "controllers.smi.sm2263xt.remap",
+    "controllers.smi.sm2263xt.repair_resources",
+    "controllers.smi.sm2263xt.reuse",
+    "controllers.smi.sm2263xt.ro_patch",
+    "controllers.smi.sm2263xt.rollback_backend",
+    "controllers.smi.sm2263xt.safe_read",
+    "controllers.smi.sm2263xt.self_repair",
+    "controllers.smi.sm2263xt.service",
+    "controllers.smi.sm2263xt.service_dump",
+    "controllers.smi.sm2263xt.start_disk",
+    "controllers.smi.sm2263xt.stats",
+    "controllers.smi.sm2263xt.survey",
+    "controllers.smi.sm2263xt.translator",
+    "controllers.smi.sm2263xt.work",
+    "controllers.smi.sm2320",
+    "controllers.smi.sm2320.service"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-24T17:54:18+05:00",
+   "min_build": 250,
+   "python_tag": "cp313-win_amd64",
+   "note": "SM2263XT, запуск диска через ОЗУ: недописанная последняя строка карты после контрольной точки теперь собирается — недостающая страница берётся из уже доказанного блока, если её метка совпадает с метками той же группы; не совпала — отказ, как раньше.",
+   "min_api": 2,
+   "requires": {
+    "smi_sata": 156,
+    "yeestor": 44
+   }
   }
  ],
  "revoked": [
@@ -41408,6 +41476,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-24T17:48:19+05:00",
- "sig": "98fc91fa96a70ca4101375d29dd764fb15ab02df003c7e96ed8dc1b5623f702e606c047008f8e0012f9d423a3e4d1d2fbd42238cfe9d482a97f86121f01e118d698f818a5694efee80278d045842e2833fd0c8a60b7ed897eb73be5804d505d7b6abdd277ba8e41daf1fba0f8033133062fed4bd682c6a1acd6e5051e567fc958402fef021f7235069eb302319e9d7e5fb698f37ce5de120cf62784d5fa8612acc63befda2788968c1f13accab6edaaff3cd28def23a882f76d74d4e0e8df35c236e418dfcf1127a9a3cafca4633e00bf568aa6d6bbe03c369c53adf5cab2184e72bebda0f8be27f495f70a50af0c8c98fe00fc743fdb29889b1e82faf1cda02b79a760a1b43f64bfab5ba833d2aa612b0a9969586ceba98d85c401d2239344ad018944fcc4c649471a81bb5fc248a955694b7ca49c6b6767db28fedc6cfcc4b3e05bbd3a777e5caf6015ad86db1a0f13a4b468039aedc842dc64c8993b32f1a4f651284e45148faa21bba0f679872464d6e7e20da2866c3f8057e87178db53a"
+ "issued": "2026-12-24T17:55:10+05:00",
+ "sig": "9cb695471393eb7b981ae8ab5693eddad552fd337df6d42b35295f59d5558b8ae33293026cda847e92d36e7ff8bf83625122704c7ad2155f936d3b68aeea4a4ec9350034d1cf23e60162d6096001f4b7cd59fcdbc02bac92a888498d79c0c3eb7b78d37c5baee66442a1a87f61bfc2814d7ea19577fcf9c56c22bf9d3c86e577168597bff60235f500e37d58b7d1fbe7fc43ba8e0e905821c8137ee748cad8ba0c792fb85e3c225e59fe1618a3d41090f9aa5ccecbdc726d7fbe512092aa374fd2b48ccbfa4f277802db4317c512a0181f697e1fc9ba90f2f4f1fa11e24a1d79e190c07d310b53307ee1a9f977493f806217b596dfc7053dc800a58a11343daf8846cbf68c9dd77924910a869669bfabe6b793a6d416f94247eeb19b861aa2a04fab62eb74fea9d5a2aa92ee6586437adba5af0e0aa4dea44226b75d265a64708be4ee4e83fc11e72d64fe1d8cfdff911938c7e844a3eab700d9d22f8d22f43c80f4bbae6b910c32a163150f90e00e9fcd6b5d62f6d65b5dbc27e2783f9ebe2d"
 }
