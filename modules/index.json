@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 694,
+ "serial": 695,
  "modules": [
   {
    "family": "smi_nvme",
@@ -41511,6 +41511,41 @@
     "smi_sata": 156,
     "yeestor": 44
    }
+  },
+  {
+   "family": "hardware",
+   "version": 4,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/hardware-4.ssdmod",
+   "size": 159299,
+   "sha256": "583de056ba5b999a5e5acec1ce8f9ced6edcca56d084a8e678ee95bf7ee0b78b",
+   "modules": [
+    "ssd_tool.power.base",
+    "ssd_tool.power.bench",
+    "ssd_tool.power.controls",
+    "ssd_tool.power.cycle",
+    "ssd_tool.power.disk_mode",
+    "ssd_tool.power.hardware",
+    "ssd_tool.power.pc3000",
+    "ssd_tool.power.presence",
+    "ssd_tool.power.relays",
+    "ssd_tool.power.serial_cmd",
+    "ssd_tool.power.session",
+    "ssd_tool.power.window_keys",
+    "ssd_tool.switchbox.backends",
+    "ssd_tool.switchbox.liveness",
+    "ssd_tool.switchbox.model",
+    "ssd_tool.switchbox.serial_box",
+    "ssd_tool.switchbox.um25c"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-24T19:15:04+05:00",
+   "min_build": 253,
+   "note": "Питание: после переключения розеткой RODOS диск за USB-переходником, который держит сама программа, опознаётся правильно — ложного отказа «диск не появился» больше нет.",
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -41599,6 +41634,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-24T18:24:48+05:00",
- "sig": "7a7e948a834fa91d13f0ef9e9e63e6d08edf78e9c32b9e0776cbced8f3309a403db9decd50e5765831f3cdc3cfe57f5effac40217009da26e39c103f9e715967abc73c21e533dccf8a24576a91e1244de032fbf0a319cbaf00d63453e26a6293986beca18f3bbd457a204bcbfad9d15e3166883e5df72ddc1e13770df1763155f884f69b4811a0b5fff0ae3ea3968930f6a95d19a5a132c18b726d9a2578ec3eb4c42b5cedc58c3b6b0e51ef5b8c8e0ea05022a82fa617914843f7930f41c274d59e13039960e89d544b63f435027e743bbea1ba2e118af591285b8de43b7fc067be9d9e84ca9dd2cb79273cffb856e394c6aa70ce45cdf9e32289e616876011497496d3f2a1aca039c445074d855dbfd1081cd6852febb59ed5aa10b9fb5488678ba01915df1184a888e5bc7f9207f47b5c081f2a635b491d81ab0d386e62395b1c838492c5b550e5c178dcc425ada6557fc1da4ac08b93691f6f867d3f42abec7d241d6e7787578c2554448cdbe4b24986990540780ba8453da1f91d1ae734"
+ "issued": "2026-12-24T19:15:46+05:00",
+ "sig": "04c4d4da57112045df24c407f5e2474ddf5edc00255f2913409491c360d527e56f5ba8aa8a630e4d36e69b1cb5141061daa989f235a94690e2018fd584d4e60b4b9b9b97ab7ea3a9b3dd1bde1dbda5db210d50fd786d5a5ba020a668bed2a1aa52bb8b1866a4544056cb791fd5317c36a930b7e0cf16c3e666b7ee28c814a6da7ddfb3071faaab7a0fd4f233dfb0d15007d236c96ce5e7e66021e7958c6aef3767b69fe9ed8bed19e6fffa007ce91ed3718c8bd4aeab032259e0b030eafd28e3be16422552dfa5ad6213cc7661c31f842e80b04c013d0063bd2cf1bad395fbea85fa29513710cc068fc12d0177797a5fc12d2ded33f7e0414b5193e6b7740b52a515a963abdd50852bbc69478593889c590dda9d362a5687f3907a8410b395b7c5cb5a8b728478ee73cc41f1ef838b4a84d0f9cd6f37b28a5488f38a786fc8569d8900ad050321fe72c131b9e82d85cb06beaf0bbb48e5d0f68a2be638046568cc7c6578852c61bf7f2ddeed4fd899589fcfb1cdbbfbc2b0deaa9f25d8df996c"
 }
