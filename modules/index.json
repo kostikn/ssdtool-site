@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 691,
+ "serial": 692,
  "modules": [
   {
    "family": "smi_nvme",
@@ -41388,6 +41388,35 @@
     "smi_sata": 156,
     "yeestor": 44
    }
+  },
+  {
+   "family": "ui_settings",
+   "version": 5,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_settings-5.ssdmod",
+   "size": 124893,
+   "sha256": "bf58cd852b4d2a7fb938157f93c968de91c56b3d67af63c05242e7469bf2d119",
+   "modules": [
+    "ssd_tool.gui.hardware_choice",
+    "ssd_tool.gui.hardware_tab",
+    "ssd_tool.gui.locations_panel",
+    "ssd_tool.gui.power_panel",
+    "ssd_tool.gui.settings_stories",
+    "ssd_tool.gui.settings_window",
+    "ssd_tool.gui.story_fields"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-24T17:56:47+05:00",
+   "min_build": 251,
+   "note": "Создание образа: число кругов подряд без нового прочитанного, после которого копия останавливается, задаётся в «Параметры» → «Чтение» → «Трудные места и проходы»; 0 (по умолчанию) — не прерывать никогда.",
+   "min_api": 2,
+   "requires": {
+    "hardware": 3,
+    "state": 1
+   }
   }
  ],
  "revoked": [
@@ -41476,6 +41505,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-24T17:55:10+05:00",
- "sig": "9cb695471393eb7b981ae8ab5693eddad552fd337df6d42b35295f59d5558b8ae33293026cda847e92d36e7ff8bf83625122704c7ad2155f936d3b68aeea4a4ec9350034d1cf23e60162d6096001f4b7cd59fcdbc02bac92a888498d79c0c3eb7b78d37c5baee66442a1a87f61bfc2814d7ea19577fcf9c56c22bf9d3c86e577168597bff60235f500e37d58b7d1fbe7fc43ba8e0e905821c8137ee748cad8ba0c792fb85e3c225e59fe1618a3d41090f9aa5ccecbdc726d7fbe512092aa374fd2b48ccbfa4f277802db4317c512a0181f697e1fc9ba90f2f4f1fa11e24a1d79e190c07d310b53307ee1a9f977493f806217b596dfc7053dc800a58a11343daf8846cbf68c9dd77924910a869669bfabe6b793a6d416f94247eeb19b861aa2a04fab62eb74fea9d5a2aa92ee6586437adba5af0e0aa4dea44226b75d265a64708be4ee4e83fc11e72d64fe1d8cfdff911938c7e844a3eab700d9d22f8d22f43c80f4bbae6b910c32a163150f90e00e9fcd6b5d62f6d65b5dbc27e2783f9ebe2d"
+ "issued": "2026-12-24T17:57:25+05:00",
+ "sig": "96dcdee4aa213695c6a5a436eb075d5db28ac637c206d966277f0fa36a33a80833e5daa94246c4089c659a5f3411ce261db24f786f7a618b49ac116aa5e77eb0dcafe2811a4a71ce555a6340b11c9eb78c757db71793a070e53fbd50056da8729d5be9b797152d9794d6b423a4b2e34d8fc7992f27a734b33c129e8f137f9e219ed1a8e9e3f623d1f1aa3872c013f8ff455aa6ce4d4c597d3423ac5e30201d04ac889a67a273a251bc82ebfb0aa833ea32d3c40871bfb389c0f362abed28801526b71bec576deb4b613802ab3aff08301e59f5a262c6a7f3e0ce72a875b810597fdfe73ccc65517dbbdc11d35ac8a7398244af5004e755cf39771ec3be961414fc9f144bf7de83332b5c582cf42fa001e6f623e19544fddd77d2b3193d493e88007f3abe216044a16332611ddb2a0567e94f082392442af999fc032302263e955d757d05c291cb066c877b37e7cb3d4b16111b32d36eeb677ee526f36ae14cc75361a9011fa9a5944fd5314def43da078b9e993809b5c5ab9b976098e672464b"
 }
