@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 682,
+ "serial": 683,
  "modules": [
   {
    "family": "smi_nvme",
@@ -40642,6 +40642,32 @@
    "requires": {
     "fs": 10
    }
+  },
+  {
+   "family": "ui_imaging",
+   "version": 20,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_imaging-20.ssdmod",
+   "size": 287851,
+   "sha256": "b0efc42c32d7d898c52852a02bda14647d53e13f02f3bf8a97efb4fea560f3ae",
+   "modules": [
+    "ssd_tool.gui.identify_partition",
+    "ssd_tool.gui.image_map",
+    "ssd_tool.gui.imaging_window",
+    "ssd_tool.gui.metadata_map_window",
+    "ssd_tool.gui.range_editor"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-24T15:40:08+05:00",
+   "min_build": 251,
+   "note": "Создание образа: на exFAT и FAT32 данные читаются сразу после карты занятого, папки — потом; в «Статистике» — список кристаллов памяти с числом ошибок и галочками: снятая галочка — этот кристалл не читается; «Дописать из другого образа» принимает образ PC-3000 с картой Attr.map; пробы порогов чтения не прекращаются по доле времени.",
+   "min_api": 2,
+   "requires": {
+    "imaging": 29
+   }
   }
  ],
  "revoked": [
@@ -40730,6 +40756,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-24T15:38:51+05:00",
- "sig": "26ad56803dc4a5e5f66813bd4e7fcfca5b8d58f059416caf1fd7319d8a6ea2cebbe38271f65bf93e23667aed008cb112c767690e2b68b98ce31aaf9d6657d6a7962bd204d15f1f1631248f9b28caaf1f906eb3f22d224ea9aac838e0af8bb3a66c1a6a84fb6b325b1a657fbb59c03cffcc0383baed75785a9bf64908a342e245b0e2b132244d1d57646a9209f0a8ac6fdd685ab5215ee92f12ef2ad68b0f862f8c62c4c3f20f3f7935b80c6225840bab93b031bbe905158f9dcb8f9727f27b2c16ec08b594084fbd916e8f5accb3f73d0517d7e3dde55b74df002b272acc7c8294a3afcadf702b2dd16cfd149af2325a5df2b127d674ae0ac49c3a30a2b84a57b334b8a6f9bd7202366f93f385b4869aa582e8195c21fb0902fe48e2261f38a3c5085bd84959e19069962b2cd66b886cbfa6572c08650ef0655f320747bac0e6bb76faaa71a2f3ae9304a557ba70f309c537fcc900ef1a75716cd4ae94a7d4e592d3213d9932a226be4e5a32d497edfcb22fb859afaf19ef77f5e272df6e0613"
+ "issued": "2026-12-24T15:40:38+05:00",
+ "sig": "97574cb9d24f6b682f58e1aa0802faf78a149e5a94d2e905e1eb1f71e6d5b5124275e1c8d7780ec6308b2d5db68cc709e3f0e02ed0a317322388acfd0fdb4bc7df63d063dc738e0deaff05652dfdd0b8cf0f11f1295ff850bf399e1dd1e480e2ceb76151ce04e7b4492c6a8bc11acf1a4fa0b66ac541eaaae5f5fa59f14442c257750f0f74609844bfd28d34ccdca5a83cbe9a608a2d58cc98857688e2d299d6b23a56f854c246b523b2ad84ba86519c0dc71b39ff3c314691caa12f959aba93d4179a5046f8ad03063afa7afcc7376a6e8dac73f2e0f9b34d74b3dc71441b5299681d54be4360890520afbc2809c87bc35742a1f00d63b1c17c7267cd9a1696f6c05222ef1cb251f405c8be9e46cc8567ca6134ae34c3e3f413e84a1a720d9c2c0534928ab6b44641bebaa8855e27cdea8722adc94d63f4a8a976b200d93e94388884d46c899b819a608aba17fa891aa1460d2adc43059b3d1e2b83b92f3b574af170b8b059255e8f3471b8ad151e9e3fa024fca42fc665c1b4311270df7500"
 }
