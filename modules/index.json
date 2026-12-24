@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 689,
+ "serial": 690,
  "modules": [
   {
    "family": "smi_nvme",
@@ -41294,6 +41294,32 @@
    "requires": {
     "fs": 10
    }
+  },
+  {
+   "family": "ui_imaging",
+   "version": 21,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_imaging-21.ssdmod",
+   "size": 288114,
+   "sha256": "7a2d46a9c1ce3f7f2cb4fa196583c5d0261a4df0fd54fe86e26a047451f3e7e3",
+   "modules": [
+    "ssd_tool.gui.identify_partition",
+    "ssd_tool.gui.image_map",
+    "ssd_tool.gui.imaging_window",
+    "ssd_tool.gui.metadata_map_window",
+    "ssd_tool.gui.range_editor"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-24T17:47:47+05:00",
+   "min_build": 251,
+   "note": "Создание образа: перечитка трудных мест под порогами больше не обрывается каждые две минуты — программа видит, что диск отвечает, и не перезапускает проход; проход без единого нового сектора три раза подряд останавливает копию с сохранённой картой.",
+   "min_api": 2,
+   "requires": {
+    "imaging": 30
+   }
   }
  ],
  "revoked": [
@@ -41382,6 +41408,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-24T17:46:48+05:00",
- "sig": "20f866200ca2a8cedccb37135d34c30c938876b46894f52934c06a19a4a54b36ea538c70bda57f5d27510bb3e0a2c7b13d82a32477dc8a031cb7b6e88f1c33d5786fc4edb27f2cb28b6d3dbc578bc62bfc0dd4cbf53852651f32dc3c454428e9f1924a978ff948ce003f2d653f818d2a9f1f065f83927c1993fe476a009b537942f695a1f8850c164176f61e6d52a8d2b5a5d9f0c47b473e992501892b24a60bd92378d9509465da3b4db9affe8a84e1937d7367eee042e140baf42b233c2a0d8073c43ea69d97f610e5bb84d3c7d78126607c081b8831ee4e42d5bd605ee20d05c478c71d8282610bc0d246289fe7e2fa981919e1a1b7465b279091b08b10d536927c08cf3b7077f933b57dab3b3d74948b4efdb9f01f03e714b5d70e5f6295b7d81cc747ebd640d2689e664d45b515013479ed19c76af6db1993e441d576e40f5977314a3d3ce651ffdb8a03ac224f727f07b505b3bde26c867ef7a278f2fa5da2322c19da88573690d545b924fa238c2bb6c687a8b3534dc601d2e89393ef"
+ "issued": "2026-12-24T17:48:19+05:00",
+ "sig": "98fc91fa96a70ca4101375d29dd764fb15ab02df003c7e96ed8dc1b5623f702e606c047008f8e0012f9d423a3e4d1d2fbd42238cfe9d482a97f86121f01e118d698f818a5694efee80278d045842e2833fd0c8a60b7ed897eb73be5804d505d7b6abdd277ba8e41daf1fba0f8033133062fed4bd682c6a1acd6e5051e567fc958402fef021f7235069eb302319e9d7e5fb698f37ce5de120cf62784d5fa8612acc63befda2788968c1f13accab6edaaff3cd28def23a882f76d74d4e0e8df35c236e418dfcf1127a9a3cafca4633e00bf568aa6d6bbe03c369c53adf5cab2184e72bebda0f8be27f495f70a50af0c8c98fe00fc743fdb29889b1e82faf1cda02b79a760a1b43f64bfab5ba833d2aa612b0a9969586ceba98d85c401d2239344ad018944fcc4c649471a81bb5fc248a955694b7ca49c6b6767db28fedc6cfcc4b3e05bbd3a777e5caf6015ad86db1a0f13a4b468039aedc842dc64c8993b32f1a4f651284e45148faa21bba0f679872464d6e7e20da2866c3f8057e87178db53a"
 }
