@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 700,
+ "serial": 701,
  "modules": [
   {
    "family": "smi_nvme",
@@ -42226,6 +42226,103 @@
    "replaces": [
     "maxio"
    ]
+  },
+  {
+   "family": "realtek_nvme",
+   "version": 42,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/realtek_nvme-42.ssdmod",
+   "size": 7463985,
+   "sha256": "b1d0b74d1506762b8b10e34fffbdde905b45944d6422b24386f2750a36d58b07",
+   "modules": [
+    "controllers.realtek._shared.mips32",
+    "controllers.realtek._shared.nand_support_list",
+    "controllers.realtek._shared.ram_patches",
+    "controllers.realtek.rts5732dl",
+    "controllers.realtek.rts5732dl.bars",
+    "controllers.realtek.rts5732dl.before_reinstall",
+    "controllers.realtek.rts5732dl.flash_id",
+    "controllers.realtek.rts5732dl.gui_actions",
+    "controllers.realtek.rts5732dl.launch",
+    "controllers.realtek.rts5732dl.mapbuild",
+    "controllers.realtek.rts5732dl.moment",
+    "controllers.realtek.rts5732dl.old_data",
+    "controllers.realtek.rts5732dl.passport",
+    "controllers.realtek.rts5732dl.plugin",
+    "controllers.realtek.rts5732dl.prepare",
+    "controllers.realtek.rts5732dl.ram_start",
+    "controllers.realtek.rts5732dl.refine",
+    "controllers.realtek.rts5732dl.rom_reader",
+    "controllers.realtek.rts5732dl.samsung_rr",
+    "controllers.realtek.rts5732dl.service",
+    "controllers.realtek.rts5732dl.source",
+    "controllers.realtek.rts5732dl.translator",
+    "controllers.realtek.rts5766dl",
+    "controllers.realtek.rts5766dl.cloud_patches",
+    "controllers.realtek.rts5766dl.detect",
+    "controllers.realtek.rts5766dl.double_read",
+    "controllers.realtek.rts5766dl.flash_id",
+    "controllers.realtek.rts5766dl.gui_actions",
+    "controllers.realtek.rts5766dl.jmicron",
+    "controllers.realtek.rts5766dl.nvme_identity",
+    "controllers.realtek.rts5766dl.operations",
+    "controllers.realtek.rts5766dl.own_fill",
+    "controllers.realtek.rts5766dl.passport",
+    "controllers.realtek.rts5766dl.plugin",
+    "controllers.realtek.rts5766dl.protocol",
+    "controllers.realtek.rts5766dl.ram_button",
+    "controllers.realtek.rts5766dl.ram_start",
+    "controllers.realtek.rts5766dl.rom_code",
+    "controllers.realtek.rts5766dl.rom_nand",
+    "controllers.realtek.rts5766dl.session",
+    "controllers.realtek.rts5766dl.translation",
+    "controllers.realtek.rts5766dl.translation.catalog",
+    "controllers.realtek.rts5766dl.translation.format",
+    "controllers.realtek.rts5766dl.translation.gather",
+    "controllers.realtek.rts5766dl.translation.h3v7_levels",
+    "controllers.realtek.rts5766dl.translation.hold",
+    "controllers.realtek.rts5766dl.translation.image_prepare",
+    "controllers.realtek.rts5766dl.translation.image_rom",
+    "controllers.realtek.rts5766dl.translation.image_source",
+    "controllers.realtek.rts5766dl.translation.kept",
+    "controllers.realtek.rts5766dl.translation.leafstore",
+    "controllers.realtek.rts5766dl.translation.level_layer",
+    "controllers.realtek.rts5766dl.translation.mips_run",
+    "controllers.realtek.rts5766dl.translation.named",
+    "controllers.realtek.rts5766dl.translation.older",
+    "controllers.realtek.rts5766dl.translation.option_levels",
+    "controllers.realtek.rts5766dl.translation.present",
+    "controllers.realtek.rts5766dl.translation.profile",
+    "controllers.realtek.rts5766dl.translation.proof",
+    "controllers.realtek.rts5766dl.translation.reasons",
+    "controllers.realtek.rts5766dl.translation.rom_link",
+    "controllers.realtek.rts5766dl.translation.rom_queues",
+    "controllers.realtek.rts5766dl.translation.rom_reader",
+    "controllers.realtek.rts5766dl.translation.rom_reasons",
+    "controllers.realtek.rts5766dl.translation.rom_source",
+    "controllers.realtek.rts5766dl.translation.samsung_levels",
+    "controllers.realtek.rts5766dl.translation.shared",
+    "controllers.realtek.rts5766dl.translation.slc_levels",
+    "controllers.realtek.rts5766dl.translation.snapshot",
+    "controllers.realtek.rts5766dl.translation.tails",
+    "controllers.realtek.rts5766dl.translation.translator",
+    "controllers.realtek.rts5766dl.wtr_bypass"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-25T05:21:10+05:00",
+   "min_build": 253,
+   "python_tag": "cp313-win_amd64",
+   "note": "RTS5766: программа читает через NAND и диски с другой ревизией ПЗУ контроллера (например, TG256GG3M на RL6577) — нужные места в ПЗУ находятся по коду самого диска. Сбор карты стал строже: лист, место которого не удалось установить однозначно, остаётся «не установлен», а не получает чужое место.",
+   "min_api": 2,
+   "requires": {
+    "realtek_base": 1
+   },
+   "replaces": [
+    "realtek"
+   ]
   }
  ],
  "revoked": [
@@ -42314,6 +42411,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-25T05:16:09+05:00",
- "sig": "28ebbcf57bcf4ea90e921dcf4104b5cdd9daf4b336e6168b27b000b625fc79301a38cae52401fd519e02dcf04873b7a5acdd0b31dd49ca96f6bd5dec60a04ed6b3fee070acacb67d799f4d6bae3e48f066544d8f4f9ff547daa0ba7ce2a635c993ab220bc4e863fa79d77024637258c05322b463ee2a1b1efab344a4c17736a1f9a36f9185b87253b3721496b8a85b67436e19655eb5e9203ab061baf1641a6c8d385c5e25fb731f447aebfb7dc24c2718afdbcfb80cb678295c3ad2b5082a4ef0e9aefc590ec24af1c23232606161385c0eaff409aecef067b53db81cddf41efc47b964aa54064073df4855e4bc2868581bb7bdb3283d62b79364f947e2df5982f7a7cb5ff9c6741d5ad554ef8d9ccb455bbc122a43743b3e9c3b335eb3930d67274795e2088c3550fc048645d706a9cb4b75f52ef835db8734d1d51b9472285a9014b901fd42f7a771e6ce4f0bc32831c83a131f158ce7b70467651335fca12b7fdc27a3aae808b023417fe08a3a777858ea06bb1f1bbe86e29eaf8e1612e8"
+ "issued": "2026-12-25T05:22:24+05:00",
+ "sig": "5db54b537888ae52663b626359267b1d10888a445cd7a1ef7f167e80b2af097e616ecb973bbe7d7c5d26fa37040b5321b3779d6cc38a435aa43f114622c713a6ca962b396e9e2c252bdead4160bff17279894bf72f5d1585fe8bd30c1dee7a75e48cde5a0f236af32e5bb8a9f213cd89393eeaad5d742a11223566498d41f31cb4ca894cb2f93731bac89fed06fb2e0acf7662fa3686d450907d019f67e6a321132ee9827df1e00ee02aca2eef5748f51dcb112d971030294ad1a0beb7e6db5c08567978da19b5077f39dba47e9593d9878a3c0cc0223fe9f7c1445f595903fdcd5bd238c1d5446630dbf47ea8805db15e2ad953e3320a1607bae9d9b306d7eca7a8f913accd1f65e1f4189e9ea4b465144d6d31a1cc60daec4e9234c7c970bfd21722f18c0382abd3bbacb05f28947e3fb4f265beadba321613f5961c027a115dd739b95cbed91534da8cc2b1b20ae4dc6ce78f4c4044b36080c6b39b465c374afd4570322e575577fdf0a7016d9cd4cd6a4edd642a630279dcc10f55baaf2a"
 }
