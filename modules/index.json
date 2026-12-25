@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 709,
+ "serial": 710,
  "modules": [
   {
    "family": "smi_nvme",
@@ -43204,6 +43204,27 @@
    "replaces": [
     "maxio"
    ]
+  },
+  {
+   "family": "jms583_timer",
+   "version": 4,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/jms583_timer-4.ssdmod",
+   "size": 7655,
+   "sha256": "1fcd75797f97c85f27a63fc60128539ded3908350c1277b52ffcb8cf4179a5a3",
+   "modules": [
+    "modules.jms583_timer"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-25T14:45:08+05:00",
+   "min_build": 254,
+   "min_version": "2.3.007",
+   "python_tag": "cp313-win_amd64",
+   "note": "Переходник JMS583: если папка восстановления указана на диске, которого у компьютера нет, программа больше не задаёт вопрос об отключении таймера сна и не показывает непонятную ошибку — она прямо говорит, какая папка недоступна и где её задать. Переходник при этом не изменяется.",
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -43292,6 +43313,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-25T14:15:55+05:00",
- "sig": "205a61e3fb2810db75a8b5cbd7224228836b09f27b04f9beab310ead1ddca2072c98eaa76afb91202c0f421bda29b63be132f60fb01c67b51ae044da469ab8378beebc6f6ac547d37c3d306b0621f81297ad505eba1cdf1b2447db4c53ff079e382472c04f9cbbd5745a1ab6c791461f62b555dd489644b3234afaf5bd0ac9860b17cf627e7eb445fd979c2c3698cb7b72b641ff8169e3ea6da45edd693a50b27cb891904b2a4c09d923dd611f8ddec9c98d871909dd0f75b2f43126462753f66145003700cc36c26b8f5dbd66b22d24eb9a6659e88c632bbae29c763ab5589d368fc4c34ce658b3a21e21de7b45dbed0677426873e8257d33390f667c2adeb19741aaa0374c87a5f5ad669ab419379d62069766fdbeef9789afbf5a41239dd13e43de95097fb7b6cc50da15c966b3f0366275f365ffd5704b6a919b57f97ea0c846159d9a7b3cb7ed1959da900baa5dfcf220b8f7404e4b64d934b867f1c378d0b370fdf4fdae74332056b0e68c04c1bb4d514a787674ec38e46039f105dacf"
+ "issued": "2026-12-25T14:45:42+05:00",
+ "sig": "2dc1549902a75b4318e67ba0463e23d960d432af45211aa1b0bf3bf16268041abda0a296250772b2088a8f67747324cf7a7598f5a11f2f1af17920d1c0ab931672231d4c23bc2fb70b7947d91953464cc182701238ea04a6456c80a4137a2afd1109264a7fd2ec8ade875c568b49d79f4eaf703e46f7ad5986d0fdd02d1c43dfb3f2f950c619e92deb2956c7905f2e1f4a6f16db0fa594f5b33845ff5500d22edef6c69a130907a94e2e0193c2a45ba93ed3bfedc2625134318972b233354ff4c02413e6fca44bd56dfb6cd843368809a0fbd141d128d965cc9bb05a56f5e573c7d0e4ad3eadb9cb7e44b4bb89c104bcc9e71647e91a8602ca4c98c6258e609be0b3cde16da852215a2f9ff63af0428e534add330661c5f150872ad97377e95c568e42b0035f039b4b29a17eb3fc0167f988764cf31ba87339cb0f3df623c585f1559b6add7a44cd173e61cc8f74450a9cb86e1da57df5ebd068263ca581379938b1a320581c2150c19e1e47f4d98a7419430e6cb3ba018eaf6b7047a3974d71"
 }
