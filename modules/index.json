@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 707,
+ "serial": 708,
  "modules": [
   {
    "family": "smi_nvme",
@@ -43031,6 +43031,32 @@
    "requires": {
     "fs": 10
    }
+  },
+  {
+   "family": "ui_imaging",
+   "version": 23,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_imaging-23.ssdmod",
+   "size": 288763,
+   "sha256": "cc807c01de3e6aa8cb9792ebccd1e92e7ffc64493c220b9e7dcd8df20b7635c0",
+   "modules": [
+    "ssd_tool.gui.identify_partition",
+    "ssd_tool.gui.image_map",
+    "ssd_tool.gui.imaging_window",
+    "ssd_tool.gui.metadata_map_window",
+    "ssd_tool.gui.range_editor"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-25T13:50:33+05:00",
+   "min_build": 251,
+   "note": "Создание образа: галочка «Перечитать ошибки и недоступные области» теперь выбирает способ чтения трудных мест. Снята — быстрый проход без дожима, места, где диск не ответил, повторно не запрашиваются. Стоит — трудные места и ошибки вычитываются как можно полнее (дольше, но больше данных); у MAS1102 это вся таблица порогов и серия мягкого чтения. Подсказки у галочки и у числа проходов обновлены.",
+   "min_api": 2,
+   "requires": {
+    "imaging": 32
+   }
   }
  ],
  "revoked": [
@@ -43119,6 +43145,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-25T13:49:14+05:00",
- "sig": "1724cf40826c42184da66f2a5c8ed69f0afeb615ed93b69f8866e57aae3498e658528f8f98f76315d1c3c13d2f0b333eb86f8407a1dd5a7e19b907a7db194579378701f91b3d284c60e64a6231f0e319a2d0dc63f08c65c4e22e64c6b130b3ac0de3574fb915aab80d751febf3654eca113b4e50320d7c8c69c8148eae28268d79fdd5ef725eb2b0634c6e4a864451d0890347dae428c9f5f9c8ca2faa59589b873212a45cceae0e7189ba09bee92a51c807f0fdad2cf686e82363a202edf8949528e4e91ca193c237beb6708d5d0c85056017602c0734c2550cf5b627e06c5dbe01d12434bd64a5e04be413aa903bbf1dd8559c0f5dacacbc54807a29373da4b6526e3676f4442ae53e1230f68628ce697e238f718a073313c19ca7251aca35193de02713342dde3a25036da0a96aec943462b777191d0ba37c88b530363683e57913082d7c2cda3a727862cac0784d8f32f0d2fe85d7ddbbdb163f14ac88a2ebd0ab0be5290f9548d7c6fd022b55aa8d534ec3fff9dff72bb6868fbb2954d5"
+ "issued": "2026-12-25T13:51:16+05:00",
+ "sig": "163497cf8a1d9b7156aa09179cb9659a62a737ca41d6ff32c0144fdcdd2ae19a467186a9ae1c52a6bf698220fa7e630b30b9c387df94243beb8146e4ebfe2d9a1b5bb87b1ba0b6f2946171378418b17b751e70a8b90c4381b245c64dc85b644c831c410c51f187b32b3bd827ba238c5ec028094d0dbbc3c976432e2eab75b4f70d2820c61a8bbfca32f9686aa70f08d1ea012506015a30e608a250d0fd9f33a4cb895d20c3f294fabea8222f13daf4953a074b7cae7ade1b24fb1ae95a88e8689f2eeff65ccf0a944770fc90f7a3587eb28c84e0dcb7fb4da31b1b374ca4da21d9923d84c6d4b6a50b8e57a3ea95a95889cdf7e36fcb57d28e0c3106dcb586d46430b3e72d1f99fbc9bc5b18c593100facff833bf05837996f5c180590dd3926665cea3c49669d605a21d498caf2227181bf882a9ecba3a833694d5944dcbd37d07981ee1db736caca737031b4f6191202bde4cbcebb8f0793f2c1f5ecae92167f34a657f90e4f67e65e95768aa8c3d8c82d8db66e3f8daeb73d971dea93f12f"
 }
