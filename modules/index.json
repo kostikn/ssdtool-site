@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 712,
+ "serial": 713,
  "modules": [
   {
    "family": "smi_nvme",
@@ -43487,6 +43487,32 @@
    "requires": {
     "fs": 10
    }
+  },
+  {
+   "family": "ui_imaging",
+   "version": 24,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_imaging-24.ssdmod",
+   "size": 288745,
+   "sha256": "68d63d7d3005f95252aabb418e1621e23bad598b86969dbf6e58ebc1ff2f0b97",
+   "modules": [
+    "ssd_tool.gui.identify_partition",
+    "ssd_tool.gui.image_map",
+    "ssd_tool.gui.imaging_window",
+    "ssd_tool.gui.metadata_map_window",
+    "ssd_tool.gui.range_editor"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-25T18:28:49+05:00",
+   "min_build": 251,
+   "note": "MAS1102, создание образа: копия начинает читать сразу — долгая молчаливая пауза перед первой страницей убрана, а пока программа читает вперёд, в окне видно, сколько пройдено. Трудные страницы читаются быстрее: мягкое чтение идёт первым и пробует все части страницы, а подбор порогов, который на таких дисках почти ничего не даёт, перенесён в конец прохода.",
+   "min_api": 2,
+   "requires": {
+    "imaging": 33
+   }
   }
  ],
  "revoked": [
@@ -43575,6 +43601,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-25T18:26:21+05:00",
- "sig": "12956ed3279238bf68f5b80ef548b50d5fe62d150dbbe09d41f58473b81d9e8e860c6f357c7d2716b4ae1883f1554039d81a28de94429c06067a7961cfcbb7644cfe527a48a683df442d9181d551bbbb038c558e2d9a0bbbd28ce3a85cbd13abf98afd43a9beec3cdbcfc7ebeaa2242a7679fa6c574f30472777b07618913451928fefc880559e9bc3839d1636ecf7dbab8af177b4cac4aa682cbd227eaace7965363ad6956aeadb7ae773081ad57ea803b009b03b4d1d553ae67b58af328c0321f34941dbc6215d53e246213c7e1a69f1914ce2adfa2818b807a98d892dc8df508534da7e6c2414a2845cf66e60d2144d2b8fb5855e2d48c896fcf9470448d3fdf65f1fab7b80c06922c60972f64c1714560e3e3c5cb5eaf20242d5222a60f0aa58b997c583138d67b086078bc97b29a1c210603b4d065455b13b00215af641a9d18c4f812bb65735ff7398b842d65f8151f40e44dcc7174893d7b2aae0cc960b1a158226c0503426f72ad7e86b3648a39b24c1b8e02756f53ee01562db3982"
+ "issued": "2026-12-25T18:29:34+05:00",
+ "sig": "523b5ce636dd534879978da51013b2b381b0b50945a14d4533551a996b02638851786ac6e41f1c08c20433edd1b9bb8e66b573f6e56dcb6482623234ec094d2302739632435db07a9e4fc59f9a80963fcf77c5876274497936202c1afd8769becfdc68f6925d3b11cbe3e8bcc39a3e6f01fb3e1310b29767a31273e4858544ef750d35b335ca231d05350afc76ed3976dd186b0a430f484099c5755ac6098ffd02f773fe9264bc3737624d8f5f632728c2c651a69d01eb2e8cdf34f269ab7692f1463235f4b026dce6ef2cdd05e30e245f7afe470b104c4ccc759934b2c1c644dd8543a35648d6bd6532e79974b16b937f5adbb78ff46482f1a6244e9dc793dc59f3d080613960afe3cf0c527857242606c280f3fec47fe2297b0e1458502b44443eea338bf378749b3ac5d11eaf7403068842e6cde0c88d3e758e3f0dadcf08c15b21cfa4e1788440dcd6cb9de5e20d81ff30deab2074c87386da3f4596b2bde65c90ac6b94bd82044d97b58dd69dd1c47469240696ec26cf16bd5e9612a670"
 }
