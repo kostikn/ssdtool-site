@@ -81,9 +81,9 @@
   "mas1102.native_rr.soft_series": true,
   "const.ssd_tool.gui.imaging_window:WATCHDOG_SECONDS": 1800
  },
- "serial": 51,
- "issued": "2026-12-26T20:50:58+05:00",
- "note": "до maxio_sata 58: модули 56/57 не берут трансляторы, построенные на 55 и раньше",
+ "serial": 52,
+ "issued": "2026-12-26T21:59:38+05:00",
+ "note": "вернуть одному Димитру (SPCC): первое подтверждение приёма транслятора прежних правил на maxio_sata 58",
  "rules": [
   {
    "min_version": "2.2.5.207",
@@ -209,7 +209,14 @@
    "values": {
     "modules.auto_restart_when_idle": true
    }
+  },
+  {
+   "min_version": "2.2.5.210",
+   "install": "40d205e6",
+   "values": {
+    "modules.auto_restart_when_idle": true
+   }
   }
  ],
- "sig": "8b15b6d4378ed4735b97a9a215ab0698abf8b2827e2614f5f622b1453e6b35437b0d681eb34c38475d57e18535adb6788eb3d5fabca7ddb5cfbf4a4e3776726eed0f14faf0abde7b49d4dd72c0308de334926e7d48be18984ea54234c89ca6dc4b376cd2f644e976b8fba04d5ff7efebadf1bb24facbfd0d42d811d630c1cc1341ac64f19cbe8a8f71ac4648094d737eab1b391e85a26e28d80589a01c47ae5c838b91bcd2928c4253da0dffa85a5b68747f929576979e8066424f9f2619bdbf406245c922ecf930b651aa9934ecec292432e5f4d5b0ce253ef8493966729a0e604dcfcdd047098877c77df09b78cc88220248970fc792a68f8b1f9badefb2b618efd9c1350431115b262db67dc4a0e2e2d2de3fa32affafb568e37530b669d31e1f4661513b65201035453c9b18e94bc99c7900c6a9dfbd9667629d96ae05ee3cc2889df9dd0a7a99d78d054f75b683dd8ad1ff9379775eae33d18a3bae2f51aaf996994b41783af42550c0ca4a5f6e803a4ddd6abcdfdf8ecdc769499e2191"
+ "sig": "39a5179d75991f9ba7a1a6abc297f6f4d27a5fae24335c98497ab8f0cd9e5dfdabdc7557febbd5ff1813a53409efd494d3724020c185e177ddf480eb5fcb0b6e991fd098291c9c464854a64e17611b56b836fc9a6519ecf5580558ed2dab84cf4287863ca29d4a023a64d2ed7c0b8aae5ac4ed9557e3d258d1fbf7cfecb058ffeb6011ac23a21152e98301159c305aa14336d60960d6080ed12f26dcf869508e28ab533c9c91dd8b8a23e5f4b33eb4f3f55a1b60475b9e6fe0aa5ddc92a808f74a43836338740a196bd9bf83dd0bf8284960255721bb3e315f910eff5c825435dd5d5a50c37ff78b836d5417785b6a84c7ae174bb88e4daec2e1c91bcc5726931ef307241f305b06b82f85fc0939fc9d0a59a5a8c6e4232ef38bae8552742613d2057103c39b4f73a4df10ba2921a96edc2f189bdcb719cffc5c5c1898e8401f1cb212ed10398b619b924df7bddefb8741600f189390982b1af00664e906b5ad4287fa69fa4c8f53a58bf3fc7a16691690bf1d5bfa743a2e792f6aa3b2cdf28d"
 }
