@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 722,
+ "serial": 723,
  "modules": [
   {
    "family": "smi_nvme",
@@ -44605,6 +44605,106 @@
    "replaces": [
     "maxio"
    ]
+  },
+  {
+   "family": "ui_imaging",
+   "version": 25,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_imaging-25.ssdmod",
+   "size": 300272,
+   "sha256": "babda501d74a44e8dbe0d902236ea148ff343c842d6c24896ca9cd89f9ec163b",
+   "modules": [
+    "ssd_tool.gui.identify_partition",
+    "ssd_tool.gui.image_compact",
+    "ssd_tool.gui.image_map",
+    "ssd_tool.gui.imaging_window",
+    "ssd_tool.gui.metadata_map_window",
+    "ssd_tool.gui.range_editor"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-26T08:37:03+05:00",
+   "min_build": 251,
+   "note": "Окно образа: компактный вид (кнопка в заголовке), «Остановить и закрыть» останавливает и «Дочитать по карте», и восстановление удалённых; ошибка работы при закрытии пишется в журнал.",
+   "min_api": 2,
+   "requires": {
+    "imaging": 35
+   }
+  },
+  {
+   "family": "ui_main",
+   "version": 6,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_main-6.ssdmod",
+   "size": 315376,
+   "sha256": "845d6804d31235ee784b0b04d4e9d53ea4837f49d7fa5ebe1960bc295457d6a2",
+   "modules": [
+    "ssd_tool.gui.app",
+    "ssd_tool.gui.code_window",
+    "ssd_tool.gui.consent_dialog",
+    "ssd_tool.gui.device_watch",
+    "ssd_tool.gui.files_dvr_host",
+    "ssd_tool.gui.files_tab",
+    "ssd_tool.gui.mini_view",
+    "ssd_tool.gui.nand_window",
+    "ssd_tool.gui.point_chart",
+    "ssd_tool.gui.point_window",
+    "ssd_tool.gui.restart_when_free",
+    "ssd_tool.gui.rollback_window",
+    "ssd_tool.gui.side_tabs",
+    "ssd_tool.gui.support_journal",
+    "ssd_tool.gui.support_panel",
+    "ssd_tool.gui.terminal_panel",
+    "ssd_tool.gui.title_menu",
+    "ssd_tool.gui.usbdk_dialog"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-26T08:41:10+05:00",
+   "min_build": 254,
+   "min_version": "2.3.008",
+   "note": "Главное окно: сокращённый вид программы, меню заголовка («Заблокировать», «Код компьютера»), вопрос при закрытии во время работы — «Остановить и закрыть»; подключённый как источник диск считается занятостью.",
+   "min_api": 2,
+   "requires": {
+    "translators": 2,
+    "ui_base": 6,
+    "ui_imaging": 25
+   }
+  },
+  {
+   "family": "block_device",
+   "version": 2,
+   "core_api": 1,
+   "feature": "block_device",
+   "period": "2026Q4",
+   "file": "modules/block_device-2.ssdmod",
+   "size": 581402,
+   "sha256": "1c1651c33f138f903f5a9582a66006c6433908bb9a785cd5a38b4af572d4b744",
+   "modules": [
+    "modules.block_device",
+    "modules.block_device.gui",
+    "modules.block_device.initiator",
+    "modules.block_device.iscsi",
+    "modules.block_device.passport",
+    "modules.block_device.policy",
+    "modules.block_device.protocol",
+    "modules.block_device.reader",
+    "modules.block_device.scsi",
+    "modules.block_device.service",
+    "modules.block_device.session"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-26T08:42:50+05:00",
+   "min_build": 254,
+   "min_version": "2.3.001",
+   "python_tag": "cp313-win_amd64",
+   "note": "«Смонтировать диск»: если Windows не отпустила диск, программа говорит об этом словами и спрашивает, что делать; повторное подключение сначала снимает прежний диск.",
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -44693,6 +44793,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-26T01:43:04+05:00",
- "sig": "68836ae0175b86d370ee7b1f3fd3c24d3c07e54863f88cd34281f99d089c26d78e511ee2349e201ab629c676cad93169cb737a15e7262909f6707331f88b9fc902b0d7d9251937a0dcd2d4a757d39778de5c6a6ef2a57707745c89b4c7d74b757834abfe3e5979ab4ccc5ef5d4774248ddca62d210a87133ba6f3a3f686e733d2a4071e4ccd7e5c7042cbfe752722788475381dd3006117b9cceef99d7c08fbddb697eb9a8e2ebd54b1a9a62721809c8de81d8e7caeb53dbb0ef4337f8a36e880375e04af543761db81136626ff507746791ce07cfa60dee7279083eb548e42b0adf30346c014dcc99d5215ce02f61c02ea0eea6e32f67ab9e5174e21237abd96ddeccd03eb4889c557c13e29e88e09fde1b9f807f43b9399265e7ba8aa53ad8c2ba647248bf5ab8746c00c985eba838323a0bbf14a2fc70203ced487a72861e1307d42994f08be40c0b033ac70c1570ccf4e674890f1d82aea45483fcbe6f90a19660dfbad3fab19e2b9ea950e4092c62e86f61f09b1ba79343bfdcc18c9794"
+ "issued": "2026-12-26T08:45:10+05:00",
+ "sig": "8142d1f0a16b1c4bdc42f9c13cad71a7b08f6e9348c4ed1d400d51093252e717f0a0afe2c7f5484c5c73fd4f3fd45c7c9a332a117af85109886dc2c85f06ed2efab22a7f6ecac0de517954c41712765541ca13dc40df1979c88949065030831bf29cae9ae5eda442d9a466b8b80eb7af1f35b20fc4f7fb77ce5022c1886edab5f2890d2b41a80390d3175cf3c7252c9b4fa1039fba008938007dfcb8101669ecb295d5570ac727f8132ee0cff1cd1a66374d2c457f537f807df11e72f7a05695bfc9077e117aec20ca0d79df32dcc66667e20b57ce9c87e92d82fbd62dd9b4b5d33da91facb6ede6df5acc60950e376eaab9f2d7357d4340dbd470c05228b018dfa0cf1b43a2b0b27240a592f6e190e419f5e91f6d581e70fbd542c21920a1ffbd043405b6706ab25f7c70b15fa53092a87162b5d62b576f2cbafbcf0be0ef4889032d524b57597990a800628cea819a6af68128d9fb5dc1ca07932bf96ca809a4431b3208037719e00f4727b6b039f2fa4e4add38b976e897d326a5511082c1"
 }
