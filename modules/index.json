@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 730,
+ "serial": 731,
  "modules": [
   {
    "family": "smi_nvme",
@@ -45497,6 +45497,49 @@
    "python_tag": "cp313-win_amd64",
    "note": "Флешки FirstChip FC2279 с памятью Micron TLC: если одно и то же место записывалось несколько раз подряд, в образ идёт самая поздняя запись (раньше в редких случаях бралась прежняя); если раздел на флешке кончается раньше записанных на ней данных, программа предупреждает об этом. Если транслятор и образ такой флешки уже построены — постройте их заново.",
    "min_api": 2
+  },
+  {
+   "family": "ui_main",
+   "version": 7,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_main-7.ssdmod",
+   "size": 321508,
+   "sha256": "5862353f8f1dcaa7f6471ce28293d961f4572c6641e3cb096908002ebac42522",
+   "modules": [
+    "ssd_tool.gui.app",
+    "ssd_tool.gui.code_window",
+    "ssd_tool.gui.consent_dialog",
+    "ssd_tool.gui.device_watch",
+    "ssd_tool.gui.files_dvr_host",
+    "ssd_tool.gui.files_tab",
+    "ssd_tool.gui.mini_view",
+    "ssd_tool.gui.nand_window",
+    "ssd_tool.gui.point_chart",
+    "ssd_tool.gui.point_window",
+    "ssd_tool.gui.restart_when_free",
+    "ssd_tool.gui.rollback_window",
+    "ssd_tool.gui.side_tabs",
+    "ssd_tool.gui.support_journal",
+    "ssd_tool.gui.support_panel",
+    "ssd_tool.gui.terminal_panel",
+    "ssd_tool.gui.title_menu",
+    "ssd_tool.gui.tk_collect",
+    "ssd_tool.gui.usbdk_dialog"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-26T15:28:07+05:00",
+   "min_build": 254,
+   "min_version": "2.3.008",
+   "note": "Исправлено зависание окна программы («Не отвечает») — оно могло случиться в любом окне, чаще во время остановки и перезапуска копии; диск и образ при этом не страдали.",
+   "min_api": 2,
+   "requires": {
+    "translators": 2,
+    "ui_base": 6,
+    "ui_imaging": 26
+   }
   }
  ],
  "revoked": [
@@ -45585,6 +45628,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-26T15:09:29+05:00",
- "sig": "6f18268c449f4620cd2820131e023725f22bfb989aa588975ae3f1eb5c3a1eacf7ef04b0e8a833ce747fc145276087b554bfb239178d1c3e8607a29b67447ad9610ff39fa06ece8d3adff70ba85f4ab068ab770584a7ee93b8bbcd63ede88c0c982e2552666d517500bb42833229740d22754d736527f1d289ed4d301eac3ec7eeae5dbb9dbcb8b573ace0f6d7516a27d8036749c236f838d4e41ea12d7f2d499fbef6beb0b9b34a0e3e9bcb2edccc88a764c30ea6ef4f8dd68de78f9e7a4d7688c2a1ef5e246c0a90916617dfc6f705b32f094af4627cc5d51737911d69e21ebc43e82c269e2d8f4d670ca9d935f6a4428d5d1838752a877ead491fac2b6f189e3d12c8eb214499a5c8addee8fc6ace80b8fe48bff512673a001315acd3b729b45f447863e9200589381a661de141e7d0a98ce8c1cdae444f06cc289bc2ee6076efb4286b209999a89aa5866d823c70ca30cdfd090bee081cb8a1dfbba965d35aff11eb4205e65ab41bf30c3217efd0a2acbee3d17f58b8421c49c4d4ca38bf"
+ "issued": "2026-12-26T15:30:55+05:00",
+ "sig": "1e085891bbc591605d7a6c1bd17706d319a3a65eecedc09f260a17a3dd7bb7c1e2fea5fda3c31038582d60613b494565eb3b512d6038501f2a5c5323206482f1db55ecd4b64b4a07b625515502d757a4b8292c9dd67162197a6653d43f75dd7cbf9b726c5bfb383b08a65347f80ff44e34cfd0862b19f5e22d1713c765cc62edbdceece31b6756dbacf85c6c01ddc3978916deadf5653c0fb290ffc36621c3f7c67ef9134a4cb970848a5aa5e4a87a08640cf3094f038fd81047ee810bffd5b4e8fcdc8e17fb26277b537efc17132e068b60e17495836c219394b1f4762fff2fa232118cbc33bca4c833d83a525bf6bfa3289ed461efef6207260f9c426f0611724ca98de5c8d1d0f2c0aa341102d7f77cee7dcb53191bd2d61ec5ddf859539159060ef20d3173f3bb685a384826674197f9151ef88cdf1dbb9f0c1b75907fad26dff5fa3016db1445e9a4c55221e991bd0dd9abc772bee66abc020303f394a532e3a3ed3dc956aa9b6d6b488c4f2d6cf812391fb3f56d6bb1f8133f322bb63b"
 }
