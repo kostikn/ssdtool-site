@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 723,
+ "serial": 724,
  "modules": [
   {
    "family": "smi_nvme",
@@ -44705,6 +44705,71 @@
    "python_tag": "cp313-win_amd64",
    "note": "«Смонтировать диск»: если Windows не отпустила диск, программа говорит об этом словами и спрашивает, что делать; повторное подключение сначала снимает прежний диск.",
    "min_api": 2
+  },
+  {
+   "family": "smi_usb",
+   "version": 6,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/smi_usb-6.ssdmod",
+   "size": 3794683,
+   "sha256": "a6dd8d07513f6adf561112d8cc5fb3b0cedefebac99509cd2ad2b3ec0191cc2b",
+   "modules": [
+    "controllers.smi.sm3281",
+    "controllers.smi.sm3281.binding",
+    "controllers.smi.sm3281.column_window",
+    "controllers.smi.sm3281.dirtree",
+    "controllers.smi.sm3281.fsmeta",
+    "controllers.smi.sm3281.geometry",
+    "controllers.smi.sm3281.gui_actions",
+    "controllers.smi.sm3281.health",
+    "controllers.smi.sm3281.keys",
+    "controllers.smi.sm3281.layout",
+    "controllers.smi.sm3281.passport_reader",
+    "controllers.smi.sm3281.plan",
+    "controllers.smi.sm3281.plugin",
+    "controllers.smi.sm3281.pool",
+    "controllers.smi.sm3281.prepare",
+    "controllers.smi.sm3281.progress",
+    "controllers.smi.sm3281.protocol",
+    "controllers.smi.sm3281.ram_retry_v4",
+    "controllers.smi.sm3281.raw_bch",
+    "controllers.smi.sm3281.recover",
+    "controllers.smi.sm3281.scan",
+    "controllers.smi.sm3281.scrambler",
+    "controllers.smi.sm3281.sm3265",
+    "controllers.smi.sm3281.sm3265_retry",
+    "controllers.smi.sm3281.sm3267",
+    "controllers.smi.sm3281.sm3270",
+    "controllers.smi.sm3281.sm3270_cache",
+    "controllers.smi.sm3281.sm3270_retry",
+    "controllers.smi.sm3281.sm3270_shift",
+    "controllers.smi.sm3281.sm3271",
+    "controllers.smi.sm3281.sm32xx",
+    "controllers.smi.sm3281.sm32xx_key_skips",
+    "controllers.smi.sm3281.sm32xx_map",
+    "controllers.smi.sm3281.sm32xx_nand",
+    "controllers.smi.sm3281.sm32xx_pages",
+    "controllers.smi.sm3281.sm32xx_para",
+    "controllers.smi.sm3281.sm32xx_rom",
+    "controllers.smi.sm3281.source",
+    "controllers.smi.sm3281.store",
+    "controllers.smi.sm3281.tailmap",
+    "controllers.smi.sm3281.unitio",
+    "controllers.smi.sm3281.volume"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-26T09:36:46+05:00",
+   "min_build": 250,
+   "python_tag": "cp313-win_amd64",
+   "note": "Флешки Silicon Motion SM3271: чтение данных из памяти, когда штатно флешка отдаёт нули (карта данных пуста — данные собираются по последнему снимку карты и обновлениям); непрочитанное не выдаётся за пустое.",
+   "min_api": 2,
+   "requires": {
+    "firstchip": 7,
+    "smi_sata": 156
+   }
   }
  ],
  "revoked": [
@@ -44793,6 +44858,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-26T08:45:10+05:00",
- "sig": "8142d1f0a16b1c4bdc42f9c13cad71a7b08f6e9348c4ed1d400d51093252e717f0a0afe2c7f5484c5c73fd4f3fd45c7c9a332a117af85109886dc2c85f06ed2efab22a7f6ecac0de517954c41712765541ca13dc40df1979c88949065030831bf29cae9ae5eda442d9a466b8b80eb7af1f35b20fc4f7fb77ce5022c1886edab5f2890d2b41a80390d3175cf3c7252c9b4fa1039fba008938007dfcb8101669ecb295d5570ac727f8132ee0cff1cd1a66374d2c457f537f807df11e72f7a05695bfc9077e117aec20ca0d79df32dcc66667e20b57ce9c87e92d82fbd62dd9b4b5d33da91facb6ede6df5acc60950e376eaab9f2d7357d4340dbd470c05228b018dfa0cf1b43a2b0b27240a592f6e190e419f5e91f6d581e70fbd542c21920a1ffbd043405b6706ab25f7c70b15fa53092a87162b5d62b576f2cbafbcf0be0ef4889032d524b57597990a800628cea819a6af68128d9fb5dc1ca07932bf96ca809a4431b3208037719e00f4727b6b039f2fa4e4add38b976e897d326a5511082c1"
+ "issued": "2026-12-26T09:37:53+05:00",
+ "sig": "38b55477387ed9b6ee7a6bb61e0f5f74eaba4ada61b845d7bc6558822fd4761e0050e169602d292012482a8f5aa7d7b98414e3172f41c18fb5a4e57dd01249a3e80207ca742f5ca35184eeb74cab34fd07e3c48c7830a1f0ad7317972a407aa8ebfc54e8919800aba58c9f71ed2417770aa173266b09ecb2cc888e7a383dd027b3503ed891030b44a0a55105422ab32f3dcd2a5285cad282bb7f38da3fca6583cef408320e2c14a972cb431422cf664d2a53f6a3083416fe49ccf97634f9e968c3d889eb6aa1483657977911c98789685405802048649ab631bb915f73ac7f981cae95c5083b081deff5e30fcef7743af3c10618647cdd1ed9c98168799806501a6a92cbf00fce17b19df7a43069c3199d98ffb8b9a515b0b3bc1336d4628ec8a5945dfc27ccc74a5bf6f1f02514b514b1d5db742d04052028420cd2c30ec4067bc3470ca97d8136bf9b37f56263d9bb1fdb14c6b71676d5f2d1312589757cf05c3cd072437691bf3cc1dda2e3f2eedc5ffcc4fed0554a14d52ad39ad1cc001a"
 }
