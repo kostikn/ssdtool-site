@@ -81,9 +81,9 @@
   "mas1102.native_rr.soft_series": true,
   "const.ssd_tool.gui.imaging_window:WATCHDOG_SECONDS": 1800
  },
- "serial": 41,
- "issued": "2026-12-26T15:08:06+05:00",
- "note": "владелец 26.12: установке Валеры — автопропуск откладывает страницу, а не остаток цепочки (P220 X2-6070); сторож 1800 с всем",
+ "serial": 42,
+ "issued": "2026-12-26T18:27:57+05:00",
+ "note": "владелец 26.12: меньше ручной работы — установки под слежением сами перезапускаются, когда свободны, получив модуль-исправление",
  "rules": [
   {
    "min_version": "2.2.5.207",
@@ -199,9 +199,10 @@
    "min_version": "2.2.5.210",
    "install": "1cdbd376885544e6a72f18b6a1538425",
    "values": {
-    "imaging.chain_skip_stretch": true
+    "imaging.chain_skip_stretch": true,
+    "modules.auto_restart_when_idle": true
    }
   }
  ],
- "sig": "64dfd13b91a78e7012961a5da32617e931813ad504711a9a0c34a4177d324ee2c4a32159cefab3d5cfed0ecf6d20cb11bfb272f4414912b3cd4a8b804be2ba5532d1c1afafd2589d21e0a2e9882b82803da7751c78d2e4008d1c58f75700696b49648feb4ce30088443ebf27fd470a9eb196857e416cc8f1fe29b260486ce0529874274f6fe7d690bacccd6396aa175738451a4ad7d9c4e594867c528474664d19577b6ae5695f8818f36687c7e4d32ff6948babfb04ae6028e048e48acf84e32a4949a0223c99ea5b98544fe18b0b6180b668898ee381ed07eebdbdd6acb37d6f6d1a1a8315e384921c7e54b132d4eba91c5c2dc617ad7b03ca616c6c72cc9f05a5451ac5e778a1cd7ff409693c451e1327854d0df05bd0b93c4cb5c52852da2e298fbef8119bfa014edf7e19cfb4c0cd3ee73f50dfc0404ede9cd789b6941a19c8ad5918c289c3624c8df4ce41f4c07ff4da4b58ed86403ad07b64a0d203861e1db9b2ec5ca8e148a0430788f479c24db7a161ec15d9d74c5112ef75812719"
+ "sig": "92be8a074c75e5c1f1ccebc6e3c4ae276cb49a13ae8a39c13b633a7cb3d239d79dc8a147daf8661a826212718c852ef842378b8d8b753690be9cb9f7fb26be7e35454be9a6b1ac0ecf671ebc216f9150b872e59117d027c87991f4620380a8acd941b0d45fbe20a9ca91c99cdd58396f739d9c2251bbe2c23ccb4ce8aecb4673037ace7c03c43148757f78f8bebba2143e0fde170c6697d2f39cc14e25af55f42da0ac92edb6ac24413661173fb3267d7c7a26f89b831ccdf967042e129640c4d6ec3c548edb52d83cb979cdeaa9934d79038a15601f8423f218f30caf0d3a1c82f530a6f497103dde1fe6a45c5fd27f5c2b9dd2ff70d5f4dde8813a10636a0e52b1d59cc20886fa957efb05fcb7511585fae08c3036d36156ee416fa66b4a21206df88648cec3c86ca241f4b21fdbdd7c819ce0324179d72caf75c0132328637266dfd3195a9ad64aa9f90621e420449613359e0ae0c76a50e3c95d3a07dfbd3626822d4e76d23bf2b9003fe32a37110ae4e65761007bfdeb956c25089f2afd"
 }
