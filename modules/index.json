@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 727,
+ "serial": 728,
  "modules": [
   {
    "family": "smi_nvme",
@@ -45264,6 +45264,71 @@
     "ui_fs": 9,
     "ui_imaging": 26
    }
+  },
+  {
+   "family": "firstchip",
+   "version": 9,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/firstchip-9.ssdmod",
+   "size": 3695278,
+   "sha256": "a26e0bae5a76d547dcf94bb9d6ba20c20dfae69fec4d08d9f6d2474550d92d18",
+   "modules": [
+    "controllers.firstchip",
+    "controllers.firstchip.fc",
+    "controllers.firstchip.fc.addressing",
+    "controllers.firstchip.fc.anchor",
+    "controllers.firstchip.fc.bch",
+    "controllers.firstchip.fc.binding",
+    "controllers.firstchip.fc.constants",
+    "controllers.firstchip.fc.disk_facts",
+    "controllers.firstchip.fc.dump_source",
+    "controllers.firstchip.fc.fc3379_ftl",
+    "controllers.firstchip.fc.fs_witness",
+    "controllers.firstchip.fc.ftl",
+    "controllers.firstchip.fc.gui_actions",
+    "controllers.firstchip.fc.layout",
+    "controllers.firstchip.fc.layout_search",
+    "controllers.firstchip.fc.lazy_numpy",
+    "controllers.firstchip.fc.lfsr",
+    "controllers.firstchip.fc.lines",
+    "controllers.firstchip.fc.mapbuild",
+    "controllers.firstchip.fc.nandshape",
+    "controllers.firstchip.fc.pagefmt",
+    "controllers.firstchip.fc.passport_reader",
+    "controllers.firstchip.fc.plugin",
+    "controllers.firstchip.fc.power_restart",
+    "controllers.firstchip.fc.prep_cache",
+    "controllers.firstchip.fc.prepare",
+    "controllers.firstchip.fc.protocol",
+    "controllers.firstchip.fc.rawio",
+    "controllers.firstchip.fc.reader",
+    "controllers.firstchip.fc.scan_cache",
+    "controllers.firstchip.fc.scrambler_search",
+    "controllers.firstchip.fc.scrambler_tables_learn",
+    "controllers.firstchip.fc.service",
+    "controllers.firstchip.fc.source",
+    "controllers.firstchip.fc.survey",
+    "controllers.firstchip.fc.u3_cache4k",
+    "controllers.firstchip.fc.u3_classpass",
+    "controllers.firstchip.fc.u3_ladder",
+    "controllers.firstchip.fc.u3_levels",
+    "controllers.firstchip.fc.u3_prepare",
+    "controllers.firstchip.fc.u3_reader",
+    "controllers.firstchip.fc.u3_scan",
+    "controllers.firstchip.fc.u3_service",
+    "controllers.firstchip.fc.u3_source",
+    "controllers.firstchip.fc.u3_transport",
+    "controllers.firstchip.fc.word_cache"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-26T13:45:31+05:00",
+   "min_build": 253,
+   "python_tag": "cp313-win_amd64",
+   "note": "Флешки FirstChip FC2279 с памятью Micron TLC: программа сама определяет режим чтения памяти и читает все данные (раньше читалась треть и образ не строился); загрузочный сектор из файла с образом диска больше не принимается за начало флешки. Если раньше был отказ — нажмите «Создание образа» ещё раз.",
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -45352,6 +45417,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-26T13:13:05+05:00",
- "sig": "440fbe6a682b9b63b8ab75855cb85fdbf82147e8ddb973951ef0aac97adac9fa308dedaec32b70b70621fbab512739f751ddee2d86c4713b5465323b1cc90cd0deaa1577b9e315d544fbe4ec8922d2cb9fa3a472d6ba3f1658e42566d56b45f3c4ea9c11bd3a2b0cd12511058bc77f59c2dd6eb1f59c7aefd1fa43675932ad43c9cfc29d8e0e394725d8c4846624a9a7cd4338b16000d0c20e0aaceaf63e5c25b63b416f5c6d20c3689a71f801696dd92e92412c88ba4bbe25a4936861562af748f04209decf2e631bf8551328d73e6da263f6e367c55e55a399e645241b9c6aee61d472663ddd2fd0ab4baf879fe20b5223e3256a4462dd233f0b443065b3a2cd10e89c515f6b77f053ac2497d578d72cc04520729696fb6c2b4b22704e752553a04d4d5057dd1fceb60d860e297584118790c182ccc832c3902220706abae12c3fce562eb10c7adaf009adf2521a8284b5e38eef1493f02505aeba44519d7b5cf85e4e54329b47f0e9c977709f5205db8b5b712a1b873ea2c7ced36589890b"
+ "issued": "2026-12-26T13:46:49+05:00",
+ "sig": "19da5276a427a85ed74113015f9cba642fb8d4888278cf0793572c6e31cf3e613c75f722d9397618a4617cb45135d9aeb030c5a04b9badc31331d49061f296d6ad1532d2be93333a9780fe7fdac3f9613f70a5eb211940d635935d9279a1a6eaaefaa3b50afdd1684f9a3763c6c324748cd5f0970df2d0dd1aedbd3c2e5b1c66fd39097908d09ab91cf6c5c4c75881d7caae345841fc173385f78a4d4253ffece6ce5197f9a614dbff324c4b936c9fc3e46ee9e1df3ee3334665c3bd72faa14145ff56a1d541e579e476ea062a41fc33adda7c1fb13c95c842d95ef7671694d62a1eb8146a5fd72753a850a79fd59ae2c1e24194d8ee61df602e93ef60cbd1014a07c67a556dc81f5236fbc71dcf28546ee34ac4fb7f09845f253bf8cedc8c4b30f1797e79fd3d80f01fead562200270051593728c0fbed2a3f3421f8cc35dd06e5ec911320cb19e75ab3bce25c8f2d2b61fec647ccbc1b1ce50a232e979aa22daeaced966f22fb888cb175a179bb2d2d254e9209e14c1f921d721b064eedb94"
 }
