@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 742,
+ "serial": 743,
  "modules": [
   {
    "family": "smi_nvme",
@@ -46871,6 +46871,66 @@
     "firstchip": 12,
     "smi_sata": 158
    }
+  },
+  {
+   "family": "flashid",
+   "version": 3,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/flashid-3.ssdmod",
+   "size": 38526,
+   "sha256": "c092baca953e933eef01d2fb98ca1949565389219248edd330b58592897e633a",
+   "modules": [
+    "ssd_tool.flashid.auto",
+    "ssd_tool.flashid.guarded",
+    "ssd_tool.flashid.id_mismatch"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-27T04:47:15+05:00",
+   "min_build": 253,
+   "note": "«Прочитать Flash ID»: «Стоп» сразу освобождает диск; после ошибочного выбора контроллера режим «Авто» снова верит самому диску.",
+   "min_api": 2,
+   "requires": {
+    "realtek_rts5763dl": 3
+   }
+  },
+  {
+   "family": "realtek_rts5763dl",
+   "version": 3,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/realtek_rts5763dl-3.ssdmod",
+   "size": 925078,
+   "sha256": "367d5d3d474dd0157af7768a90fe37e073ac73ee31a16aa6f266a9cf5fd40e7d",
+   "modules": [
+    "controllers.realtek.rts5763dl",
+    "controllers.realtek.rts5763dl.cpu",
+    "controllers.realtek.rts5763dl.gui_actions",
+    "controllers.realtek.rts5763dl.link",
+    "controllers.realtek.rts5763dl.loader",
+    "controllers.realtek.rts5763dl.memory",
+    "controllers.realtek.rts5763dl.plugin",
+    "controllers.realtek.rts5763dl.probe",
+    "controllers.realtek.rts5763dl.rom_buttons",
+    "controllers.realtek.rts5763dl.session",
+    "controllers.realtek.rts5763dl.source",
+    "controllers.realtek.rts5763dl.tables"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-27T04:48:55+05:00",
+   "min_build": 253,
+   "python_tag": "cp313-win_amd64",
+   "note": "RTS5763DL: программа ищет параметры памяти во всех копиях на диске; если не нашла — так и скажет, питание переключать не попросит. Если связь оборвалась или память замолчала посреди чтения, программа переключит питание сама, а без реле попросит вас и продолжит с того же места. По запросу поддержки может прочитать ответы памяти диска (только чтение).",
+   "min_api": 2,
+   "requires": {
+    "flashid": 3,
+    "realtek_base": 2,
+    "realtek_nvme": 50
+   }
   }
  ],
  "revoked": [
@@ -46959,6 +47019,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-27T02:22:59+05:00",
- "sig": "89120a4071d7a3d31f5d5a88d246e369bc1818743018823b7dc44def27b9ee49844de974974b7b2c0c1984515e10998732f7c3f0ec85bf79bcf18e8fee69aa6cc7257cdbc34752c0ef18375ef5254f5fe482dc50e1e76ed4b5f268cbabeaea3e1120507c5db00b1b2f7583bfa78c040a86ec6f3a98a2a43987fce28fb297d634f3b99a99e687c0dde7306f86c23d341679a47c1854fb12d4ae4d9a6bae2c0fd349c61da291703ae4b7307cd392562a6c761ff8d11f9e5ad5955aa903e0e776da1428d5975f836705af73326dac38e366ef2a1c17805f78d7dfb80e6c355df41604a5ad8ce36a58ce73958b278d992bd283e99a12cb4cb3e5df5df2272dbaf5749c5349f00f5b9782990a027d71c96c870670f80c340256287530244f38a3b76177b83949c7bde04c3822d22eb974a4f81c8a6551824d66ec09508931fef8cdcb621882ec20cfad873c99e22c1e00d26726ea08414174bbdec2d8c3bf25aa75c6a536c96f0f305210ad734cb2b706aa28d3992710314423bd2618f14cf46cf446"
+ "issued": "2026-12-27T04:51:08+05:00",
+ "sig": "45848b7e58f76d37b02aa9c5c88f1fcffa0d356c43b0cf28119949efaa8a7e10387771e4fed505e3b06a59c8f182308ea69aee61130329a7a7a0215dd3795502518c07132896f279376830a513d8bf21698275cf770d8dcd391a5292592697ea24b11f223d3731a083af03d799253dca4a6defda3a597f41946b88be6bcd2cb1d344478276098198211efa55571c1f8298c289234b39afd8d0e39aa4f49117109478df4aa809dc1ab67928e71f0fbd55d8eac8dee1c3a73d490752e22ed52fd9aa5117c1f180bea0f2e4ac102bc0967eeebd05a1e39745faf76e50b4382b75c73e47f4fdd221a859de35e82b34a0f9333631d8801393e51a90d08054549dbf6e9f5d7dc459523bdfe4ca3e0f006523ef7098576349b35489ad34780575f502dfc8e6eb58eecaf9d8790974521a3e41037623a51b448fd3159cd7bebd900d52bceccdc905853910812579c76fe1c173bf5bb13cac6a868b81f5099a7bb06901bc5fe1681418bd8b39829a318d2fac13adb61b2325c738bb7b16a427daf53220ac"
 }
