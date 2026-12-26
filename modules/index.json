@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 740,
+ "serial": 741,
  "modules": [
   {
    "family": "smi_nvme",
@@ -46681,6 +46681,65 @@
    "replaces": [
     "realtek"
    ]
+  },
+  {
+   "family": "flashid",
+   "version": 2,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/flashid-2.ssdmod",
+   "size": 37604,
+   "sha256": "ade9c20397775704552f9bbc1870ce100d9299e76857c54a9cc361da4c1e3c5a",
+   "modules": [
+    "ssd_tool.flashid.auto",
+    "ssd_tool.flashid.guarded",
+    "ssd_tool.flashid.id_mismatch"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-26T23:55:09+05:00",
+   "min_build": 253,
+   "note": "«Прочитать Flash ID»: если программа уже узнала контроллер диска в служебном режиме (ROM), ему шлются только команды его собственного чтения ID — команды других контроллеров диску больше не посылаются. Если своего чтения ID для такого контроллера ещё нет, программа скажет об этом словами.",
+   "min_api": 2,
+   "requires": {
+    "realtek_rts5763dl": 2
+   }
+  },
+  {
+   "family": "realtek_rts5763dl",
+   "version": 2,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/realtek_rts5763dl-2.ssdmod",
+   "size": 782439,
+   "sha256": "e2ec5ede5665628df60154cbb017c6b8192d902bb5337758e9d13d0f795d7b8c",
+   "modules": [
+    "controllers.realtek.rts5763dl",
+    "controllers.realtek.rts5763dl.cpu",
+    "controllers.realtek.rts5763dl.gui_actions",
+    "controllers.realtek.rts5763dl.link",
+    "controllers.realtek.rts5763dl.loader",
+    "controllers.realtek.rts5763dl.memory",
+    "controllers.realtek.rts5763dl.plugin",
+    "controllers.realtek.rts5763dl.rom_buttons",
+    "controllers.realtek.rts5763dl.session",
+    "controllers.realtek.rts5763dl.source",
+    "controllers.realtek.rts5763dl.tables"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-26T23:58:35+05:00",
+   "min_build": 253,
+   "python_tag": "cp313-win_amd64",
+   "note": "Realtek RTS5763DL в служебном режиме (ROM): «Прочитать Flash ID» читает ID микросхем памяти самим диском, без команд других контроллеров; «Прочитать паспорт накопителя» показывает модель, прошивку, ёмкость, память и раскладку; после перезапуска программы «Создание образа» берёт уже готовую карту диска и продолжает копию, не готовя диск заново.",
+   "min_api": 2,
+   "requires": {
+    "flashid": 2,
+    "realtek_base": 2,
+    "realtek_nvme": 50
+   }
   }
  ],
  "revoked": [
@@ -46769,6 +46828,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-26T21:49:25+05:00",
- "sig": "8bd4292d6f75389fe75ad6eb79e1b755df11b356a6fae3d0cd125c71a9aed19c4ee00fdd28bce82a1e68517b34e96615531c0d203e3608b0138a0a915a868bfa608628578c70052001f03aadc1d853684109141fc94ee516fc697fe74c9942e925acf5fb6fa38d3f5b37e6202c6e86c642af9965f9b1dfdd8f505ff974684585d79302bb9f02e424a7074c55d5bb9aa861166403ca383d0cb751c695036d5436b23e64f8831fe2fcc4279a076bdbfe00b0d397ddeb8d6630f51cd3daac2a454b9a052e2af1efb2191c080e8fb97dfcb1bc952061d6334f33e495feff94b10b8af6fc3ce383e278a08bd575307b8a6e34f3f61ab30fbe55de6d6c2d401f9598f29c8367a5762ecb2a397f7e643a85ce87ca02b41a9cf3e37518adef87fccea4d75463192971657c504d184d0adb3f4b3cdfe344f628e692f88ce3d5fb548010af9d2d76fd9105bc4b26ac20c9f87b63f86157df42bdcbb30a87821b9cb5a8bd52cab5263b285d786701d90217026ba8c7dbe3857d7ac7158813b39ac0b7b2ffcc"
+ "issued": "2026-12-27T00:01:09+05:00",
+ "sig": "7a1d687ea4ea6083a76a24a8bae6c59b119de68450eb0497c861f7e4c2cfdc5e266832b1b7332c4f9ec72f283ee5451a7bd84b7cd99647bd80743d600eddea53b044534fafbc402a4d9ec36be6c4b341f6ce06bdbe173a1ea1bcc9a6bcfecf294dfab9d6918409b776838bc009fa03cc73c5620eedca792450ecf873510f80ead7d58ce70b4085855fb205d1b54d1e8f4866bdeb1b0f9b200a508560adf4f0e6edf480f4d0959a7cba8b35536771a347458b898e9102cf48021dc8cd464cca22c7cfc1af1a0b6405752a9a9427c437e3ca4b6c19b7da8f239f62446db79a12df4282b38f333bf1b7f6b0d7b0dddd20465e35ca1b1a910d4495a0ef94dcae04097ea3db108d3814043842be17a48fec75b8e6f09eaf3dbaad16e3efcc200eb1dd7ebe9d882ae76a8db0bedf1cf102e789c91be87cba3a7faaa2af1ebf1c7b126b9a8c33058479ec0c30757e8f6aaceeae705f9d5841e546a431c022ee43a16059ea5901af4e121a65459fdaa57383b4b649b2b9a1273a395ca1e199bb7a922c5a"
 }
