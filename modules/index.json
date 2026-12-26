@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 736,
+ "serial": 737,
  "modules": [
   {
    "family": "smi_nvme",
@@ -46225,6 +46225,74 @@
    "replaces": [
     "maxio"
    ]
+  },
+  {
+   "family": "realtek_base",
+   "version": 2,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/realtek_base-2.ssdmod",
+   "size": 443301,
+   "sha256": "7f6118db606ad5ad8e88dca87205c88a9484fae88d0542cce14e50445bbe1c9e",
+   "modules": [
+    "controllers.realtek",
+    "controllers.realtek._shared",
+    "controllers.realtek._shared.answer",
+    "controllers.realtek._shared.client_log",
+    "controllers.realtek._shared.flash_id",
+    "controllers.realtek._shared.marker",
+    "controllers.realtek._shared.named_licence",
+    "controllers.realtek._shared.original_parameters",
+    "controllers.realtek._shared.protocol",
+    "controllers.realtek._shared.rom_ram",
+    "controllers.realtek._shared.session",
+    "controllers.realtek._shared.started",
+    "controllers.realtek._shared.transport"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-26T20:51:29+05:00",
+   "min_build": 253,
+   "python_tag": "cp313-win_amd64",
+   "note": "Общий код Realtek: диск с контроллером RTS5763DL (в служебном режиме он называет себя «RTS5761 RL6358») показывается по маркировке на микросхеме — RTS5763DL.",
+   "min_api": 2,
+   "replaces": [
+    "realtek"
+   ]
+  },
+  {
+   "family": "realtek_rts5763dl",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/realtek_rts5763dl-1.ssdmod",
+   "size": 731011,
+   "sha256": "3df2f0d13509c7f23a66f20010855b3059fb353ec5c20dd085a88975641dcfd5",
+   "modules": [
+    "controllers.realtek.rts5763dl",
+    "controllers.realtek.rts5763dl.cpu",
+    "controllers.realtek.rts5763dl.gui_actions",
+    "controllers.realtek.rts5763dl.link",
+    "controllers.realtek.rts5763dl.loader",
+    "controllers.realtek.rts5763dl.memory",
+    "controllers.realtek.rts5763dl.plugin",
+    "controllers.realtek.rts5763dl.session",
+    "controllers.realtek.rts5763dl.source",
+    "controllers.realtek.rts5763dl.tables"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-26T20:53:18+05:00",
+   "min_build": 253,
+   "python_tag": "cp313-win_amd64",
+   "note": "Realtek RTS5763DL: создание образа в служебном режиме (ROM) через мост JMicron. Данные читаются прямо из памяти по таблицам самого диска; диск не запускается, в него ничего не записывается.",
+   "min_api": 2,
+   "requires": {
+    "realtek_base": 2,
+    "realtek_nvme": 49
+   }
   }
  ],
  "revoked": [
@@ -46313,6 +46381,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-26T20:30:45+05:00",
- "sig": "23fa6115d395cc6e1545ddb195f08dbf36ba1ead0ef1284d84431e5a1f7336a06d8d15da83251fbd2159d37cf09cbfcfc4fd24074dfeb229ead25ac084db0bf9a7f3210a4e9084b7365cc52b68752fad9eeaf6be388fadf0aab679b65312807fb3478a814d215ff2912d1a33566bffe16ce9b6a6e92afb968d8f3085f75c60b69cdf5c8267d5b459118026cc5e043da72277e7f466dc7165da5ecc9d72734a0d40c96c573f7828c33aa8abe4e657928b8dd382662b5d949306ca4f7d8f6304855dd52a3920863cc6f420233cb3ca3021761857029c78588084c4525232666a387424f3907ef8275f9dc99e825b2c21913f4b4df5012c02f2cf76b3ce5eb22c7110605b2e952764f11370e743151eabb4add63a4d99295ad6fe6205adc3634962ff6c0cd52890c87c7b48e1fa9caa24436ec0c3418666be57d1983b836fc94b31c2996d51455ed4f04175d5e5f7dbe1c1b231d59de249d74d23bedcf447d2aef992166eaaf38c5c886ba6aed77dddb12a2fe71adddd9e50a175697d451182153a"
+ "issued": "2026-12-26T20:55:25+05:00",
+ "sig": "09c4c684bf9c886b0afafdda2059f6f2f03e12213db6eaa24d3bdc5972f1e9777b4642c59c54092057fbaefe14a17244d35487a07f6bcf329fcc1bfa9e8d456fe4cb62ef435a754f0b9c63354f6b6e7b0e6ff7025945994a5bd33b399201b0729c7adfa676ac6dbbee7d81f0fe859c8a9cfd30759868dc7db8ee1dd8f5b0b29dd65ec49e46e1c19ed2f96c0f6f5569123f461b05d153886e7c15ec0fc1cc72c07638c75b7038726fb2c4bd75ff99938583fafece66ea206bd5b511a2fe04948e17f7c36eab653695dbb7fba40bc0f98a1c641e058e0b642140a448cca527698d98a9785c9d533bda7144fcef8d39fa5c59a04d7296c4177ea6a57af096a28c465253b2875bf73cc654f2a631d549e0015d8916734d659d1fd5db945032fcfbc8194d4c7386f85054c9a4ad6a6ef453f5eb047702e807529b94a8439a5680b57aba515453241a548be0edf75d04351333012ec724a29913a98dc390a1e0728745149db9c6a7da35d45d34057768e12816e2af282a58303d394ef9725ccd8d0b0f"
 }
