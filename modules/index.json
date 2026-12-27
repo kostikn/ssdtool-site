@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 753,
+ "serial": 754,
  "modules": [
   {
    "family": "smi_nvme",
@@ -50058,6 +50058,43 @@
    "replaces": [
     "realtek"
    ]
+  },
+  {
+   "family": "realtek_rts5763dl",
+   "version": 6,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/realtek_rts5763dl-6.ssdmod",
+   "size": 1260070,
+   "sha256": "e056633f307a56708c9ad2e44ba84936a515b7e82837380b92ee1f300def3f6c",
+   "modules": [
+    "controllers.realtek.rts5763dl",
+    "controllers.realtek.rts5763dl.cpu",
+    "controllers.realtek.rts5763dl.gui_actions",
+    "controllers.realtek.rts5763dl.late",
+    "controllers.realtek.rts5763dl.link",
+    "controllers.realtek.rts5763dl.loader",
+    "controllers.realtek.rts5763dl.memory",
+    "controllers.realtek.rts5763dl.plugin",
+    "controllers.realtek.rts5763dl.probe",
+    "controllers.realtek.rts5763dl.rom_buttons",
+    "controllers.realtek.rts5763dl.scenarios",
+    "controllers.realtek.rts5763dl.session",
+    "controllers.realtek.rts5763dl.source",
+    "controllers.realtek.rts5763dl.tables"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-27T18:18:42+05:00",
+   "min_build": 253,
+   "python_tag": "cp313-win_amd64",
+   "note": "RTS5763DL: исправлено чтение дисков, у которых память работает в режиме DDR (например, YMTC). Режим теперь определяется по прошивке диска ДО опроса памяти, и опрос идёт в нём же — страница параметров читается, «Создание образа» проходит. Диски с обычной памятью читаются как прежде.",
+   "min_api": 2,
+   "requires": {
+    "realtek_base": 3,
+    "realtek_nvme": 54
+   }
   }
  ],
  "revoked": [
@@ -50146,6 +50183,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-27T17:53:52+05:00",
- "sig": "1a09e0f5f287e2980fb8027236a31bc647441aca8d4b1381052880b210e8cc48c88fd4731ee11650589c6cc4daaeb7df168e1b3fd6402d94263c60e073a376843574eaf23bad98c15ded3f8e03a949ee29a4e8e8b6221c15dc2e9dfded7ad044d1f8925040f2dae6f743d3be02783e0b58f89e9f8b6450db5bd5c7afafcd90a4509674154436a8ae6109668a74893184ca46c182051c04519dbefc7457bc951336491bbc4fa2f50f9e4c5742108b20d80b95e5301e6988c4446af54005e8f834ca1b384ca72fefaca60bc10d3a712729dd5a38d5d7f27ede2b22fcf049779af7596f227531d55e21ecb7a7e2a09947776d23a156b9c1df72134dbd123d8c59dcdf5881e12b44b684ea04b57c9ad5c368aa0482c9f981421e349c74a724afe80bc387ec6e3538268b19e81a25ff0d1c2dd412911dcb80f98231dffaafc43b55e467b2c16f266c9b2f7429cd307eb98f3ba86bec7778235e6da20c7c3086a6cd9f592ac70a018d3ea56552110acef38673a495af437a6a9e470a7b78978a70727f"
+ "issued": "2026-12-27T18:20:49+05:00",
+ "sig": "13ec9c5a51f1ff389ee9f48c2daf1b4ec08928ee488a4bc80af00334dd02912a2b2c1a3440d627ac8be8c1e037c24658a7e735c5d60d9b9eb1b91be4369e52c641a6ee4090848a15a1aed867097fe030e12dcb3afc1a1ef06f46eb27ce0dfc15e7cb99814e37f4f1b8d7de167caee39e2215db8600eeeda6c049a951278130bdbc355e4beb3ef9b22bc2fa2633731fa0dceebb2b30b91f1182b1e0b6165ea00c99c9b8e694362ca9738a426b915dcf4979826429cb2ddc5cefa16866190ae87226939b6a4e2b87d66f564e02a80d85116041773d058fcf4fbe629919015aff15869d551bc996dcf2a204d5e51ef1b07a7472dfb95d9dbd3481da49373e63a5784b57863e646f5ac0550decd8d095868c838d19572399a99f1a0ff21b580a8319cd1ca763a0c5d82ec771201630f199d160aa132fbc82d03e4aceeb408b372168196859f2259e13779f0c55a376ed0d48f975baadd0d4c630461318effebfa6075181c695f4d6b51519205e90c8b53c945aa03c68243f67dec695e620e88c788c"
 }
