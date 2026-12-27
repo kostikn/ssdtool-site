@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 759,
+ "serial": 760,
  "modules": [
   {
    "family": "smi_nvme",
@@ -50877,6 +50877,54 @@
    "requires": {
     "fs": 11
    }
+  },
+  {
+   "family": "ui_main",
+   "version": 10,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_main-10.ssdmod",
+   "size": 378619,
+   "sha256": "d029b3398f9afef12079fb6f0d2928416d1a4a9191189f88a85d34b55fd5dbca",
+   "modules": [
+    "ssd_tool.gui.app",
+    "ssd_tool.gui.case_mark",
+    "ssd_tool.gui.code_window",
+    "ssd_tool.gui.consent_dialog",
+    "ssd_tool.gui.device_watch",
+    "ssd_tool.gui.directive_words",
+    "ssd_tool.gui.files_dvr_host",
+    "ssd_tool.gui.files_tab",
+    "ssd_tool.gui.mini_view",
+    "ssd_tool.gui.nand_window",
+    "ssd_tool.gui.point_chart",
+    "ssd_tool.gui.point_window",
+    "ssd_tool.gui.restart_resume",
+    "ssd_tool.gui.restart_when_free",
+    "ssd_tool.gui.rollback_window",
+    "ssd_tool.gui.side_tabs",
+    "ssd_tool.gui.support_journal",
+    "ssd_tool.gui.support_panel",
+    "ssd_tool.gui.terminal_panel",
+    "ssd_tool.gui.title_menu",
+    "ssd_tool.gui.tk_collect",
+    "ssd_tool.gui.usbdk_dialog",
+    "ssd_tool.gui.windows_sleep"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-27T23:20:24+05:00",
+   "min_build": 254,
+   "min_version": "2.3.008",
+   "note": "Главное окно: когда поддержка взяла ваше обращение в работу, в заголовке окна появляется «По вашему обращению идёт работа». Когда работы нет, заголовок обычный.",
+   "min_api": 2,
+   "requires": {
+    "passport": 2,
+    "translators": 2,
+    "ui_base": 7,
+    "ui_imaging": 29
+   }
   }
  ],
  "revoked": [
@@ -50965,6 +51013,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-27T22:00:35+05:00",
- "sig": "00018bcb3cf63c9ee9b3572e8f532f479924af6bea17ccc3112fde070f227a1659b6600f306715bd77979a01dfd4300c5c272f37bf380721e02a409ee1e6de590b4e17ab7f82df8aa7a169b931b048bd8afb634d0a688d430b612c452a7029ffc5661676061297f8a8588836bf7c50d95042094ada3427badcb4edb3a1c26257fc26647cb1532f16477e66e7cbf17f4667144b7a182be3b502184cddd6c3aaa7f4668fb3eb36741d563fc957c5a7947c149d89e1d915ba9cf0c4ae93d0851402fb5225416d9342bb732d74921b2e6e9b5224c799f2dd4c94a53339cb3f64d95094f10d41ba837c7f58f0638dc6b95f45380830d8051c5c58a57656e013f7eecfbfcb47ccd1adafbbce8e395b0386bb56255a75e3ede830655bcd60fef1a5737339c13382c966d1322f5661cc2f4170cc44b8e1c84df3118c4a485b828463fc9aecfbca049412c6612993a49ac7808f6fb87fa56898c75a1605a97415188d1bf3a516f0469760aa503adb8b2509f8a561bf76cd8726e8ed200d1e1551ca07bda5"
+ "issued": "2026-12-27T23:22:06+05:00",
+ "sig": "53ec55aff87ce40e816fc7ddf65a89013d276049889ae42ed0fb1d6e74ac17b36a22aa290b38679f183d71e0fcf3f99fefaaadfc90cdb0437834bd18d75e50a0fb6d7e6fb58b520a2da15b0c8abfdfbcf58e3112d6a9c07cf277bfafd1a805e6d6a062a346ccd9164cb4ba8a7162f7b0c443e54c7bb80eb83fbcd40113d3b3ab2d180ea8fcc84947e2891947a8e703cde9fb3f3417d4631af46e8733fbe522101f053badde3a318b3dae4ab6ce3e1f7bec028e59bf91aee258c044a2268794503ff450a99e98f4284fb5b2464df95026449563a8de6fa0de578cd4d59ab94e096958a98ff03f6af88fd512c56a6ca9f06874c46162096e1f1514d11e88ec8989b2c4da2c9ddd8dabba56c4daf5161731169fb44ae23c3924667dd65b7b39e4c6edf60512cbaa2145a40463b5bc6f3b9680363c4ca1a1532932da8ff1ba5239e3dca9dd17a5a3ce4d126656245717c6ce781ebcdbaa1fcc4568a3c549803a899685a873505513f39459baef8ed54cac83c1273f5b433ad22234f2cb8033ea6d19"
 }
