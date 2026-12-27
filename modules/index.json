@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 760,
+ "serial": 761,
  "modules": [
   {
    "family": "smi_nvme",
@@ -50925,6 +50925,92 @@
     "ui_base": 7,
     "ui_imaging": 29
    }
+  },
+  {
+   "family": "realtek_rts5763dl",
+   "version": 8,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/realtek_rts5763dl-8.ssdmod",
+   "size": 1459285,
+   "sha256": "ce341f6b961b22beeb52efc59a804673bbf1661475fc23560385ab4378fa44ed",
+   "modules": [
+    "controllers.realtek.rts5763dl",
+    "controllers.realtek.rts5763dl.cpu",
+    "controllers.realtek.rts5763dl.gui_actions",
+    "controllers.realtek.rts5763dl.late",
+    "controllers.realtek.rts5763dl.link",
+    "controllers.realtek.rts5763dl.loader",
+    "controllers.realtek.rts5763dl.memory",
+    "controllers.realtek.rts5763dl.plugin",
+    "controllers.realtek.rts5763dl.probe",
+    "controllers.realtek.rts5763dl.replaced",
+    "controllers.realtek.rts5763dl.rom_buttons",
+    "controllers.realtek.rts5763dl.scenarios",
+    "controllers.realtek.rts5763dl.session",
+    "controllers.realtek.rts5763dl.source",
+    "controllers.realtek.rts5763dl.tables"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-27T23:37:04+05:00",
+   "min_build": 253,
+   "python_tag": "cp313-win_amd64",
+   "note": "RTS5763DL: программа читает диски, на которых прошивка заменила плохие блоки запасными. Раньше на них был отказ.\nЕсли таблица замен на диске не найдётся или не сойдётся, программа скажет об этом и образ не начнёт.",
+   "min_api": 2,
+   "requires": {
+    "realtek_base": 3,
+    "realtek_nvme": 56
+   }
+  },
+  {
+   "family": "ui_main",
+   "version": 11,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_main-11.ssdmod",
+   "size": 379425,
+   "sha256": "09ea9fb2704ea496887d2f074862df2241198b6079093bfe0c4fc394655aabd7",
+   "modules": [
+    "ssd_tool.gui.app",
+    "ssd_tool.gui.case_mark",
+    "ssd_tool.gui.code_window",
+    "ssd_tool.gui.consent_dialog",
+    "ssd_tool.gui.device_watch",
+    "ssd_tool.gui.directive_words",
+    "ssd_tool.gui.files_dvr_host",
+    "ssd_tool.gui.files_tab",
+    "ssd_tool.gui.mini_view",
+    "ssd_tool.gui.nand_window",
+    "ssd_tool.gui.point_chart",
+    "ssd_tool.gui.point_window",
+    "ssd_tool.gui.restart_resume",
+    "ssd_tool.gui.restart_when_free",
+    "ssd_tool.gui.rollback_window",
+    "ssd_tool.gui.side_tabs",
+    "ssd_tool.gui.support_journal",
+    "ssd_tool.gui.support_panel",
+    "ssd_tool.gui.terminal_panel",
+    "ssd_tool.gui.title_menu",
+    "ssd_tool.gui.tk_collect",
+    "ssd_tool.gui.usbdk_dialog",
+    "ssd_tool.gui.windows_sleep"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-27T23:45:49+05:00",
+   "min_build": 254,
+   "min_version": "2.3.008",
+   "note": "Главное окно: отметка «По вашему обращению идёт работа» показывается и после того, как по обращению уже выходило исправление.",
+   "min_api": 2,
+   "requires": {
+    "passport": 2,
+    "translators": 2,
+    "ui_base": 7,
+    "ui_imaging": 29
+   }
   }
  ],
  "revoked": [
@@ -51013,6 +51099,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-27T23:22:06+05:00",
- "sig": "53ec55aff87ce40e816fc7ddf65a89013d276049889ae42ed0fb1d6e74ac17b36a22aa290b38679f183d71e0fcf3f99fefaaadfc90cdb0437834bd18d75e50a0fb6d7e6fb58b520a2da15b0c8abfdfbcf58e3112d6a9c07cf277bfafd1a805e6d6a062a346ccd9164cb4ba8a7162f7b0c443e54c7bb80eb83fbcd40113d3b3ab2d180ea8fcc84947e2891947a8e703cde9fb3f3417d4631af46e8733fbe522101f053badde3a318b3dae4ab6ce3e1f7bec028e59bf91aee258c044a2268794503ff450a99e98f4284fb5b2464df95026449563a8de6fa0de578cd4d59ab94e096958a98ff03f6af88fd512c56a6ca9f06874c46162096e1f1514d11e88ec8989b2c4da2c9ddd8dabba56c4daf5161731169fb44ae23c3924667dd65b7b39e4c6edf60512cbaa2145a40463b5bc6f3b9680363c4ca1a1532932da8ff1ba5239e3dca9dd17a5a3ce4d126656245717c6ce781ebcdbaa1fcc4568a3c549803a899685a873505513f39459baef8ed54cac83c1273f5b433ad22234f2cb8033ea6d19"
+ "issued": "2026-12-27T23:48:32+05:00",
+ "sig": "30bf34e311e2b6054b3d348baf00033e2fc998ecff1cdb22d465754ae692ba440e8c31b147c6dd49b860a748a70e054f22e7e2e55902d652d657b7ec5e479390c202959563d0a5c354927c8c7f9c0059ac00a243acd42ebf109c356357b8a43427a998f193604adfda826d997fdb66458b48710b7ea4a451908f482b97201651cc06c22309ae10938935439651adfb266371f2f8878a87910482cff92406ded62e9d4d32dfe5c4d8fadfebcf16cd3ac75349d72560305e08fb72d105de65d62040675f44a5e43b7419ab08115b032784abd60b09d05fff78757e36612a3d6c3cf009ce5fe887e2c021a26628411f7aa71e7ae93e750bd167ec5f328bced89d618c07175283371fcf7eeacc899eb3eca3dec8ad9853cc23385e9933e6b470fba88aa5daca2a064b78ad213e1a964efd2f357f80058e649fef584c1715f69b12bd772e6f74c581f91516fcb22d6ef6d2c8c7783b7852b50bbde047ff857522cf1dc60433da6d24808e556dbde05f6605fa8a47794f87b4e8cd7b762e799a64a06d"
 }
