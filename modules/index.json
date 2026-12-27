@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 765,
+ "serial": 766,
  "modules": [
   {
    "family": "smi_nvme",
@@ -51993,6 +51993,44 @@
     "ui_base": 7,
     "ui_imaging": 31
    }
+  },
+  {
+   "family": "realtek_rts5763dl",
+   "version": 10,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/realtek_rts5763dl-10.ssdmod",
+   "size": 1467233,
+   "sha256": "daa5e7be81bbe7ec3c272b71ffe1385982eb5327f3e2a8f28cea15b6aa203fb3",
+   "modules": [
+    "controllers.realtek.rts5763dl",
+    "controllers.realtek.rts5763dl.cpu",
+    "controllers.realtek.rts5763dl.gui_actions",
+    "controllers.realtek.rts5763dl.late",
+    "controllers.realtek.rts5763dl.link",
+    "controllers.realtek.rts5763dl.loader",
+    "controllers.realtek.rts5763dl.memory",
+    "controllers.realtek.rts5763dl.plugin",
+    "controllers.realtek.rts5763dl.probe",
+    "controllers.realtek.rts5763dl.replaced",
+    "controllers.realtek.rts5763dl.rom_buttons",
+    "controllers.realtek.rts5763dl.scenarios",
+    "controllers.realtek.rts5763dl.session",
+    "controllers.realtek.rts5763dl.source",
+    "controllers.realtek.rts5763dl.tables"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-28T03:25:46+05:00",
+   "min_build": 253,
+   "python_tag": "cp313-win_amd64",
+   "note": "RTS5763DL: служебная проба диска идёт без лишних вопросов при включённой автоотправке.",
+   "min_api": 2,
+   "requires": {
+    "realtek_base": 3,
+    "realtek_nvme": 58
+   }
   }
  ],
  "revoked": [
@@ -52081,6 +52119,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-28T02:59:36+05:00",
- "sig": "62f921a5c0aac23ac5755c9b4c170d295b5ffdab41c68900a6185c8d2323e617caf1066aa0629276d59db91d647135521843e7c77b4893081461330b35ac060216e867418310b4532a63b2508b82335c14f6ddb792746bcb72b354fcd15bb283ae7964b813c6561aa3c4184a6ba7dc422013a9c856c194180d8b7593610d358ab648518d638e2a3dd0faa589b092f453b2b07de4a062e01dc9f7fda0791ed0e6873e129b3883f4429073751ffd537346184ae1e6b9f86a95018b372933fd1c2bd46e38fd7fd135c904c87cb1e786423ba4df483d5eb8152a42ef31e15a2a2c94b132d47d4b8e68170da65877960d42db04ec54b15a55aaf648b20aff91055bfac5f0ec4cca97145c2052a87811da7affa90457e893e5cc949de3f03453d3e7cbd4e972c67e67f8486f4992e8e1f8acf2b8681fa93500ed56cf19cefb65492d05f0ae2f2ab1713c2eb0a756b530bb4014ac643078a17fc406bdcad3b8b7a0dd4015842ee7e1e2b832cd39a234dc86dba13a3e2957e5e56de522cb110dbb9f9b09"
+ "issued": "2026-12-28T03:27:27+05:00",
+ "sig": "457fd00ec0679c523297b104add05ae06a63420c70e2810477c005b108a5c926d9d762b21a3d4cb8827641abe96293f9dc24166b1e42ff5aafd7ba515df405cba301ac20d65685719f6f73159b83fa9929bc80e17af748fc30e50772e8b51dc3444380e2b796e77fa8f46f0ea37b15899310ec9f7556f77351b921ed1923fbc8b8123722cd3dc6f2a917c2321e424add0739d1786797149cfc2891f84f8f95bf768d72b32e7dd581cb7f5bfc58bf10d5767805fd65ab28365db4d6597428f7ee234d53b3b01f4ead756c29c677cac441c1510db21dd10163a1b33ec65f5d09013b1732f6db698b5ca8fc8baf82524e4eeff9e117ba8d75809d56c3e5e28cb87f276eb286aeaa96ebd03bf5a82d81777b4cb5ed49e16e9324499b21e2a49cdd6e4e8cdb7013dc90a7328d0c3f94aac677ec3fdb43a36c0c174f10f6c3c536dc667f374a3ac5a35983211f5029a2b880fa51a211fddc1ff050638a5b01f2d3a5d1ead21f97714e6931fcb460f861b29229f9cab237f5bb1bec944cb4878af1b80a"
 }
