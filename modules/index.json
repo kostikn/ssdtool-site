@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 761,
+ "serial": 762,
  "modules": [
   {
    "family": "smi_nvme",
@@ -51011,6 +51011,126 @@
     "ui_base": 7,
     "ui_imaging": 29
    }
+  },
+  {
+   "family": "debug",
+   "version": 1,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/debug-1.ssdmod",
+   "size": 21311,
+   "sha256": "bbb1901e61050b9a4f5c23555cedb40d54dea091268822286e69457cb0c78070",
+   "modules": [
+    "ssd_tool.nand.read_probe",
+    "ssd_tool.nand.read_probe_plain"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-28T00:08:47+05:00",
+   "min_build": 254,
+   "min_version": "2.3.008",
+   "note": "Проверочное чтение диска по просьбе поддержки: только чтение, идёт без лишних вопросов, если у вас включена автоматическая отправка служебных данных.",
+   "min_api": 2
+  },
+  {
+   "family": "ui_imaging",
+   "version": 30,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_imaging-30.ssdmod",
+   "size": 317618,
+   "sha256": "b918bea8a6914d222e0b544e458fdce66a685f351d583d58d67364c20ffd3ae9",
+   "modules": [
+    "ssd_tool.gui.identify_partition",
+    "ssd_tool.gui.image_compact",
+    "ssd_tool.gui.image_map",
+    "ssd_tool.gui.imaging_window",
+    "ssd_tool.gui.metadata_map_window",
+    "ssd_tool.gui.range_editor",
+    "ssd_tool.gui.resume_rest"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-28T00:15:55+05:00",
+   "min_build": 251,
+   "note": "Создание образа: поддержка может продолжить копию удалённо двумя способами — как шла или «дальше по карте занятого», без повторного прохода выбранного.",
+   "min_api": 2,
+   "requires": {
+    "imaging": 45
+   }
+  },
+  {
+   "family": "firstchip",
+   "version": 15,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/firstchip-15.ssdmod",
+   "size": 4085741,
+   "sha256": "b5cd36dca5d6d2b6d8c223eb261c8b9f68750c14a4461b1e02c34144a6088cd0",
+   "modules": [
+    "controllers.firstchip",
+    "controllers.firstchip.fc",
+    "controllers.firstchip.fc.addressing",
+    "controllers.firstchip.fc.anchor",
+    "controllers.firstchip.fc.bch",
+    "controllers.firstchip.fc.binding",
+    "controllers.firstchip.fc.block_pages",
+    "controllers.firstchip.fc.constants",
+    "controllers.firstchip.fc.disk_facts",
+    "controllers.firstchip.fc.dump_source",
+    "controllers.firstchip.fc.fc3379_ftl",
+    "controllers.firstchip.fc.fs_witness",
+    "controllers.firstchip.fc.ftl",
+    "controllers.firstchip.fc.gui_actions",
+    "controllers.firstchip.fc.layout",
+    "controllers.firstchip.fc.layout_search",
+    "controllers.firstchip.fc.lazy_numpy",
+    "controllers.firstchip.fc.levels",
+    "controllers.firstchip.fc.lfsr",
+    "controllers.firstchip.fc.lines",
+    "controllers.firstchip.fc.mapbuild",
+    "controllers.firstchip.fc.nandshape",
+    "controllers.firstchip.fc.pagefmt",
+    "controllers.firstchip.fc.passport_reader",
+    "controllers.firstchip.fc.plugin",
+    "controllers.firstchip.fc.power_restart",
+    "controllers.firstchip.fc.prep_cache",
+    "controllers.firstchip.fc.prepare",
+    "controllers.firstchip.fc.protocol",
+    "controllers.firstchip.fc.rawio",
+    "controllers.firstchip.fc.reader",
+    "controllers.firstchip.fc.scan_cache",
+    "controllers.firstchip.fc.scrambler_search",
+    "controllers.firstchip.fc.scrambler_tables_learn",
+    "controllers.firstchip.fc.service",
+    "controllers.firstchip.fc.service_pages",
+    "controllers.firstchip.fc.source",
+    "controllers.firstchip.fc.survey",
+    "controllers.firstchip.fc.u3_cache4k",
+    "controllers.firstchip.fc.u3_classpass",
+    "controllers.firstchip.fc.u3_ladder",
+    "controllers.firstchip.fc.u3_levels",
+    "controllers.firstchip.fc.u3_prepare",
+    "controllers.firstchip.fc.u3_reader",
+    "controllers.firstchip.fc.u3_scan",
+    "controllers.firstchip.fc.u3_service",
+    "controllers.firstchip.fc.u3_source",
+    "controllers.firstchip.fc.u3_transport",
+    "controllers.firstchip.fc.word_cache"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-28T00:22:53+05:00",
+   "min_build": 253,
+   "python_tag": "cp313-win_amd64",
+   "note": "FirstChip FC2279 с памятью Micron: с галочкой «Перечитать ошибки» трудные страницы читаются ещё и на других уровнях чтения памяти.\nЕсли флешка перестанет отвечать, программа остановит копию и попросит её переткнуть; прочитанное сохранится.",
+   "min_api": 2,
+   "requires": {
+    "nand": 2
+   }
   }
  ],
  "revoked": [
@@ -51099,6 +51219,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-27T23:48:32+05:00",
- "sig": "30bf34e311e2b6054b3d348baf00033e2fc998ecff1cdb22d465754ae692ba440e8c31b147c6dd49b860a748a70e054f22e7e2e55902d652d657b7ec5e479390c202959563d0a5c354927c8c7f9c0059ac00a243acd42ebf109c356357b8a43427a998f193604adfda826d997fdb66458b48710b7ea4a451908f482b97201651cc06c22309ae10938935439651adfb266371f2f8878a87910482cff92406ded62e9d4d32dfe5c4d8fadfebcf16cd3ac75349d72560305e08fb72d105de65d62040675f44a5e43b7419ab08115b032784abd60b09d05fff78757e36612a3d6c3cf009ce5fe887e2c021a26628411f7aa71e7ae93e750bd167ec5f328bced89d618c07175283371fcf7eeacc899eb3eca3dec8ad9853cc23385e9933e6b470fba88aa5daca2a064b78ad213e1a964efd2f357f80058e649fef584c1715f69b12bd772e6f74c581f91516fcb22d6ef6d2c8c7783b7852b50bbde047ff857522cf1dc60433da6d24808e556dbde05f6605fa8a47794f87b4e8cd7b762e799a64a06d"
+ "issued": "2026-12-28T00:26:00+05:00",
+ "sig": "1016d69cba872907c0e5f66096dcb431e28382fedbea04b04fc8e516ad819f6bcc466bdd69646c874e579e3fc9759cb9fa0e7e8fee2b3f15915ebf0450ab16834f034032447e5d298684b63e03c6385765ee27fb7a1729d8a66c8bc0250d40bed972bb076742092967d29f895435c4c90efee2839223936148fb0a0bb27958fc73b30b0a44bc6d564c84c1530517cc5b90eb0b2b4f7d311282b3078bc1eff936c941b81249943452ccd02639794305246a460d9e327c2488e5feea5b775e8fa053b4894c2a96240b29ee9aec4fe7fac7ebbd326f9e5f4a85b078e0b3d623afd0c223785b66764ebc9c4f55d719f1481f3385fd25562f9979724d01aa7a8179b9428e52d880b2b02aeb88262cafa7d4519a26ddfdab578636f420dff5b925e42bda41e1f44b8c0f1e8c0011542496ef8f3d18a4b296ff5c95e77bed85041eb6b915f7761014dc1e30f4642b506d04f2b2a59ef0d0f04da8d1fc95e5711bfa940b25c1537b290f64d6b1996b47d1ca163e53a02e2ee11c9b8b6b6054bd4eb93b7d"
 }
