@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 745,
+ "serial": 746,
  "modules": [
   {
    "family": "smi_nvme",
@@ -48119,6 +48119,70 @@
    "replaces": [
     "phison"
    ]
+  },
+  {
+   "family": "hardware",
+   "version": 5,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/hardware-5.ssdmod",
+   "size": 185908,
+   "sha256": "c5ebf4e769dc5c191ea334e8f5c7e278d0825cb1981b882078eae21cd6dd961b",
+   "modules": [
+    "ssd_tool.power.base",
+    "ssd_tool.power.bench",
+    "ssd_tool.power.controls",
+    "ssd_tool.power.cycle",
+    "ssd_tool.power.disk_mode",
+    "ssd_tool.power.hardware",
+    "ssd_tool.power.pc3000",
+    "ssd_tool.power.presence",
+    "ssd_tool.power.relays",
+    "ssd_tool.power.serial_cmd",
+    "ssd_tool.power.session",
+    "ssd_tool.power.window_keys",
+    "ssd_tool.switchbox.backends",
+    "ssd_tool.switchbox.liveness",
+    "ssd_tool.switchbox.model",
+    "ssd_tool.switchbox.serial_box",
+    "ssd_tool.switchbox.um25c"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-27T07:11:46+05:00",
+   "min_build": 253,
+   "note": "Переключение питания диска программой: теперь она проверяет, что диск действительно выключился и вернулся, и берёт только то реле, которое привязано к этому диску, — питание другого диска не тронет. Если питание вернуть не удалось, программа прямо скажет, что диск обесточен. Если у вас подключено несколько дисков, один раз выберите управление питанием для нужного диска на вкладке «Оборудование» — без этого программа сама питание не переключит, а спросит вас.",
+   "min_api": 2
+  },
+  {
+   "family": "ui_settings",
+   "version": 6,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_settings-6.ssdmod",
+   "size": 125813,
+   "sha256": "8e9756ec6f3ccfe80d2e2a581fb315a56abab2177e3162ca65e06adb6c7f7b88",
+   "modules": [
+    "ssd_tool.gui.hardware_choice",
+    "ssd_tool.gui.hardware_tab",
+    "ssd_tool.gui.locations_panel",
+    "ssd_tool.gui.power_panel",
+    "ssd_tool.gui.settings_stories",
+    "ssd_tool.gui.settings_window",
+    "ssd_tool.gui.story_fields"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-27T07:13:52+05:00",
+   "min_build": 251,
+   "note": "Вкладка «Оборудование»: управление питанием выбирается для конкретного порта диска; можно отметить место, питание которого программа переключать не должна.",
+   "min_api": 2,
+   "requires": {
+    "hardware": 5,
+    "state": 1
+   }
   }
  ],
  "revoked": [
@@ -48207,6 +48271,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-27T06:27:29+05:00",
- "sig": "7c9fb23240c2813f415488966b23259171bf612a23ec98669c451a79a8ab79b92a61f14d32838371f3224f0ddf2d5fa729c5aa354e89f3f2273067d1130f9ce8582860e4243b4a6e76fe8efd27a298b07dd271a3de1157d14c2b507c4cc7ec48718a1d55ed703aaa983dcd915f04273895265dec11ad8822abb98d642fcebff08427834fbc1a66430430fdbe555bc23f721e35099f7677633855e611dcd1957e631519aeac7e37f74c4c56ead625394b4a5ffe013a4912398aa001e201859d70b0ba48e9e8445fb4ed4416ebc2088ff263abf7ccec0a2340a423fd0fde8e6f8d3cebf24f195853162cda99db6a5f831dfb3ad7ba5f593cdfb2466653ea702d30fb3725e5f1b6ee18181292c92ab93f8e6b6f2f7602aeb8d1c5ec73e9c3f6e6109d443c3e7c461e8e1b0854d9c4fd87e3459fd6eabb51fefb264cdf0c196a02020a029d335a3d1081e6484803beb0847da1939d05ddf26f143a1c54959f173a2be0c951fa56af281995da0ce6a087c0839368a6f5ce5c92ca602d762423a98c4a"
+ "issued": "2026-12-27T07:16:12+05:00",
+ "sig": "4e2a3bdf43dd5c2b071b4f82edbd998d8a5ef5eaaa5b9c8102ddeea8a621dcc2d636c7842570aa92367e6f29a8be1d62e7615fb1cc0568c4c80236a6a7236d5b32c30af05b7cd72dd07b9a7d43054953ffc0b8dbf42b0a9dada044e80e95633c5a5a89e88a846290c0aee712bfca974c4cae3dbb2e5aa17e110473b44914c9f811d286246092d2d5d7dc90a8b70c0615e0bec2b68e7307436748d099b798e433e6a3eb3f64780e2ccb2f40bfa26a0974114ad1b06c2ae13715325b23575c7f9e44ac74c39d4bdbbcf6abe2e5d9044877d64bf7d38f9bbafa867a70378f89e573558cf7df21ee118f0e57b58cbd71e7a352e74bdf52ebd66a004594616f2687fef617f715061bc3e2892105174905d04a6e14ddc7f881813f343516f94962222b398ad424b1777a9c9bce2af93bdc0a93ae82ea0dca0c3b8a1c092b2ebbe7922bd47be5f07d40d3dfb88a0507f31f0e3d4be6cbc7ad4d9a839ab989ac02705d7f6681b2acd8cdf961744445fad1eb91fbfd9463b4f610d176379075c37ba0ea78"
 }
