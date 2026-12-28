@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 790,
+ "serial": 791,
  "modules": [
   {
    "family": "smi_nvme",
@@ -54899,6 +54899,48 @@
    "requires": {
     "imaging": 50
    }
+  },
+  {
+   "family": "ui_base",
+   "version": 9,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_base-9.ssdmod",
+   "size": 305698,
+   "sha256": "acd95ec8d00923da1904a3a5e2e5c0e26c4aacd1e405edf751c5f4840c29c729",
+   "modules": [
+    "ssd_tool.gui.build_progress",
+    "ssd_tool.gui.client_text",
+    "ssd_tool.gui.date_picker",
+    "ssd_tool.gui.dock",
+    "ssd_tool.gui.dot_line",
+    "ssd_tool.gui.file_icons",
+    "ssd_tool.gui.file_tree",
+    "ssd_tool.gui.health_rows",
+    "ssd_tool.gui.i18n",
+    "ssd_tool.gui.i18n_data_phrases",
+    "ssd_tool.gui.i18n_phrases",
+    "ssd_tool.gui.i18n_ui",
+    "ssd_tool.gui.instance_color",
+    "ssd_tool.gui.lazy_fetch",
+    "ssd_tool.gui.map_palette",
+    "ssd_tool.gui.screens",
+    "ssd_tool.gui.scroll_box",
+    "ssd_tool.gui.stage_line",
+    "ssd_tool.gui.tab_order",
+    "ssd_tool.gui.theme",
+    "ssd_tool.gui.theme_images",
+    "ssd_tool.gui.tooltip",
+    "ssd_tool.gui.widgets",
+    "ssd_tool.gui.window_state"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-29T00:59:51+05:00",
+   "min_build": 251,
+   "note": "Исправлено: во время создания образа больше не появляется ложное сообщение «Действие не выполнено» после закрытия малого вида окна.",
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -54987,6 +55029,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-29T00:58:14+05:00",
- "sig": "066cbd79a03a161a4fb37df9c802c8a9d27830fa6d2dc64ee5a86f37efa20e8eb2c00ceb6f123fe97f7dba0a11d842612f45a259eb4fe9b5f2006bb600a3b29a09ed655991a6ce1c6b9eb255e9e1c7fdee77f9d8f759309ea472571743eb6f7bc8ec437f4bba9cf4cfec8e84210a2372e7a70d472c3b29b21ca81a4c7c2d5088f4e53e62a07d19e37a68b2260455a7543bd828a6ef7ff66e33bc92d09d9c7b7f8339f04c7e83a6bfa954684bf29ae698af403243cc547b54571b6a7d3cd1c2dbe7d961bc18436dcee34dcdb2d6333e2f810dd8cba1ee8f3b26e6a2e53c625b1a6f98e712b0379857f7047e2abcab0f8961ae71fc78a8fc10dfd83716b988e9f524443f79d94ab2487ccd3d990f90fe0e4e2f85e29394140c18af676198a7d0d88e65caadf4cbf63ebe8eba5ffbd9e60f8cbcc137c386edb45c16676e3a818a9b5fe5d7022a9aee93ec475c51187cd38097e3c0fd166e0700c9336ea2555e3e9d485f15a5ae42afed869423dc700cc834369bd8ebd2fea6afec660154ea115357"
+ "issued": "2026-12-29T01:00:44+05:00",
+ "sig": "392174bd0aa79d1a2ce3b6ecc8fa6b00fbdf4e1b19e86e581647d374c68512415690d0720aa8c1aaf6ae5805b7a316429c6d305dabdb596c11b0eea51f8abdba6d2ae906adfd3fa639ec142b702b8442093d7641ce1bceb080826ff5807c46954701eb0c011dab77ca41c4a764dfd464ad2a18159e9d0ec0630d609e6afd474b20c252e7c998312cf8e1582f780df588fca636447a88b0d070a723cbc2e98a37b8dfa32e60313ab4bd14d8a73f78ae5966f419331e3f5b4ccdf60e91990bc04186e8d7373ddf4e4d67038d8e34712e03b87489f7bd5c44710721780362e22efacb39c204ce43b656c4ada5d35f2f33da0123d232283897d89219e693005141e9e64db8a7c7c005e659959df15cc4eb55a1da1bc3adbdc0a12437064cfa89d8150d66e63d320d858cdc04c4c903f3632663affca496d1da15db79135e83aa9695d6e38d9f3802000a78108fd1dc21dfab287c0f640a70f78e348139907ac36f3643a984bd586dcd4a798dbdbcc2be50b3dcef56b82af9af6aecc87dd85d4ebcbe"
 }
