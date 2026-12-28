@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 785,
+ "serial": 786,
  "modules": [
   {
    "family": "smi_nvme",
@@ -54279,6 +54279,85 @@
    "replaces": [
     "phison"
    ]
+  },
+  {
+   "family": "phison_sata",
+   "version": 7,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/phison_sata-7.ssdmod",
+   "size": 3825433,
+   "sha256": "87dec36a2e710f1a893f399b39230312797d5bea595f0805f806eb0c5f98525d",
+   "modules": [
+    "controllers.phison",
+    "controllers.phison._shared",
+    "controllers.phison._shared.detect",
+    "controllers.phison._shared.flash_id",
+    "controllers.phison._shared.loader",
+    "controllers.phison._shared.memory_health",
+    "controllers.phison._shared.neighbours",
+    "controllers.phison._shared.operations",
+    "controllers.phison._shared.passport_reader",
+    "controllers.phison._shared.power_session",
+    "controllers.phison._shared.protocol",
+    "controllers.phison._shared.s11_identity",
+    "controllers.phison._shared.sa",
+    "controllers.phison._shared.sa_firmware",
+    "controllers.phison._shared.sa_passport",
+    "controllers.phison._shared.session",
+    "controllers.phison._shared.smart_fields",
+    "controllers.phison._shared.unlock",
+    "controllers.phison._shared.xtensa_eval",
+    "controllers.phison.as2258",
+    "controllers.phison.as2258.burner_image",
+    "controllers.phison.as2258.gui_actions",
+    "controllers.phison.as2258.loader",
+    "controllers.phison.as2258.passport_reader",
+    "controllers.phison.as2258.plugin",
+    "controllers.phison.as2258.service",
+    "controllers.phison.ps3111",
+    "controllers.phison.ps3111.api",
+    "controllers.phison.ps3111.burner_reader",
+    "controllers.phison.ps3111.cluster_codec",
+    "controllers.phison.ps3111.crash_analysis",
+    "controllers.phison.ps3111.firmware_catalog",
+    "controllers.phison.ps3111.firmware_package",
+    "controllers.phison.ps3111.firmware_update",
+    "controllers.phison.ps3111.firmware_writer",
+    "controllers.phison.ps3111.gui_actions",
+    "controllers.phison.ps3111.live_code",
+    "controllers.phison.ps3111.live_memory",
+    "controllers.phison.ps3111.live_start",
+    "controllers.phison.ps3111.modes",
+    "controllers.phison.ps3111.nand_build",
+    "controllers.phison.ps3111.nand_translator",
+    "controllers.phison.ps3111.native_sa_writer",
+    "controllers.phison.ps3111.outcome",
+    "controllers.phison.ps3111.plugin",
+    "controllers.phison.ps3111.power_restart",
+    "controllers.phison.ps3111.probe_operations",
+    "controllers.phison.ps3111.progress",
+    "controllers.phison.ps3111.ram_analysis",
+    "controllers.phison.ps3111.ram_boot",
+    "controllers.phison.ps3111.ram_snapshot",
+    "controllers.phison.ps3111.recovery",
+    "controllers.phison.ps3111.restart",
+    "controllers.phison.ps3111.revive",
+    "controllers.phison.ps3111.sa_diagnosis",
+    "controllers.phison.ps3111.self_repair",
+    "controllers.phison.ps3111.start_fixes"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-28T19:27:17+05:00",
+   "min_build": 253,
+   "python_tag": "cp313-win_amd64",
+   "note": "PS3111: если диск после запуска перестал отвечать, программа это запоминает и тот же запуск сама не повторяет.",
+   "min_api": 2,
+   "replaces": [
+    "phison"
+   ]
   }
  ],
  "revoked": [
@@ -54367,6 +54446,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-28T19:22:05+05:00",
- "sig": "0f6743f0ce25b90c0eecf66165ef8df26c836d6a5253fd9a8e9115cc542545d3da2d261bca2a6184162584ba3a7874021022d38bbe2bb3c4645735e4a620715581888239c4adeeea79f1b31e76d7043bcb9c07a85d74d463063ef2c07ff483bdaad3b8d80eb06094c06053aa6acf1b95be8f9c0749bdd271fcb50a3954da953353aa5ceefc5dd8f6d1569dc4e25cbab32ed277c68e5540d205b075939d696ee39547fbdd8e509993316c10294debc68e8f81052641cb1f02c9ee730486519885ce464656f0faed5a8115bbd94bd887edb797c4cd1f6ab781c933b6c3b101ff52eec78a48fcd8f48251467721dba427350c28e931471dbdabac8a908679676b2d26761829ec77075e6b6610015653dd615f8ef5c6a0baf549cc8a1e9bc0b9de975bc168ec9b55ef87f7201bc5f1d479d1b41fe7db91c30f07814ec30b92e294309ac3bae2bc56d129315205bf738537ac104344fe0d5d92cfe5eba4925479ed196f908d8c39914fa6bbbed0d387e521e9d17115dd36820bbdc34773372deeb0ea"
+ "issued": "2026-12-28T19:28:15+05:00",
+ "sig": "8341d38f2ab0940fec367d9d668fc3072e5fe9edecbd017ffab40f3d7a5f4ba4cc6fbf47a284b3e11a543158cfa27db6c24684c246c32943178002274fe0cd753da230dd0ec98847bfdb4e154c7ea3b83745b6fe2352368af7c08c16f35084691409b9cb3dffd97fe932633b75866f5e4f311328539e798053dc603e80bf3a74494a98667938479d07f10f6c2cd5716b3584a550728ab5971720073fcc03c25e0e088bd5fb0126c8224f8d61c275a02bb86840a61979084b68e422de067501bf33ef975f482340561f1758580c1a1d7278a5c37f23bfaff7651165714f09eff3ece43e0652aedfac460e15acb69172fa5660dae7dc213ec5f9ef1d3da6ab6e5306d0ebcf18be371b0513a3d22acc24ed3a39cbe04bdc2977ea1066d8f3512ef7e15eaa1225c87761f7c467c86c8d25eeab6e9648b535002f0a7512bcff806570b87e97384e1929df5c647279660af3ede2b84cae3755f26de72233cc3fe7c65b7ebe6495010b4179bdedb22109102a72397c6dabe7dcf737414ae48d1263a325"
 }
