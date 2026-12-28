@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 768,
+ "serial": 769,
  "modules": [
   {
    "family": "smi_nvme",
@@ -52339,6 +52339,122 @@
    "replaces": [
     "maxio"
    ]
+  },
+  {
+   "family": "ui_imaging",
+   "version": 32,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_imaging-32.ssdmod",
+   "size": 320141,
+   "sha256": "33b9b430359c9136af5f576335c3bc0bcc7c2ed7a8a26a0df53ad186726729b5",
+   "modules": [
+    "ssd_tool.gui.identify_partition",
+    "ssd_tool.gui.image_compact",
+    "ssd_tool.gui.image_map",
+    "ssd_tool.gui.imaging_window",
+    "ssd_tool.gui.metadata_map_window",
+    "ssd_tool.gui.range_editor",
+    "ssd_tool.gui.resume_rest"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-28T05:04:58+05:00",
+   "min_build": 251,
+   "note": "Если копия прервалась ошибкой, а поддержка прислала исправление для этого диска, программа перезапустится сама — нажимать «ОК» не нужно.",
+   "min_api": 2,
+   "requires": {
+    "imaging": 46,
+    "ui_main": 13
+   }
+  },
+  {
+   "family": "ui_main",
+   "version": 13,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_main-13.ssdmod",
+   "size": 387604,
+   "sha256": "b5db39bed4a7705e4d9217dd932de50ab0e7d413ee01463a675dc1859d1334f1",
+   "modules": [
+    "ssd_tool.gui.app",
+    "ssd_tool.gui.case_mark",
+    "ssd_tool.gui.code_window",
+    "ssd_tool.gui.consent_dialog",
+    "ssd_tool.gui.device_watch",
+    "ssd_tool.gui.directive_words",
+    "ssd_tool.gui.files_dvr_host",
+    "ssd_tool.gui.files_tab",
+    "ssd_tool.gui.mini_view",
+    "ssd_tool.gui.nand_window",
+    "ssd_tool.gui.point_chart",
+    "ssd_tool.gui.point_window",
+    "ssd_tool.gui.restart_resume",
+    "ssd_tool.gui.restart_when_free",
+    "ssd_tool.gui.rollback_window",
+    "ssd_tool.gui.side_tabs",
+    "ssd_tool.gui.support_journal",
+    "ssd_tool.gui.support_panel",
+    "ssd_tool.gui.terminal_panel",
+    "ssd_tool.gui.title_menu",
+    "ssd_tool.gui.tk_collect",
+    "ssd_tool.gui.usbdk_dialog",
+    "ssd_tool.gui.windows_sleep"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-28T05:08:44+05:00",
+   "min_build": 254,
+   "min_version": "2.3.008",
+   "note": "Если копия прервалась ошибкой, а поддержка прислала исправление для этого диска, программа перезапустится сама — нажимать «ОК» не нужно.",
+   "min_api": 2,
+   "requires": {
+    "passport": 2,
+    "translators": 2,
+    "ui_base": 7,
+    "ui_imaging": 32
+   }
+  },
+  {
+   "family": "realtek_rts5763dl",
+   "version": 11,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/realtek_rts5763dl-11.ssdmod",
+   "size": 1569901,
+   "sha256": "9d1bc9d625d3208f485045774a92f000532ddc0c905b13a0efeff2c8d1a0a96f",
+   "modules": [
+    "controllers.realtek.rts5763dl",
+    "controllers.realtek.rts5763dl.cpu",
+    "controllers.realtek.rts5763dl.gui_actions",
+    "controllers.realtek.rts5763dl.late",
+    "controllers.realtek.rts5763dl.link",
+    "controllers.realtek.rts5763dl.loader",
+    "controllers.realtek.rts5763dl.memory",
+    "controllers.realtek.rts5763dl.plugin",
+    "controllers.realtek.rts5763dl.probe",
+    "controllers.realtek.rts5763dl.replaced",
+    "controllers.realtek.rts5763dl.replaced_code",
+    "controllers.realtek.rts5763dl.rom_buttons",
+    "controllers.realtek.rts5763dl.scenarios",
+    "controllers.realtek.rts5763dl.session",
+    "controllers.realtek.rts5763dl.source",
+    "controllers.realtek.rts5763dl.tables"
+   ],
+   "restart": "suggest",
+   "payload": "pyd",
+   "issued": "2026-12-28T05:10:47+05:00",
+   "min_build": 253,
+   "python_tag": "cp313-win_amd64",
+   "note": "RTS5763DL: поля и порядок таблицы замены блоков берутся из прошивки самого диска.",
+   "min_api": 2,
+   "requires": {
+    "realtek_base": 3,
+    "realtek_nvme": 58
+   }
   }
  ],
  "revoked": [
@@ -52427,6 +52543,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-28T04:23:46+05:00",
- "sig": "2d779db2d39daa0e4849c13406214884542ae6f304f52021118391466dedb5613376be988b9da096eb03afa5d9b7611b8e77c16b6541da24cd8c35e215e1e1ac3ed83edc64dc185da591b6545d67a212d504a30ddf94be221f08c547cc080a2c06f2ac0c3842b3ff23e2e06c750e904cdcede6e2f2494c9fe1d78b4c1aec92eb72d2e4aba7c8bce65b294613dc2a21b50a118b85f42142bc0f382dc0f12a63a55e65860506062280696f00b483f3305b62a9bd5504cbe4443bb8551e0edaa0b729b298615593ba636f4136050c29a006c7843f6503570c5f235409931aeb1c3755259b7f6d7508468a6fbbe1a9683c7acc772481a0d3acac9ada674cd720877b32c9942257856a23040e34deaf1e7952fd7dba3649e634001e6b69f67f5b4a12e5f989595a3d30d0a80302b4415d02ca79dc8664d4389e9c86fd5eda8f7e4c405f511b1ed7d8844bc91267b263ffbb21b7941d5dd69d697f1682633980945f3275b9d5cf30c3502bd51e0fab8509b10250475437c3c1e11c8261f69203bcdfbd"
+ "issued": "2026-12-28T05:14:01+05:00",
+ "sig": "9671fb885f2fa52d75dd6724bb73d447a267475b716b9da6c02c0cab27007a8dc9d40515a2f47e47154713d9453b1edc6abd2764df4350d1dd25c627a43672189e72686d489935ffe5fb6818b1f3a05939ac1c316905efe5405bd7229d81d4cafe284856e481758219be4323479bd417dbf5ec7d7d24b1b12066d581646ae70c79347943d785dd35338b458f03220c683273abb83844ddd9250a632e6fc0ea1e6905efe1765e183a6f03b3e6e40655cf33cb2bbad0cdb583e28916bd0b36f85b4455d5b3124258cb8af6b16cb68f27b28cca1e78b85ae2382ca76e872ffd2f4dc3bfadefd102b9937ac58ab3f8039d6970130339f61a16b6917061258748018c86bb1bb41621b1dd8c88febbc680a3792487661f0526691e874ee6eaa7adc963c785e54573ca67caf09a20ccf50e71fc52d795d0d6a040d2cbd6a9917e7179224e26ff762434c4e4380e4805c235f21163a4d2f553d96afc1ebee148ac91d89a6bf4c5ca3a9f0d9b01cc58e071f5c2bc9b51ae692fa12eef919f56aa40dfcd9f"
 }
