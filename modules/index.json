@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 773,
+ "serial": 774,
  "modules": [
   {
    "family": "smi_nvme",
@@ -52839,6 +52839,54 @@
     "realtek_base": 3,
     "realtek_nvme": 59
    }
+  },
+  {
+   "family": "ui_main",
+   "version": 14,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/ui_main-14.ssdmod",
+   "size": 388407,
+   "sha256": "f580127c1692156ae59ada698a597d25f987b5767d8d1c953a37f87436b27d3f",
+   "modules": [
+    "ssd_tool.gui.app",
+    "ssd_tool.gui.case_mark",
+    "ssd_tool.gui.code_window",
+    "ssd_tool.gui.consent_dialog",
+    "ssd_tool.gui.device_watch",
+    "ssd_tool.gui.directive_words",
+    "ssd_tool.gui.files_dvr_host",
+    "ssd_tool.gui.files_tab",
+    "ssd_tool.gui.mini_view",
+    "ssd_tool.gui.nand_window",
+    "ssd_tool.gui.point_chart",
+    "ssd_tool.gui.point_window",
+    "ssd_tool.gui.restart_resume",
+    "ssd_tool.gui.restart_when_free",
+    "ssd_tool.gui.rollback_window",
+    "ssd_tool.gui.side_tabs",
+    "ssd_tool.gui.support_journal",
+    "ssd_tool.gui.support_panel",
+    "ssd_tool.gui.terminal_panel",
+    "ssd_tool.gui.title_menu",
+    "ssd_tool.gui.tk_collect",
+    "ssd_tool.gui.usbdk_dialog",
+    "ssd_tool.gui.windows_sleep"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2026-12-28T09:59:53+05:00",
+   "min_build": 254,
+   "min_version": "2.3.008",
+   "note": "В заголовке окна и в панели задач сначала виден диск, а при копировании — процент; название программы и версия — в конце.",
+   "min_api": 2,
+   "requires": {
+    "passport": 2,
+    "translators": 2,
+    "ui_base": 7,
+    "ui_imaging": 32
+   }
   }
  ],
  "revoked": [
@@ -52927,6 +52975,6 @@
    "version": 113
   }
  ],
- "issued": "2026-12-28T09:33:21+05:00",
- "sig": "8f786dc949d95d6ab800360845a100cc2962c47de17e4340afbf8835c64a169efa7030881466cf2c3d6cab2e7988aaa0576f6f0cce1946821e43ad192e2659ddde476341c71e54bd170b8c8adc0e12a33862b24c179e96ebcc885e6f3ff6eacaa000b93fcb6c49e96be0e952d6f802c4dfa3bf743b40f05c4c1c51c7e9819b735b7f9b30e6e3844c36314550dae106a669eb15043d300ffa56b281d0f2576e4464c142125812af2765cd3f10da3125621bd96e8b0f928be7ab826dfc768c49f065939371739c4ffb7168b7bfc196bfc9b96f978e9ab21ff2441ae0b3e4fa6269d5ea6db958ce50f19ebed1a49d393d1d6f1eb0dd9b05b26b636c0257fdc2622db6b839ee3b2074bce1b21ff47d7734a077d0d107597418a093f8e791ab5dee495c6632c7527e09a1d64597577ee01a035eaa970d0ac4ca12d490b0311af3d0fd59e543c96b5ad9d209ad74c933d2aa89b1829378d5969c5f46de9b4f8c349a824c5445099332303aa5f0803dfcfb27e1ff19184cd2ed77f895ef419ae841e7b6"
+ "issued": "2026-12-28T10:00:14+05:00",
+ "sig": "80d752d19d0519478a49a3e4d49e6cf11badfadf850be82bc427778e4854a2ee1ff6815734e4122a5db05cb47fded0df2d3b6eba16192befaf16270d61aa7e95a78f43a91e8ae27b59941f31185d0d42e640c29dd120c23731ac1c6f4144b0ead16792ee257dd50aadcd8df4605eccd05a8bf7fb5951257db5d17ec44b33d1b9496210a3ef73d2cd8f4ea509dfb1f7be1987746b0b5b9a9825032192775d51f8454a603ce354b2b53d47a11602836bc8d77b171e1cbf53cb4a6c3b06814f98c57062147460d17bb0e2ffaa8382fafb3465803f65ce287e6f1a8bc3d8bce72520694cd48c2b1c9d20defd175760c34842d51136be23534160b06e708f3bca7285d3a50b2fa3533d697ae0068ba19b1794c56b8d085b331be1e72470cb9186edc522bc51beb00a8ed89d92395d8916276d6b56e45a5325feb7347995659418964e70075a97b26553a6abbe22a3e2fb09713002285886f7c4480f17a95008b87c64f8796e479c4f3bf5c0fe6ac882e91ad54220ae462a74857c80e0bc144cbab034"
 }
