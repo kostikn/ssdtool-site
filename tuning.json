@@ -81,8 +81,8 @@
   "mas1102.native_rr.soft_series": true,
   "const.ssd_tool.gui.imaging_window:WATCHDOG_SECONDS": 1800
  },
- "serial": 122,
- "issued": "2026-12-31T12:39:43+05:00",
+ "serial": 123,
+ "issued": "2027-01-01T20:19:04+05:00",
  "note": "плотная карта: Валера, imaging 38 загружен 27.12",
  "rules": [
   {
@@ -260,62 +260,11 @@
   },
   {
    "min_version": "2.3.008",
-   "install": "6e4fed564a50421ea5ba7c94ac8d167d",
-   "values": {
-    "case.in_work": [
-     "I_2026_1227_04_6E4F__20270101T0739__D_2026_001345"
-    ]
-   }
-  },
-  {
-   "min_version": "2.3.008",
    "disk": "0d15eb048e577b74",
    "install": "1cdbd376885544e6a72f18b6a1538425",
    "values": {
     "case.in_work": [
-     "I_2026_1225_04_1CDB__20270101T0738__D_2026_001345"
-    ]
-   }
-  },
-  {
-   "min_version": "2.3.008",
-   "disk": "6e53ea9697adf4ea",
-   "install": "68548aadd0af4eca99bc10017fccc034",
-   "values": {
-    "case.in_work": [
-     "I_2026_1225_02_6854__20270101T0738__D_2026_001345",
-     "I_2026_1228_01_6854__20270101T0738__D_2026_001345",
-     "I_2026_1228_05_6854__20270101T0739__D_2026_001345"
-    ]
-   }
-  },
-  {
-   "min_version": "2.3.008",
-   "disk": "18e8160b9e083dd1",
-   "install": "998f00daae834212ae24c482178163f6",
-   "values": {
-    "case.in_work": [
-     "I_2026_1224_09_998F__20270101T0739__D_2026_001345"
-    ]
-   }
-  },
-  {
-   "min_version": "2.3.008",
-   "disk": "f2e4969132d38a12",
-   "install": "1cdbd376885544e6a72f18b6a1538425",
-   "values": {
-    "case.in_work": [
-     "I_2026_1228_01_1CDB__20270101T0739__D_2026_001345"
-    ]
-   }
-  },
-  {
-   "min_version": "2.3.008",
-   "disk": "5f0f925134494a78",
-   "install": "40d205e6da2e4e3680f7d6eab766250a",
-   "values": {
-    "case.in_work": [
-     "I_2026_1225_03_40D2__20270101T0739__D_2026_001345"
+     "I_2026_1225_04_1CDB__20270102T1519__D_2026_001345"
     ]
    }
   },
@@ -340,5 +289,5 @@
    }
   }
  ],
- "sig": "968e34f3e7059776e4765b62cbb619737accf2ff388cee258de6ab7a77b7722f2a2d2fc516937683e4f8a67e48bb1fae78aede45e80d4906373c02f069bd3fb9aab2c51cb0dec4b5d1fc6dc728a23efaa8f046198b4273af738b4f6297c69f71b29d7e7c2f382085b8450e416419e5deb422a7befb677f31937a67f38c5e261c51e7e00aa6181a94eaaf59bf581af985d7e17186b2e5ad20d94deb822e1c4e55d3073f69ce431636ade2e1e32fd32858df0c5194994c14370608a2c787d22c033b86669a2308cba75a296a74bd7b1c7e79dcbbbe6915cd6647a78bccd0665212a92485e29711ab42565cbf7ab2872fdbe54fedb28fbd0dd01a934b26ad5bd8571c2828415198096cf2f14cf8685b300214463949f81bb5230e2ef6e85d9d75c556c2974b48bee30b71503caedf6747aec88c8381ee37fd271221a8702627dabd5572a36beb9ac24f960d2909dca9513d697376ee34bd8ccb46ba0986e1f02aea08de5ad073f505b55b646cbb82198e5cf4871bae233a41dde93b99d6c13182d4"
+ "sig": "87af31dce60dd7ef8c39341064c7801054f0c2539ad1593a1afdc677a4c275c9fd369c4da474f07a630fc4419088ff31b9052e953039b98a289e5011bfada91a86c0673c0fb35385decf45ef2a74db91bf41633b703cfcbd69c8d2b3f66051a4e1c0aabea5b5a9ae8ea3ab7b469b96c89ba7079abb08e7b6da8cad5ee300ff94b1b211c67e8ddf0dcea639bd2649f0ea2a2e400fdf786bccf0a0ac673303ab40e036719b7dfc60cc9df9442f3c4167dd5048fc2854bd34f0194a5cc4c897627f8c6f2dbccb60fcb35dfa3aad3c811b3e668162b05a870ece5a73d90d7bca6ac36bee5a5cdeee0c3e9e73e3193ac770aaed803428f151ea4a89ee5546723d45117820d73a6ae81f16631cf728823fe96cfb34b25e9c0650c1ac3315aac1dfe55fee7efa7521b1cdf853ee22db1106c08b4cde34b5e6dcaef15da25f1680c5f1c6f16c9bdc9bef83f692584a4bc038717904083c16a1bf0453c215d5661d42c9587a2d6110131a4f3b07823b0104204de1c4233210735dc579d0cbb8151ff4c759"
 }
