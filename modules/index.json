@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "modules",
- "serial": 811,
+ "serial": 812,
  "modules": [
   {
    "family": "smi_nvme",
@@ -58822,6 +58822,43 @@
     "ui_fs": 10,
     "ui_imaging": 38
    }
+  },
+  {
+   "family": "hardware",
+   "version": 6,
+   "core_api": 1,
+   "feature": "prepare",
+   "period": "2026Q4",
+   "file": "modules/hardware-6.ssdmod",
+   "size": 203354,
+   "sha256": "2ff0e7a595cecf36c9e73a610c78ff6992abea0daf5664ef44272cb4b753ec94",
+   "modules": [
+    "ssd_tool.power.base",
+    "ssd_tool.power.bench",
+    "ssd_tool.power.box_power",
+    "ssd_tool.power.controls",
+    "ssd_tool.power.cycle",
+    "ssd_tool.power.disk_mode",
+    "ssd_tool.power.hardware",
+    "ssd_tool.power.one_port",
+    "ssd_tool.power.pc3000",
+    "ssd_tool.power.presence",
+    "ssd_tool.power.relays",
+    "ssd_tool.power.serial_cmd",
+    "ssd_tool.power.session",
+    "ssd_tool.power.window_keys",
+    "ssd_tool.switchbox.backends",
+    "ssd_tool.switchbox.liveness",
+    "ssd_tool.switchbox.model",
+    "ssd_tool.switchbox.serial_box",
+    "ssd_tool.switchbox.um25c"
+   ],
+   "restart": "suggest",
+   "payload": "pyc",
+   "issued": "2027-01-02T18:23:20+05:00",
+   "min_build": 253,
+   "note": "Программа больше не предлагает переключить питание реле, через которое сейчас работает другой диск: она скажет, какой это диск и что выбрать.",
+   "min_api": 2
   }
  ],
  "revoked": [
@@ -58910,6 +58947,6 @@
    "version": 113
   }
  ],
- "issued": "2027-01-02T10:38:28+05:00",
- "sig": "05f0d3cf4fdfffdeea786ab4247669ef4ce75249bdaa2bc0ddddc0caef4ae94ad73d9f7af04cd03909e2af13ef13de4b53dd0b38abc8cf5c6a5cc04e046f84a4354806580a043a75069d53168439f492fece99b99a885243b660a77d9f41b9085e9ad632061a102a7aae08d7ed09751b4126e0dcdf8b8478ec1cd55298be1ce1ad5f87bd0737bbe1a332fe60a319962362d43ca890acbc2fc879eed2a986d7943d5beb41038fd5e520408849210b3669a220ed36fbea03807260e445b6617bd2a4d713b58dfd30b42da736070f1cbfab25d49cb3886d44d8648a3e5b54e459f483468bce2b5be16c7d8f2a975060236716f3ebbe277d4dd46ade3e3b28413b9df917bed04cd584a959405e13de3ef96e4476fb28051d65f82e3f33d7ed7f509bf4a9239ad6e2f9ff401c0dc097fd370e6aa2ad1beda3c15ac42075f60076994b144390fddb21169b36cabe628ab6b4ca5e2257f6f94594dc48ee321bd0a3891782a244095f55259a621735ba42a57981b5560905ce6269dcbe8a48fe1e20b0b9"
+ "issued": "2027-01-02T18:24:04+05:00",
+ "sig": "27f9a0162fbe730c2d58131d9fb85fb5a88e8d2bee0c06eeef8d55dcdb0e0437ce0cb1a57c0698bceb2a0616a62d89f24bc8f057a77f99e5944370ea1faa41f6b7fcbdb3f0d3d69bcb53970ad66516b1c1440f519b0419e8b4fc924a42d51a7610e40bc368cb5e0dff62b4dc83ed9d728691684e5f97b47eb6390271516d55b64285dbfdab74e8a31f2b38c53a6e94ca5d0cb4e124e4abd3fa6ea526ce0a561010342578890b233a33af14ac50ab3e73236472d3df15db98bd28610219cadba4f64e6d8f1ecdc94e7210c047485725364e3e1be0e27bf1f532b66b3c65a506ba81da6778e1e8f8663312dad0c18546eed69164ec064c5d720ee45662dd44c9f1b0892d3ab4be444645e39447ef19e80f7629984fdc01794235b0652fcc5b8b5b17d206f7c1be8997a124481980570da8de1fd02e83cdfb7ca90b381a8fefe815ce4b616b9a6d717e7010c5ff8135a94b68b20e8551a19b862696151745146e8a6aa0b39ba763d7e48f127f7b9abd2f3c4f46a517e334ecc974c26aac6dcb527a"
 }
